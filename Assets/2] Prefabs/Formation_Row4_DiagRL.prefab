@@ -111,9 +111,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3958049455251569703, guid: 2e77432b8a59994ec925cb308a16e325, type: 3}
+      propertyPath: definition
+      value: 
+      objectReference: {fileID: 11400000, guid: af5b01c7f57229fe3b3e46dc7280b6c5, type: 2}
+    - target: {fileID: 4296130400724078203, guid: 2e77432b8a59994ec925cb308a16e325, type: 3}
+      propertyPath: definition
+      value: 
+      objectReference: {fileID: 11400000, guid: af5b01c7f57229fe3b3e46dc7280b6c5, type: 2}
     - target: {fileID: 4296130400724078203, guid: 2e77432b8a59994ec925cb308a16e325, type: 3}
       propertyPath: useLeaderSprites
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8749391161070460239, guid: 2e77432b8a59994ec925cb308a16e325, type: 3}
       propertyPath: m_Name

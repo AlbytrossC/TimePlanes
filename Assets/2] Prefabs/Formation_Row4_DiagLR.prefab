@@ -72,9 +72,17 @@ PrefabInstance:
     m_TransformParent: {fileID: 4168918521066174377}
     m_Modifications:
     - target: {fileID: 1638064345746948216, guid: c48394eec187059c3bf1fe621dc554f9, type: 3}
+      propertyPath: definition
+      value: 
+      objectReference: {fileID: 11400000, guid: af5b01c7f57229fe3b3e46dc7280b6c5, type: 2}
+    - target: {fileID: 1638064345746948216, guid: c48394eec187059c3bf1fe621dc554f9, type: 3}
       propertyPath: useLeaderSprites
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2002034768881005092, guid: c48394eec187059c3bf1fe621dc554f9, type: 3}
+      propertyPath: definition
+      value: 
+      objectReference: {fileID: 11400000, guid: af5b01c7f57229fe3b3e46dc7280b6c5, type: 2}
     - target: {fileID: 4494354008278399145, guid: c48394eec187059c3bf1fe621dc554f9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0

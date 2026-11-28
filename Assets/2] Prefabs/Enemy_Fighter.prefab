@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 7488981615354340748}
   - component: {fileID: 5927294780693262525}
   - component: {fileID: 9002438501189324810}
+  - component: {fileID: 3344386522517398629}
   m_Layer: 0
   m_Name: Enemy_Fighter
   m_TagString: Untagged
@@ -49,7 +50,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 86de681ea5a416ce2986a067d184bcc8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyScript
-  definition: {fileID: 11400000, guid: 47be5a0635c0fadbbb475b1401aa9133, type: 2}
+  definition: {fileID: 11400000, guid: 14a9fc7721520d01c83f20b60f68c342, type: 2}
+  explosionPrefab: {fileID: 7229062567347953345, guid: a4ebdd8f65bc3c63d8c8bbfc079ff409, type: 3}
 --- !u!114 &7488981615354340748
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -64,7 +66,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimelineSprite
   pastSprite: {fileID: 0}
   futureSprite: {fileID: 0}
-  definition: {fileID: 11400000, guid: 47be5a0635c0fadbbb475b1401aa9133, type: 2}
+  definition: {fileID: 11400000, guid: 14a9fc7721520d01c83f20b60f68c342, type: 2}
+  useLeaderSprites: 0
 --- !u!114 &5927294780693262525
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93,6 +96,34 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::DestroyWhenOffscreen
   margin: 2
   target: {fileID: 0}
+  requireOnScreenFirst: 1
+--- !u!50 &3344386522517398629
+Rigidbody2D:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2674234552566036152}
+  m_BodyType: 1
+  m_Simulated: 1
+  m_UseFullKinematicContacts: 0
+  m_UseAutoMass: 0
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_GravityScale: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_Interpolate: 0
+  m_SleepingMode: 1
+  m_CollisionDetection: 0
+  m_Constraints: 0
 --- !u!1 &5379844719400479581
 GameObject:
   m_ObjectHideFlags: 0
@@ -102,7 +133,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6601413568416383278}
-  - component: {fileID: 3039616778219134913}
+  - component: {fileID: 6378547863047384466}
   m_Layer: 0
   m_Name: Hitbox
   m_TagString: Untagged
@@ -125,8 +156,8 @@ Transform:
   m_Children: []
   m_Father: {fileID: 5695506406939286877}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!61 &3039616778219134913
-BoxCollider2D:
+--- !u!60 &6378547863047384466
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -169,8 +200,16 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
-  m_EdgeRadius: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0, y: 0.72}
+      - {x: 0.22, y: 0.18}
+      - {x: 0.7, y: -0.22}
+      - {x: 0.36, y: -0.68}
+      - {x: -0.36, y: -0.68}
+      - {x: -0.7, y: -0.22}
+      - {x: -0.22, y: 0.18}
+  m_UseDelaunayMesh: 1
 --- !u!1 &8283657542359882270
 GameObject:
   m_ObjectHideFlags: 0

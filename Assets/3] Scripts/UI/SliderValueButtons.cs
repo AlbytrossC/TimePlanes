@@ -2,11 +2,13 @@ using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
 
+// Steps a UI slider up or down using buttons and keeps its text label in sync
 public class SliderValueButtons : MonoBehaviour
 {
     public Slider slider;
     private TMP_Text label;
-    
+
+    /// <summary>Finds the slider and label components and sets the starting text.</summary>
     void Start()
     {
         if (slider == null)
@@ -17,6 +19,7 @@ public class SliderValueButtons : MonoBehaviour
         label.text = slider.value.ToString();
     }
 
+    /// <summary>Adjusts the slider value by direction, clamps it, and updates the label.</summary>
     public void AdjustValue(int direction)
     {
         slider.value += direction;

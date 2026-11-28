@@ -241,9 +241,17 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7488981615354340748, guid: da97f071603187070a5a9fd8d463871d, type: 3}
+      propertyPath: definition
+      value: 
+      objectReference: {fileID: 11400000, guid: af5b01c7f57229fe3b3e46dc7280b6c5, type: 2}
+    - target: {fileID: 7488981615354340748, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: useLeaderSprites
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7682313916750796752, guid: da97f071603187070a5a9fd8d463871d, type: 3}
+      propertyPath: definition
+      value: 
+      objectReference: {fileID: 11400000, guid: af5b01c7f57229fe3b3e46dc7280b6c5, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
