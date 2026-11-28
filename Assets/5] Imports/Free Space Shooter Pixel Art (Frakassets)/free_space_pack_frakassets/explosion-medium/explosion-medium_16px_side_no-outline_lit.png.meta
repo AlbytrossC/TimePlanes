@@ -1,0 +1,468 @@
+fileFormatVersion: 2
+guid: 6fdc79382eb161eeda6b4a3de384a517
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7411986710465854787
+    second: explosion-medium_16px_side_no-outline_lit_0
+  - first:
+      213: -7953433303451183974
+    second: explosion-medium_16px_side_no-outline_lit_1
+  - first:
+      213: -1359075519343447378
+    second: explosion-medium_16px_side_no-outline_lit_2
+  - first:
+      213: 7389038279462561894
+    second: explosion-medium_16px_side_no-outline_lit_3
+  - first:
+      213: 1800042821093233595
+    second: explosion-medium_16px_side_no-outline_lit_4
+  - first:
+      213: -6179438790768919209
+    second: explosion-medium_16px_side_no-outline_lit_5
+  - first:
+      213: 6694235848932466707
+    second: explosion-medium_16px_side_no-outline_lit_6
+  - first:
+      213: 5358729228239208318
+    second: explosion-medium_16px_side_no-outline_lit_7
+  - first:
+      213: -8542210523960044620
+    second: explosion-medium_16px_side_no-outline_lit_8
+  - first:
+      213: -4330084611939297373
+    second: explosion-medium_16px_side_no-outline_lit_9
+  - first:
+      213: -2667661347380408388
+    second: explosion-medium_16px_side_no-outline_lit_10
+  - first:
+      213: -785558113155979037
+    second: explosion-medium_16px_side_no-outline_lit_11
+  - first:
+      213: -335136337920527183
+    second: explosion-medium_16px_side_no-outline_lit_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_0
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 6
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db244c27b55532990800000000000000
+      internalID: -7411986710465854787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_1
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 6
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94d703bc8abf9190800000000000000
+      internalID: -7953433303451183974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 4
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2ba9e0408932de0800000000000000
+      internalID: -1359075519343447378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_3
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 2
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66821279a232b8660800000000000000
+      internalID: 7389038279462561894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 2
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb311c3a8690bf810800000000000000
+      internalID: 1800042821093233595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_5
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 1
+        width: 26
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75df2fce8293e3aa0800000000000000
+      internalID: -6179438790768919209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_6
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 7
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3102e4a7904b6ec50800000000000000
+      internalID: 6694235848932466707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_7
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f73b067d70e5a40800000000000000
+      internalID: 5358729228239208318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_8
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b312ca79c8f37980800000000000000
+      internalID: -8542210523960044620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_9
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 1
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a719f9bcf278e3c0800000000000000
+      internalID: -4330084611939297373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_10
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 11
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfc95073209afad0800000000000000
+      internalID: -2667661347380408388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_11
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 6
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e869e2ee032915f0800000000000000
+      internalID: -785558113155979037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: explosion-medium_16px_side_no-outline_lit_12
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 4
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4fbeab64b595bf0800000000000000
+      internalID: -335136337920527183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      explosion-medium_16px_side_no-outline_lit_0: -7411986710465854787
+      explosion-medium_16px_side_no-outline_lit_1: -7953433303451183974
+      explosion-medium_16px_side_no-outline_lit_10: -2667661347380408388
+      explosion-medium_16px_side_no-outline_lit_11: -785558113155979037
+      explosion-medium_16px_side_no-outline_lit_12: -335136337920527183
+      explosion-medium_16px_side_no-outline_lit_2: -1359075519343447378
+      explosion-medium_16px_side_no-outline_lit_3: 7389038279462561894
+      explosion-medium_16px_side_no-outline_lit_4: 1800042821093233595
+      explosion-medium_16px_side_no-outline_lit_5: -6179438790768919209
+      explosion-medium_16px_side_no-outline_lit_6: 6694235848932466707
+      explosion-medium_16px_side_no-outline_lit_7: 5358729228239208318
+      explosion-medium_16px_side_no-outline_lit_8: -8542210523960044620
+      explosion-medium_16px_side_no-outline_lit_9: -4330084611939297373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

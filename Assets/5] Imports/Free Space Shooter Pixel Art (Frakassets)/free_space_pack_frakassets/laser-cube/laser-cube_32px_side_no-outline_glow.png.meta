@@ -1,0 +1,3432 @@
+fileFormatVersion: 2
+guid: 9e8c6c9403201a2da9035d6d2fd70dac
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8235430101954130655
+    second: laser-cube_32px_side_no-outline_glow_0
+  - first:
+      213: 5547832491788162960
+    second: laser-cube_32px_side_no-outline_glow_1
+  - first:
+      213: -9077856025726332637
+    second: laser-cube_32px_side_no-outline_glow_2
+  - first:
+      213: 1058224990423684322
+    second: laser-cube_32px_side_no-outline_glow_3
+  - first:
+      213: -806812539608364272
+    second: laser-cube_32px_side_no-outline_glow_4
+  - first:
+      213: -8714768721067995374
+    second: laser-cube_32px_side_no-outline_glow_5
+  - first:
+      213: 8698222500946941483
+    second: laser-cube_32px_side_no-outline_glow_6
+  - first:
+      213: 546861084155196973
+    second: laser-cube_32px_side_no-outline_glow_7
+  - first:
+      213: -6345651396983142779
+    second: laser-cube_32px_side_no-outline_glow_8
+  - first:
+      213: 4963336769218583228
+    second: laser-cube_32px_side_no-outline_glow_9
+  - first:
+      213: -4702515762858600743
+    second: laser-cube_32px_side_no-outline_glow_10
+  - first:
+      213: -8080137966112092282
+    second: laser-cube_32px_side_no-outline_glow_11
+  - first:
+      213: -4114287972918932861
+    second: laser-cube_32px_side_no-outline_glow_12
+  - first:
+      213: -8751704507942321748
+    second: laser-cube_32px_side_no-outline_glow_13
+  - first:
+      213: -15078991593599709
+    second: laser-cube_32px_side_no-outline_glow_14
+  - first:
+      213: -5462286052350422663
+    second: laser-cube_32px_side_no-outline_glow_15
+  - first:
+      213: 6578175289344496021
+    second: laser-cube_32px_side_no-outline_glow_16
+  - first:
+      213: 8738916156207196923
+    second: laser-cube_32px_side_no-outline_glow_17
+  - first:
+      213: -5310264391890051567
+    second: laser-cube_32px_side_no-outline_glow_18
+  - first:
+      213: -8108116413967480838
+    second: laser-cube_32px_side_no-outline_glow_19
+  - first:
+      213: 3141292642159565405
+    second: laser-cube_32px_side_no-outline_glow_20
+  - first:
+      213: 2158733346146477379
+    second: laser-cube_32px_side_no-outline_glow_21
+  - first:
+      213: 1091985247147534737
+    second: laser-cube_32px_side_no-outline_glow_22
+  - first:
+      213: -6961317637493162428
+    second: laser-cube_32px_side_no-outline_glow_23
+  - first:
+      213: -1619591364683280115
+    second: laser-cube_32px_side_no-outline_glow_24
+  - first:
+      213: -3811277789600262074
+    second: laser-cube_32px_side_no-outline_glow_25
+  - first:
+      213: 6492494666076388638
+    second: laser-cube_32px_side_no-outline_glow_26
+  - first:
+      213: 6927827675394619018
+    second: laser-cube_32px_side_no-outline_glow_27
+  - first:
+      213: -9148317489707641322
+    second: laser-cube_32px_side_no-outline_glow_28
+  - first:
+      213: -8028789151826621254
+    second: laser-cube_32px_side_no-outline_glow_29
+  - first:
+      213: -8491692379653907630
+    second: laser-cube_32px_side_no-outline_glow_30
+  - first:
+      213: 7980302358495470967
+    second: laser-cube_32px_side_no-outline_glow_31
+  - first:
+      213: -3263015967498666472
+    second: laser-cube_32px_side_no-outline_glow_32
+  - first:
+      213: 5024712097088222089
+    second: laser-cube_32px_side_no-outline_glow_33
+  - first:
+      213: -7437553356161444756
+    second: laser-cube_32px_side_no-outline_glow_34
+  - first:
+      213: 2430032086531921799
+    second: laser-cube_32px_side_no-outline_glow_35
+  - first:
+      213: -5700094113490744897
+    second: laser-cube_32px_side_no-outline_glow_36
+  - first:
+      213: -4262933243609285635
+    second: laser-cube_32px_side_no-outline_glow_37
+  - first:
+      213: 5241616871250134578
+    second: laser-cube_32px_side_no-outline_glow_38
+  - first:
+      213: -967735406488011342
+    second: laser-cube_32px_side_no-outline_glow_39
+  - first:
+      213: 2915726916617041626
+    second: laser-cube_32px_side_no-outline_glow_40
+  - first:
+      213: 6379070723412549175
+    second: laser-cube_32px_side_no-outline_glow_41
+  - first:
+      213: 6663271101931382846
+    second: laser-cube_32px_side_no-outline_glow_42
+  - first:
+      213: -7172708429236902319
+    second: laser-cube_32px_side_no-outline_glow_43
+  - first:
+      213: 1611546396801688040
+    second: laser-cube_32px_side_no-outline_glow_44
+  - first:
+      213: 8857684412713618815
+    second: laser-cube_32px_side_no-outline_glow_45
+  - first:
+      213: -3108751380232749003
+    second: laser-cube_32px_side_no-outline_glow_46
+  - first:
+      213: 4423428105605068655
+    second: laser-cube_32px_side_no-outline_glow_47
+  - first:
+      213: 3164028547670197255
+    second: laser-cube_32px_side_no-outline_glow_48
+  - first:
+      213: -5009434329331504
+    second: laser-cube_32px_side_no-outline_glow_49
+  - first:
+      213: 7854425245439161559
+    second: laser-cube_32px_side_no-outline_glow_50
+  - first:
+      213: -1368073288295058125
+    second: laser-cube_32px_side_no-outline_glow_51
+  - first:
+      213: -8017638418497920516
+    second: laser-cube_32px_side_no-outline_glow_52
+  - first:
+      213: -3612312179778727959
+    second: laser-cube_32px_side_no-outline_glow_53
+  - first:
+      213: 723700115526951726
+    second: laser-cube_32px_side_no-outline_glow_54
+  - first:
+      213: 6430297768378986776
+    second: laser-cube_32px_side_no-outline_glow_55
+  - first:
+      213: -4003441384974126030
+    second: laser-cube_32px_side_no-outline_glow_56
+  - first:
+      213: -608697644581213931
+    second: laser-cube_32px_side_no-outline_glow_57
+  - first:
+      213: 2008338304046634902
+    second: laser-cube_32px_side_no-outline_glow_58
+  - first:
+      213: 666586807140316268
+    second: laser-cube_32px_side_no-outline_glow_59
+  - first:
+      213: -2044516098946953174
+    second: laser-cube_32px_side_no-outline_glow_60
+  - first:
+      213: 1569938235210811102
+    second: laser-cube_32px_side_no-outline_glow_61
+  - first:
+      213: -4548403731016437980
+    second: laser-cube_32px_side_no-outline_glow_62
+  - first:
+      213: 8423568011895350979
+    second: laser-cube_32px_side_no-outline_glow_63
+  - first:
+      213: -9073012164455003258
+    second: laser-cube_32px_side_no-outline_glow_64
+  - first:
+      213: 3311906794628920247
+    second: laser-cube_32px_side_no-outline_glow_65
+  - first:
+      213: 9219738656481907168
+    second: laser-cube_32px_side_no-outline_glow_66
+  - first:
+      213: 2954802442608256391
+    second: laser-cube_32px_side_no-outline_glow_67
+  - first:
+      213: 6891172175877176058
+    second: laser-cube_32px_side_no-outline_glow_68
+  - first:
+      213: -1189071964909875434
+    second: laser-cube_32px_side_no-outline_glow_69
+  - first:
+      213: 4067483451907528069
+    second: laser-cube_32px_side_no-outline_glow_70
+  - first:
+      213: 3315353818461511495
+    second: laser-cube_32px_side_no-outline_glow_71
+  - first:
+      213: 6064348047296470509
+    second: laser-cube_32px_side_no-outline_glow_72
+  - first:
+      213: 6336567532209326476
+    second: laser-cube_32px_side_no-outline_glow_73
+  - first:
+      213: 4565604191824160751
+    second: laser-cube_32px_side_no-outline_glow_74
+  - first:
+      213: 3022036114838903622
+    second: laser-cube_32px_side_no-outline_glow_75
+  - first:
+      213: -99571828616779224
+    second: laser-cube_32px_side_no-outline_glow_76
+  - first:
+      213: 5133525596548102958
+    second: laser-cube_32px_side_no-outline_glow_77
+  - first:
+      213: -6659997939240736683
+    second: laser-cube_32px_side_no-outline_glow_78
+  - first:
+      213: 8062143771000152103
+    second: laser-cube_32px_side_no-outline_glow_79
+  - first:
+      213: 4616690963234197794
+    second: laser-cube_32px_side_no-outline_glow_80
+  - first:
+      213: -4353269163894851512
+    second: laser-cube_32px_side_no-outline_glow_81
+  - first:
+      213: 2971598902639224969
+    second: laser-cube_32px_side_no-outline_glow_82
+  - first:
+      213: 4546371401026586028
+    second: laser-cube_32px_side_no-outline_glow_83
+  - first:
+      213: -4645865292415715921
+    second: laser-cube_32px_side_no-outline_glow_84
+  - first:
+      213: 5626901862141519740
+    second: laser-cube_32px_side_no-outline_glow_85
+  - first:
+      213: -4865741116850340051
+    second: laser-cube_32px_side_no-outline_glow_86
+  - first:
+      213: -1646209876497257005
+    second: laser-cube_32px_side_no-outline_glow_87
+  - first:
+      213: 847894390354027640
+    second: laser-cube_32px_side_no-outline_glow_88
+  - first:
+      213: -9079951241355248628
+    second: laser-cube_32px_side_no-outline_glow_89
+  - first:
+      213: 1805880754894974607
+    second: laser-cube_32px_side_no-outline_glow_90
+  - first:
+      213: 2650058936014523436
+    second: laser-cube_32px_side_no-outline_glow_91
+  - first:
+      213: -120160837487949376
+    second: laser-cube_32px_side_no-outline_glow_92
+  - first:
+      213: 7431005514738160527
+    second: laser-cube_32px_side_no-outline_glow_93
+  - first:
+      213: 1620757951876380318
+    second: laser-cube_32px_side_no-outline_glow_94
+  - first:
+      213: 7906683731833420614
+    second: laser-cube_32px_side_no-outline_glow_95
+  - first:
+      213: 6096643890501122883
+    second: laser-cube_32px_side_no-outline_glow_96
+  - first:
+      213: -5603797901544891574
+    second: laser-cube_32px_side_no-outline_glow_97
+  - first:
+      213: 456097258365289562
+    second: laser-cube_32px_side_no-outline_glow_98
+  - first:
+      213: 5497420300911954642
+    second: laser-cube_32px_side_no-outline_glow_99
+  - first:
+      213: -2637718178009375671
+    second: laser-cube_32px_side_no-outline_glow_100
+  - first:
+      213: -2453131684534356465
+    second: laser-cube_32px_side_no-outline_glow_101
+  - first:
+      213: -8669242662220134668
+    second: laser-cube_32px_side_no-outline_glow_102
+  - first:
+      213: -8484334233610163765
+    second: laser-cube_32px_side_no-outline_glow_103
+  - first:
+      213: -4632162482645035237
+    second: laser-cube_32px_side_no-outline_glow_104
+  - first:
+      213: 8683963700978498143
+    second: laser-cube_32px_side_no-outline_glow_105
+  - first:
+      213: -4534689938414906274
+    second: laser-cube_32px_side_no-outline_glow_106
+  - first:
+      213: 6347211853313940203
+    second: laser-cube_32px_side_no-outline_glow_107
+  - first:
+      213: -4895250808236266611
+    second: laser-cube_32px_side_no-outline_glow_108
+  - first:
+      213: 4482741137861303127
+    second: laser-cube_32px_side_no-outline_glow_109
+  - first:
+      213: 1541769862093505357
+    second: laser-cube_32px_side_no-outline_glow_110
+  - first:
+      213: 6952945976133405207
+    second: laser-cube_32px_side_no-outline_glow_111
+  - first:
+      213: 7919092765144956513
+    second: laser-cube_32px_side_no-outline_glow_112
+  - first:
+      213: 5262759034757875444
+    second: laser-cube_32px_side_no-outline_glow_113
+  - first:
+      213: -1271526541046841121
+    second: laser-cube_32px_side_no-outline_glow_114
+  - first:
+      213: 4972000838797729190
+    second: laser-cube_32px_side_no-outline_glow_115
+  - first:
+      213: 8323526614433050214
+    second: laser-cube_32px_side_no-outline_glow_116
+  - first:
+      213: -8690306427055551044
+    second: laser-cube_32px_side_no-outline_glow_117
+  - first:
+      213: -8210235489822854876
+    second: laser-cube_32px_side_no-outline_glow_118
+  - first:
+      213: -3699500621062421591
+    second: laser-cube_32px_side_no-outline_glow_119
+  - first:
+      213: 2628566693605831611
+    second: laser-cube_32px_side_no-outline_glow_120
+  - first:
+      213: 838764694917793383
+    second: laser-cube_32px_side_no-outline_glow_121
+  - first:
+      213: -4643129862786924415
+    second: laser-cube_32px_side_no-outline_glow_122
+  - first:
+      213: 641405996016464040
+    second: laser-cube_32px_side_no-outline_glow_123
+  - first:
+      213: 659933777286927690
+    second: laser-cube_32px_side_no-outline_glow_124
+  - first:
+      213: -2820978476070588608
+    second: laser-cube_32px_side_no-outline_glow_125
+  - first:
+      213: 6443955591913848716
+    second: laser-cube_32px_side_no-outline_glow_126
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 170
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d077894ffd5bd80800000000000000
+      internalID: -8235430101954130655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 170
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0975762f14cddfc40800000000000000
+      internalID: 5547832491788162960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_2
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 168
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32151788a0af40280800000000000000
+      internalID: -9077856025726332637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_3
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 169
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e415a6a5029fae00800000000000000
+      internalID: 1058224990423684322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_4
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 170
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01b00581540adc4f0800000000000000
+      internalID: -806812539608364272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_5
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 171
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f8e01650cee0780800000000000000
+      internalID: -8714768721067995374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_6
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 171
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26904a874b46b870800000000000000
+      internalID: 8698222500946941483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_7
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 170
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d263e863247d69700800000000000000
+      internalID: 546861084155196973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_8
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 172
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586cb56dca7bfe7a0800000000000000
+      internalID: -6345651396983142779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_9
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 148
+        width: 72
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba98e5ae7051e440800000000000000
+      internalID: 4963336769218583228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_10
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 158
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6532424de4dbeb0800000000000000
+      internalID: -4702515762858600743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_11
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 156
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fcdb984559ddf80800000000000000
+      internalID: -8080137966112092282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_12
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 158
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a418613ec17e6c0800000000000000
+      internalID: -4114287972918932861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_13
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 156
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca1c9e85e13bb8680800000000000000
+      internalID: -8751704507942321748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_14
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 158
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d0e7eacbd6acff0800000000000000
+      internalID: -15078991593599709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_15
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 152
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971151c96cf0234b0800000000000000
+      internalID: -5462286052350422663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_16
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 158
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59191afa29f5a4b50800000000000000
+      internalID: 6578175289344496021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_17
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 153
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfae6ac71fdd64970800000000000000
+      internalID: 8738916156207196923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_18
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 159
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11edcf9aba62e46b0800000000000000
+      internalID: -5310264391890051567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_19
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 155
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af744f3841f2a7f80800000000000000
+      internalID: -8108116413967480838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_20
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 160
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a1877c30d189b20800000000000000
+      internalID: 3141292642159565405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_21
+      rect:
+        serializedVersion: 2
+        x: 246
+        y: 156
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345e9d57a8c55fd10800000000000000
+      internalID: 2158733346146477379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_22
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 159
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1992234fbc2872f00800000000000000
+      internalID: 1091985247147534737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_23
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 156
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44efe88cd7e646f90800000000000000
+      internalID: -6961317637493162428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_24
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 160
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0153ca1c3e0689e0800000000000000
+      internalID: -1619591364683280115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_25
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 156
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6485a8a1b0f9b1bc0800000000000000
+      internalID: -3811277789600262074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_26
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 161
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1df9950089f91a50800000000000000
+      internalID: 6492494666076388638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_27
+      rect:
+        serializedVersion: 2
+        x: 382
+        y: 157
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a863409c096942060800000000000000
+      internalID: 6927827675394619018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_28
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 162
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6169b7586b5aa0180800000000000000
+      internalID: -9148317489707641322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_29
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 145
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc4dd40ec2049090800000000000000
+      internalID: -8028789151826621254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_30
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 144
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25b56d885c2772a80800000000000000
+      internalID: -8491692379653907630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_31
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 143
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775a55ea6babfbe60800000000000000
+      internalID: 7980302358495470967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_32
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 141
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e70d8044077b2d0800000000000000
+      internalID: -3263015967498666472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_33
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 139
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9833d8db70d5bb540800000000000000
+      internalID: 5024712097088222089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_34
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 143
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c649bffd0a088c890800000000000000
+      internalID: -7437553356161444756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_35
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 144
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 787598ece4539b120800000000000000
+      internalID: 2430032086531921799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_36
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 147
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9c61baa9235e0b0800000000000000
+      internalID: -5700094113490744897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_37
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 148
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfbf6790dc407d4c0800000000000000
+      internalID: -4262933243609285635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_38
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 112
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2360f8be5c6fdb840800000000000000
+      internalID: 5241616871250134578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_39
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bdb6bb66c9e192f0800000000000000
+      internalID: -967735406488011342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_40
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 110
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6f007be2eb67820800000000000000
+      internalID: 2915726916617041626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_41
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 111
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73e59127603078850800000000000000
+      internalID: 6379070723412549175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_42
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38eeb083c1b87c50800000000000000
+      internalID: 6663271101931382846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_43
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 111
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15662edafab657c90800000000000000
+      internalID: -7172708429236902319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_44
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 109
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1ec68d8ec5d5610800000000000000
+      internalID: 1611546396801688040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_45
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d4f481b01dcea70800000000000000
+      internalID: 8857684412713618815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_46
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 113
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530c83e271f7bd4d0800000000000000
+      internalID: -3108751380232749003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_47
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 109
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67b11cfc6c236d30800000000000000
+      internalID: 4423428105605068655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_48
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704c31b4333e8eb20800000000000000
+      internalID: 3164028547670197255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_49
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 115
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8464e22f33eeff0800000000000000
+      internalID: -5009434329331504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_50
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 118
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d4f24d6526800d60800000000000000
+      internalID: 7854425245439161559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_51
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 109
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335f878b790a30de0800000000000000
+      internalID: -1368073288295058125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_52
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf128ef6650abb090800000000000000
+      internalID: -8017638418497920516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_53
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 114
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efc87a163d7eddc0800000000000000
+      internalID: -3612312179778727959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_54
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 109
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23a4e5bb691b0a00800000000000000
+      internalID: 723700115526951726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_55
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811773c40c10d3950800000000000000
+      internalID: 6430297768378986776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_56
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 104
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 234f481854be078c0800000000000000
+      internalID: -4003441384974126030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_57
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 104
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 519ae1f97b87d87f0800000000000000
+      internalID: -608697644581213931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_58
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 104
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69792810c0d0fdb10800000000000000
+      internalID: 2008338304046634902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_59
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 105
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c647f8b5b21304900800000000000000
+      internalID: 666586807140316268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_60
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 105
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2013b8b07b60a3e0800000000000000
+      internalID: -2044516098946953174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_61
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 105
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed64b0dc18a89c510800000000000000
+      internalID: 1569938235210811102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_62
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 105
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f24b5b7e2d0e0c0800000000000000
+      internalID: -4548403731016437980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_63
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 66
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6ad521a7686e470800000000000000
+      internalID: 8423568011895350979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_64
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b8cded18f261280800000000000000
+      internalID: -9073012164455003258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_65
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 64
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b33f07bea146fd20800000000000000
+      internalID: 3311906794628920247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_66
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 66
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e19a85b57713ff70800000000000000
+      internalID: 9219738656481907168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_67
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7852f159a21910920800000000000000
+      internalID: 2954802442608256391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_68
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 65
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaf63d359c52af50800000000000000
+      internalID: 6891172175877176058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_69
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 65
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61fcb2f09519f7fe0800000000000000
+      internalID: -1189071964909875434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_70
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5855ab826aa927830800000000000000
+      internalID: 4067483451907528069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_71
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 66
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74f122e7bb0820e20800000000000000
+      internalID: 3315353818461511495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_72
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 64
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ded90713b64e82450800000000000000
+      internalID: 6064348047296470509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_73
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c894c94199200f750800000000000000
+      internalID: 6336567532209326476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_74
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 66
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7a6b6a2d84c5f30800000000000000
+      internalID: 4565604191824160751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_75
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 63
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64bdf53c5dd60f920800000000000000
+      internalID: 3022036114838903622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_76
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a29ad03ff3e9ef0800000000000000
+      internalID: -99571828616779224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_77
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 67
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2bff9bd452fd3740800000000000000
+      internalID: 5133525596548102958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_78
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 63
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558e8b2192fe293a0800000000000000
+      internalID: -6659997939240736683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_79
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720a79e6b0d72ef60800000000000000
+      internalID: 8062143771000152103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_80
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 68
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221945588f7c11040800000000000000
+      internalID: 4616690963234197794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_81
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 63
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848b26292c41693c0800000000000000
+      internalID: -4353269163894851512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_82
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98860ce257d3d3920800000000000000
+      internalID: 2971598902639224969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_83
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 69
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca54f2793b4f71f30800000000000000
+      internalID: 4546371401026586028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_84
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 63
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5be33a122968fb0800000000000000
+      internalID: -4645865292415715921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_85
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77ede65e65c61e40800000000000000
+      internalID: 5626901862141519740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_86
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 72
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f7f19eb3a697cb0800000000000000
+      internalID: -4865741116850340051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_87
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 72
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd24add6dc7729e0800000000000000
+      internalID: -1646209876497257005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_88
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 63
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8742918a47354cb00800000000000000
+      internalID: 847894390354027640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_89
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c372124788df180800000000000000
+      internalID: -9079951241355248628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_90
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 69
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8eaa368af6cf0910800000000000000
+      internalID: 1805880754894974607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_91
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 63
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ccefacf86e6c420800000000000000
+      internalID: 2650058936014523436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_92
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c90e9dda5a155ef0800000000000000
+      internalID: -120160837487949376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_93
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 68
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83dfedf42c302760800000000000000
+      internalID: 7431005514738160527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_94
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 63
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e963b7425c61e7610800000000000000
+      internalID: 1620757951876380318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_95
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b7a4376fe2abd60800000000000000
+      internalID: 7906683731833420614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_96
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 67
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bff572151ab9450800000000000000
+      internalID: 6096643890501122883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_97
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 78
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b565daf7f4b32b0800000000000000
+      internalID: -5603797901544891574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_98
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 63
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5484eb3a02645600800000000000000
+      internalID: 456097258365289562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_99
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 58
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dac0e813a2ca4c40800000000000000
+      internalID: 5497420300911954642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_100
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 58
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c1926da41f46bd0800000000000000
+      internalID: -2637718178009375671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_101
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 58
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f06f21ceab9b4fdd0800000000000000
+      internalID: -2453131684534356465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_102
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 58
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f605b6fab9a0b780800000000000000
+      internalID: -8669242662220134668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_103
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 58
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9eaf967f6914a80800000000000000
+      internalID: -8484334233610163765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_104
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 59
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b171d08a3c047bfb0800000000000000
+      internalID: -4632162482645035237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_105
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 59
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ab537f9f2a38870800000000000000
+      internalID: 8683963700978498143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_106
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 59
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54dd3ed68b8111c0800000000000000
+      internalID: -4534689938414906274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_107
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 59
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea1de63d83d51850800000000000000
+      internalID: 6347211853313940203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_108
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 59
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b22a87353901cb0800000000000000
+      internalID: -4895250808236266611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_109
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 59
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75bd0467055e53e30800000000000000
+      internalID: 4482741137861303127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_110
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 59
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d438c7b5587756510800000000000000
+      internalID: 1541769862093505357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_111
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 59
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ac9e9e683dd7060800000000000000
+      internalID: 6952945976133405207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_112
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 58
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16eb4d9a9e446ed60800000000000000
+      internalID: 7919092765144956513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_113
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 21
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f688357573190940800000000000000
+      internalID: 5262759034757875444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_114
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 34
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd00c660951aa5ee0800000000000000
+      internalID: -1271526541046841121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_115
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 20
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ad9b7b8b68100540800000000000000
+      internalID: 4972000838797729190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_116
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 19
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66eaacb1b5b138370800000000000000
+      internalID: 8323526614433050214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_117
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 23
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd4f0a0954d56780800000000000000
+      internalID: -8690306427055551044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_118
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 32
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421bdca52526f0e80800000000000000
+      internalID: -8210235489822854876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_119
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 10
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3cc3339cbb8acc0800000000000000
+      internalID: -3699500621062421591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_120
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 17
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb37cc82b7b8a7420800000000000000
+      internalID: 2628566693605831611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_121
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 14
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 766c6bacb04e3ab00800000000000000
+      internalID: 838764694917793383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_122
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 23
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 180c39a7df9409fb0800000000000000
+      internalID: -4643129862786924415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_123
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 17
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0fd55ea5bb6e800800000000000000
+      internalID: 641405996016464040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_124
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 9
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a451872264e882900800000000000000
+      internalID: 659933777286927690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_125
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 13
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f2acea50fd9d8d0800000000000000
+      internalID: -2820978476070588608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: laser-cube_32px_side_no-outline_glow_126
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 13
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fba6428778d6950800000000000000
+      internalID: 6443955591913848716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      laser-cube_32px_side_no-outline_glow_0: -8235430101954130655
+      laser-cube_32px_side_no-outline_glow_1: 5547832491788162960
+      laser-cube_32px_side_no-outline_glow_10: -4702515762858600743
+      laser-cube_32px_side_no-outline_glow_100: -2637718178009375671
+      laser-cube_32px_side_no-outline_glow_101: -2453131684534356465
+      laser-cube_32px_side_no-outline_glow_102: -8669242662220134668
+      laser-cube_32px_side_no-outline_glow_103: -8484334233610163765
+      laser-cube_32px_side_no-outline_glow_104: -4632162482645035237
+      laser-cube_32px_side_no-outline_glow_105: 8683963700978498143
+      laser-cube_32px_side_no-outline_glow_106: -4534689938414906274
+      laser-cube_32px_side_no-outline_glow_107: 6347211853313940203
+      laser-cube_32px_side_no-outline_glow_108: -4895250808236266611
+      laser-cube_32px_side_no-outline_glow_109: 4482741137861303127
+      laser-cube_32px_side_no-outline_glow_11: -8080137966112092282
+      laser-cube_32px_side_no-outline_glow_110: 1541769862093505357
+      laser-cube_32px_side_no-outline_glow_111: 6952945976133405207
+      laser-cube_32px_side_no-outline_glow_112: 7919092765144956513
+      laser-cube_32px_side_no-outline_glow_113: 5262759034757875444
+      laser-cube_32px_side_no-outline_glow_114: -1271526541046841121
+      laser-cube_32px_side_no-outline_glow_115: 4972000838797729190
+      laser-cube_32px_side_no-outline_glow_116: 8323526614433050214
+      laser-cube_32px_side_no-outline_glow_117: -8690306427055551044
+      laser-cube_32px_side_no-outline_glow_118: -8210235489822854876
+      laser-cube_32px_side_no-outline_glow_119: -3699500621062421591
+      laser-cube_32px_side_no-outline_glow_12: -4114287972918932861
+      laser-cube_32px_side_no-outline_glow_120: 2628566693605831611
+      laser-cube_32px_side_no-outline_glow_121: 838764694917793383
+      laser-cube_32px_side_no-outline_glow_122: -4643129862786924415
+      laser-cube_32px_side_no-outline_glow_123: 641405996016464040
+      laser-cube_32px_side_no-outline_glow_124: 659933777286927690
+      laser-cube_32px_side_no-outline_glow_125: -2820978476070588608
+      laser-cube_32px_side_no-outline_glow_126: 6443955591913848716
+      laser-cube_32px_side_no-outline_glow_13: -8751704507942321748
+      laser-cube_32px_side_no-outline_glow_14: -15078991593599709
+      laser-cube_32px_side_no-outline_glow_15: -5462286052350422663
+      laser-cube_32px_side_no-outline_glow_16: 6578175289344496021
+      laser-cube_32px_side_no-outline_glow_17: 8738916156207196923
+      laser-cube_32px_side_no-outline_glow_18: -5310264391890051567
+      laser-cube_32px_side_no-outline_glow_19: -8108116413967480838
+      laser-cube_32px_side_no-outline_glow_2: -9077856025726332637
+      laser-cube_32px_side_no-outline_glow_20: 3141292642159565405
+      laser-cube_32px_side_no-outline_glow_21: 2158733346146477379
+      laser-cube_32px_side_no-outline_glow_22: 1091985247147534737
+      laser-cube_32px_side_no-outline_glow_23: -6961317637493162428
+      laser-cube_32px_side_no-outline_glow_24: -1619591364683280115
+      laser-cube_32px_side_no-outline_glow_25: -3811277789600262074
+      laser-cube_32px_side_no-outline_glow_26: 6492494666076388638
+      laser-cube_32px_side_no-outline_glow_27: 6927827675394619018
+      laser-cube_32px_side_no-outline_glow_28: -9148317489707641322
+      laser-cube_32px_side_no-outline_glow_29: -8028789151826621254
+      laser-cube_32px_side_no-outline_glow_3: 1058224990423684322
+      laser-cube_32px_side_no-outline_glow_30: -8491692379653907630
+      laser-cube_32px_side_no-outline_glow_31: 7980302358495470967
+      laser-cube_32px_side_no-outline_glow_32: -3263015967498666472
+      laser-cube_32px_side_no-outline_glow_33: 5024712097088222089
+      laser-cube_32px_side_no-outline_glow_34: -7437553356161444756
+      laser-cube_32px_side_no-outline_glow_35: 2430032086531921799
+      laser-cube_32px_side_no-outline_glow_36: -5700094113490744897
+      laser-cube_32px_side_no-outline_glow_37: -4262933243609285635
+      laser-cube_32px_side_no-outline_glow_38: 5241616871250134578
+      laser-cube_32px_side_no-outline_glow_39: -967735406488011342
+      laser-cube_32px_side_no-outline_glow_4: -806812539608364272
+      laser-cube_32px_side_no-outline_glow_40: 2915726916617041626
+      laser-cube_32px_side_no-outline_glow_41: 6379070723412549175
+      laser-cube_32px_side_no-outline_glow_42: 6663271101931382846
+      laser-cube_32px_side_no-outline_glow_43: -7172708429236902319
+      laser-cube_32px_side_no-outline_glow_44: 1611546396801688040
+      laser-cube_32px_side_no-outline_glow_45: 8857684412713618815
+      laser-cube_32px_side_no-outline_glow_46: -3108751380232749003
+      laser-cube_32px_side_no-outline_glow_47: 4423428105605068655
+      laser-cube_32px_side_no-outline_glow_48: 3164028547670197255
+      laser-cube_32px_side_no-outline_glow_49: -5009434329331504
+      laser-cube_32px_side_no-outline_glow_5: -8714768721067995374
+      laser-cube_32px_side_no-outline_glow_50: 7854425245439161559
+      laser-cube_32px_side_no-outline_glow_51: -1368073288295058125
+      laser-cube_32px_side_no-outline_glow_52: -8017638418497920516
+      laser-cube_32px_side_no-outline_glow_53: -3612312179778727959
+      laser-cube_32px_side_no-outline_glow_54: 723700115526951726
+      laser-cube_32px_side_no-outline_glow_55: 6430297768378986776
+      laser-cube_32px_side_no-outline_glow_56: -4003441384974126030
+      laser-cube_32px_side_no-outline_glow_57: -608697644581213931
+      laser-cube_32px_side_no-outline_glow_58: 2008338304046634902
+      laser-cube_32px_side_no-outline_glow_59: 666586807140316268
+      laser-cube_32px_side_no-outline_glow_6: 8698222500946941483
+      laser-cube_32px_side_no-outline_glow_60: -2044516098946953174
+      laser-cube_32px_side_no-outline_glow_61: 1569938235210811102
+      laser-cube_32px_side_no-outline_glow_62: -4548403731016437980
+      laser-cube_32px_side_no-outline_glow_63: 8423568011895350979
+      laser-cube_32px_side_no-outline_glow_64: -9073012164455003258
+      laser-cube_32px_side_no-outline_glow_65: 3311906794628920247
+      laser-cube_32px_side_no-outline_glow_66: 9219738656481907168
+      laser-cube_32px_side_no-outline_glow_67: 2954802442608256391
+      laser-cube_32px_side_no-outline_glow_68: 6891172175877176058
+      laser-cube_32px_side_no-outline_glow_69: -1189071964909875434
+      laser-cube_32px_side_no-outline_glow_7: 546861084155196973
+      laser-cube_32px_side_no-outline_glow_70: 4067483451907528069
+      laser-cube_32px_side_no-outline_glow_71: 3315353818461511495
+      laser-cube_32px_side_no-outline_glow_72: 6064348047296470509
+      laser-cube_32px_side_no-outline_glow_73: 6336567532209326476
+      laser-cube_32px_side_no-outline_glow_74: 4565604191824160751
+      laser-cube_32px_side_no-outline_glow_75: 3022036114838903622
+      laser-cube_32px_side_no-outline_glow_76: -99571828616779224
+      laser-cube_32px_side_no-outline_glow_77: 5133525596548102958
+      laser-cube_32px_side_no-outline_glow_78: -6659997939240736683
+      laser-cube_32px_side_no-outline_glow_79: 8062143771000152103
+      laser-cube_32px_side_no-outline_glow_8: -6345651396983142779
+      laser-cube_32px_side_no-outline_glow_80: 4616690963234197794
+      laser-cube_32px_side_no-outline_glow_81: -4353269163894851512
+      laser-cube_32px_side_no-outline_glow_82: 2971598902639224969
+      laser-cube_32px_side_no-outline_glow_83: 4546371401026586028
+      laser-cube_32px_side_no-outline_glow_84: -4645865292415715921
+      laser-cube_32px_side_no-outline_glow_85: 5626901862141519740
+      laser-cube_32px_side_no-outline_glow_86: -4865741116850340051
+      laser-cube_32px_side_no-outline_glow_87: -1646209876497257005
+      laser-cube_32px_side_no-outline_glow_88: 847894390354027640
+      laser-cube_32px_side_no-outline_glow_89: -9079951241355248628
+      laser-cube_32px_side_no-outline_glow_9: 4963336769218583228
+      laser-cube_32px_side_no-outline_glow_90: 1805880754894974607
+      laser-cube_32px_side_no-outline_glow_91: 2650058936014523436
+      laser-cube_32px_side_no-outline_glow_92: -120160837487949376
+      laser-cube_32px_side_no-outline_glow_93: 7431005514738160527
+      laser-cube_32px_side_no-outline_glow_94: 1620757951876380318
+      laser-cube_32px_side_no-outline_glow_95: 7906683731833420614
+      laser-cube_32px_side_no-outline_glow_96: 6096643890501122883
+      laser-cube_32px_side_no-outline_glow_97: -5603797901544891574
+      laser-cube_32px_side_no-outline_glow_98: 456097258365289562
+      laser-cube_32px_side_no-outline_glow_99: 5497420300911954642
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,607 @@
+{
+  "frames": [
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_00.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "8ea0c5dafc29b2bd",
+        "index": 0,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "shield-cell_Idle_East_01.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 16,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "f813188804ea18bc",
+        "index": 1,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_02.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 32,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "c4539597e04ccfb8",
+        "index": 2,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_03.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 48,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "f35fa65e22b4e11f",
+        "index": 3,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "shield-cell_Idle_East_04.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 64,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "68763b0b9dd45f53",
+        "index": 4,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_05.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 80,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "1fb190845b9d190f",
+        "index": 5,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_06.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 96,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "a79a2c9da9d9605c",
+        "index": 6,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "shield-cell_Idle_East_07.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 112,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "39f36d54b1053436",
+        "index": 7,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_08.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 128,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "d82cecee8cc82e92",
+        "index": 8,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_09.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 144,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "39c7f31d200e5f9d",
+        "index": 9,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "shield-cell_Idle_East_10.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 160,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "27666d4906e478f1",
+        "index": 10,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_11.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 176,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "63afece1ac44288d",
+        "index": 11,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_12.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 192,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "e97a816a55f47bd6",
+        "index": 12,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "shield-cell_Idle_East_13.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 208,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "9f4fea5be8e06a98",
+        "index": 13,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_14.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 224,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "9332cf7e64df314c",
+        "index": 14,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "shield-cell_Idle_East_15.png",
+      "frame": {
+        "h": 14,
+        "w": 16,
+        "x": 240,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "2776199557054cab",
+        "index": 15,
+        "pivot": {
+          "x": 8,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 14,
+        "w": 16
+      },
+      "spriteSourceSize": {
+        "h": 14,
+        "w": 16,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "app": "Pixor",
+    "format": "I8",
+    "frameTags": [
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 0,
+        "name": "Idle_East",
+        "to": 15
+      }
+    ],
+    "image": "shield-cell_32px_side_outline_lit.png",
+    "layers": [
+      {
+        "blendMode": "normal",
+        "name": "final",
+        "opacity": 255
+      }
+    ],
+    "pixor": {
+      "cell": {
+        "h": 14,
+        "w": 16
+      },
+      "emission": "s_emission.png",
+      "pivot": {
+        "x": 8,
+        "y": 9
+      }
+    },
+    "scale": "1",
+    "size": {
+      "h": 14,
+      "w": 256
+    },
+    "slices": [
+      {
+        "color": "#0000ffff",
+        "keys": [
+          {
+            "bounds": {
+              "h": 14,
+              "w": 16,
+              "x": 0,
+              "y": 0
+            },
+            "frame": 0,
+            "pivot": {
+              "x": 8,
+              "y": 9
+            }
+          }
+        ],
+        "name": "pivot"
+      }
+    ],
+    "version": "2.4.0"
+  }
+}

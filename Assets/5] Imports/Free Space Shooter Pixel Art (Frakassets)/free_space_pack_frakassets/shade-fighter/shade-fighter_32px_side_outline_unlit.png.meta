@@ -1,0 +1,1040 @@
+fileFormatVersion: 2
+guid: acd5686e60966ca8b96060fc5f6233af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7088062704377314697
+    second: shade-fighter_32px_side_outline_unlit_0
+  - first:
+      213: 8542380562899517822
+    second: shade-fighter_32px_side_outline_unlit_1
+  - first:
+      213: -5218950898803124981
+    second: shade-fighter_32px_side_outline_unlit_2
+  - first:
+      213: -5243249503747227088
+    second: shade-fighter_32px_side_outline_unlit_3
+  - first:
+      213: -687263342535922965
+    second: shade-fighter_32px_side_outline_unlit_4
+  - first:
+      213: 6865735362620968356
+    second: shade-fighter_32px_side_outline_unlit_5
+  - first:
+      213: 4077158727112330013
+    second: shade-fighter_32px_side_outline_unlit_6
+  - first:
+      213: -917382580658658825
+    second: shade-fighter_32px_side_outline_unlit_7
+  - first:
+      213: -3324966714093203384
+    second: shade-fighter_32px_side_outline_unlit_8
+  - first:
+      213: 6936286639599542631
+    second: shade-fighter_32px_side_outline_unlit_9
+  - first:
+      213: 5312661319945011211
+    second: shade-fighter_32px_side_outline_unlit_10
+  - first:
+      213: 2200193852560928776
+    second: shade-fighter_32px_side_outline_unlit_11
+  - first:
+      213: 2090215359212399394
+    second: shade-fighter_32px_side_outline_unlit_12
+  - first:
+      213: -3027309073138738885
+    second: shade-fighter_32px_side_outline_unlit_13
+  - first:
+      213: 6733150530282458811
+    second: shade-fighter_32px_side_outline_unlit_14
+  - first:
+      213: 1789619487491382970
+    second: shade-fighter_32px_side_outline_unlit_15
+  - first:
+      213: 1841364154074477028
+    second: shade-fighter_32px_side_outline_unlit_16
+  - first:
+      213: 7385261534324437856
+    second: shade-fighter_32px_side_outline_unlit_17
+  - first:
+      213: -47026265416336421
+    second: shade-fighter_32px_side_outline_unlit_18
+  - first:
+      213: -4841130125311571109
+    second: shade-fighter_32px_side_outline_unlit_19
+  - first:
+      213: 3108052391101933735
+    second: shade-fighter_32px_side_outline_unlit_20
+  - first:
+      213: 3084916892364425851
+    second: shade-fighter_32px_side_outline_unlit_21
+  - first:
+      213: -1295341108140647023
+    second: shade-fighter_32px_side_outline_unlit_22
+  - first:
+      213: -7067025178061026673
+    second: shade-fighter_32px_side_outline_unlit_23
+  - first:
+      213: -439830383358852833
+    second: shade-fighter_32px_side_outline_unlit_24
+  - first:
+      213: 7086293609845005993
+    second: shade-fighter_32px_side_outline_unlit_25
+  - first:
+      213: -4450215114494282117
+    second: shade-fighter_32px_side_outline_unlit_26
+  - first:
+      213: 8380199047484072699
+    second: shade-fighter_32px_side_outline_unlit_27
+  - first:
+      213: -8307084171631492579
+    second: shade-fighter_32px_side_outline_unlit_28
+  - first:
+      213: 6776186152970221927
+    second: shade-fighter_32px_side_outline_unlit_29
+  - first:
+      213: 5518390350237075511
+    second: shade-fighter_32px_side_outline_unlit_30
+  - first:
+      213: -671067228686269765
+    second: shade-fighter_32px_side_outline_unlit_31
+  - first:
+      213: -5901722646876620278
+    second: shade-fighter_32px_side_outline_unlit_32
+  - first:
+      213: 6776085543589244121
+    second: shade-fighter_32px_side_outline_unlit_33
+  - first:
+      213: 4017183339403433103
+    second: shade-fighter_32px_side_outline_unlit_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 126
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98dba18b97bdd5260800000000000000
+      internalID: 7088062704377314697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_1
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 126
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71c3dbccd1ac8670800000000000000
+      internalID: 8542380562899517822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_2
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 125
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0552a80fcf8297b0800000000000000
+      internalID: -5218950898803124981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_3
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 124
+        width: 43
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03247643b5c3c37b0800000000000000
+      internalID: -5243249503747227088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_4
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 122
+        width: 45
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beaaff891a95676f0800000000000000
+      internalID: -687263342535922965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_5
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 126
+        width: 65
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad4cd2afedf74f50800000000000000
+      internalID: 6865735362620968356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_6
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 126
+        width: 49
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b0a66b24af49830800000000000000
+      internalID: 4077158727112330013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_7
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 148
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1a5b4476dc443f0800000000000000
+      internalID: -917382580658658825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_8
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 124
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8401a74d3685bd1d0800000000000000
+      internalID: -3324966714093203384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_9
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 128
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7616e9dd2f3a24060800000000000000
+      internalID: 6936286639599542631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_10
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 129
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00c743a25d5ab940800000000000000
+      internalID: 5312661319945011211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_11
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 124
+        width: 13
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80074ead6a8a88e10800000000000000
+      internalID: 2200193852560928776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_12
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 131
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22babe57bcfe10d10800000000000000
+      internalID: 2090215359212399394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_13
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 136
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b399f36ff66dcf5d0800000000000000
+      internalID: -3027309073138738885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_14
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 132
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbe08b8cbb4f07d50800000000000000
+      internalID: 6733150530282458811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_15
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 133
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe5a0b217106d810800000000000000
+      internalID: 1789619487491382970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_16
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 124
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e13fb131f6dd8910800000000000000
+      internalID: 1841364154074477028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_17
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 86
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 063b3c69c38bd7660800000000000000
+      internalID: 7385261534324437856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_18
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 86
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbfeba5cdde85ff0800000000000000
+      internalID: -47026265416336421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_19
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 86
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b8c59ecc9d0dcb0800000000000000
+      internalID: -4841130125311571109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_20
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 86
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a82feabe25022b20800000000000000
+      internalID: 3108052391101933735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_21
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 86
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7acbfaa193dfca20800000000000000
+      internalID: 3084916892364425851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_22
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 86
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19dd05a0026060ee0800000000000000
+      internalID: -1295341108140647023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_23
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 46
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a4ee21b02eced90800000000000000
+      internalID: -7067025178061026673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_24
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 46
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11c87eb89865e9f0800000000000000
+      internalID: -439830383358852833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_25
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 47
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae9eec4e72975260800000000000000
+      internalID: 7086293609845005993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_26
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 46
+        width: 37
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b767e7e7ee8ad32c0800000000000000
+      internalID: -4450215114494282117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_27
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 46
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2ea5c22a27c4470800000000000000
+      internalID: 8380199047484072699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_28
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 45
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1282ae65fe47bc80800000000000000
+      internalID: -8307084171631492579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_29
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 45
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769f5b38769d90e50800000000000000
+      internalID: 6776186152970221927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_30
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 45
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73803dd29c2459c40800000000000000
+      internalID: 5518390350237075511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_31
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 8
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2cfb539e3efa6f0800000000000000
+      internalID: -671067228686269765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_32
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 4
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0a7a06758ed81ea0800000000000000
+      internalID: -5901722646876620278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_33
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 6
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dceb4196ed790e50800000000000000
+      internalID: 6776085543589244121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shade-fighter_32px_side_outline_unlit_34
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 6
+        width: 37
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8452c696f6efb730800000000000000
+      internalID: 4017183339403433103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shade-fighter_32px_side_outline_unlit_0: 7088062704377314697
+      shade-fighter_32px_side_outline_unlit_1: 8542380562899517822
+      shade-fighter_32px_side_outline_unlit_10: 5312661319945011211
+      shade-fighter_32px_side_outline_unlit_11: 2200193852560928776
+      shade-fighter_32px_side_outline_unlit_12: 2090215359212399394
+      shade-fighter_32px_side_outline_unlit_13: -3027309073138738885
+      shade-fighter_32px_side_outline_unlit_14: 6733150530282458811
+      shade-fighter_32px_side_outline_unlit_15: 1789619487491382970
+      shade-fighter_32px_side_outline_unlit_16: 1841364154074477028
+      shade-fighter_32px_side_outline_unlit_17: 7385261534324437856
+      shade-fighter_32px_side_outline_unlit_18: -47026265416336421
+      shade-fighter_32px_side_outline_unlit_19: -4841130125311571109
+      shade-fighter_32px_side_outline_unlit_2: -5218950898803124981
+      shade-fighter_32px_side_outline_unlit_20: 3108052391101933735
+      shade-fighter_32px_side_outline_unlit_21: 3084916892364425851
+      shade-fighter_32px_side_outline_unlit_22: -1295341108140647023
+      shade-fighter_32px_side_outline_unlit_23: -7067025178061026673
+      shade-fighter_32px_side_outline_unlit_24: -439830383358852833
+      shade-fighter_32px_side_outline_unlit_25: 7086293609845005993
+      shade-fighter_32px_side_outline_unlit_26: -4450215114494282117
+      shade-fighter_32px_side_outline_unlit_27: 8380199047484072699
+      shade-fighter_32px_side_outline_unlit_28: -8307084171631492579
+      shade-fighter_32px_side_outline_unlit_29: 6776186152970221927
+      shade-fighter_32px_side_outline_unlit_3: -5243249503747227088
+      shade-fighter_32px_side_outline_unlit_30: 5518390350237075511
+      shade-fighter_32px_side_outline_unlit_31: -671067228686269765
+      shade-fighter_32px_side_outline_unlit_32: -5901722646876620278
+      shade-fighter_32px_side_outline_unlit_33: 6776085543589244121
+      shade-fighter_32px_side_outline_unlit_34: 4017183339403433103
+      shade-fighter_32px_side_outline_unlit_4: -687263342535922965
+      shade-fighter_32px_side_outline_unlit_5: 6865735362620968356
+      shade-fighter_32px_side_outline_unlit_6: 4077158727112330013
+      shade-fighter_32px_side_outline_unlit_7: -917382580658658825
+      shade-fighter_32px_side_outline_unlit_8: -3324966714093203384
+      shade-fighter_32px_side_outline_unlit_9: 6936286639599542631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

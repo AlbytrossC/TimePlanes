@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: 1c4ae8c74027e3f62bafd1bca3f84a81
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3594836571759773575
+    second: arrow-interceptor_32px_side_normal_0
+  - first:
+      213: 1680604694231275171
+    second: arrow-interceptor_32px_side_normal_1
+  - first:
+      213: -9051973529372717596
+    second: arrow-interceptor_32px_side_normal_2
+  - first:
+      213: 8273913582497339658
+    second: arrow-interceptor_32px_side_normal_3
+  - first:
+      213: 3072283868825611525
+    second: arrow-interceptor_32px_side_normal_4
+  - first:
+      213: 982845238398803368
+    second: arrow-interceptor_32px_side_normal_5
+  - first:
+      213: 8287508833044829652
+    second: arrow-interceptor_32px_side_normal_6
+  - first:
+      213: 2874684057073913413
+    second: arrow-interceptor_32px_side_normal_7
+  - first:
+      213: 8409512183005439007
+    second: arrow-interceptor_32px_side_normal_8
+  - first:
+      213: 3671196340924424354
+    second: arrow-interceptor_32px_side_normal_9
+  - first:
+      213: 8221922382899858259
+    second: arrow-interceptor_32px_side_normal_10
+  - first:
+      213: 5817288794918630216
+    second: arrow-interceptor_32px_side_normal_11
+  - first:
+      213: 6729443584778244202
+    second: arrow-interceptor_32px_side_normal_12
+  - first:
+      213: -1937544724387341248
+    second: arrow-interceptor_32px_side_normal_13
+  - first:
+      213: -6087538457953076653
+    second: arrow-interceptor_32px_side_normal_14
+  - first:
+      213: -518056174857879737
+    second: arrow-interceptor_32px_side_normal_15
+  - first:
+      213: -804112275014266821
+    second: arrow-interceptor_32px_side_normal_16
+  - first:
+      213: -6613224315246464206
+    second: arrow-interceptor_32px_side_normal_17
+  - first:
+      213: -3197940114520174424
+    second: arrow-interceptor_32px_side_normal_18
+  - first:
+      213: -4179972660015619075
+    second: arrow-interceptor_32px_side_normal_19
+  - first:
+      213: 3385991929568997997
+    second: arrow-interceptor_32px_side_normal_20
+  - first:
+      213: 5691159874268300066
+    second: arrow-interceptor_32px_side_normal_21
+  - first:
+      213: 2863165883399289471
+    second: arrow-interceptor_32px_side_normal_22
+  - first:
+      213: -5522578285478726751
+    second: arrow-interceptor_32px_side_normal_23
+  - first:
+      213: -4676508872448506487
+    second: arrow-interceptor_32px_side_normal_24
+  - first:
+      213: -4252459875189951836
+    second: arrow-interceptor_32px_side_normal_25
+  - first:
+      213: 2719040843329805232
+    second: arrow-interceptor_32px_side_normal_26
+  - first:
+      213: -233349546228962953
+    second: arrow-interceptor_32px_side_normal_27
+  - first:
+      213: -7815493151039439324
+    second: arrow-interceptor_32px_side_normal_28
+  - first:
+      213: 7324723663335739806
+    second: arrow-interceptor_32px_side_normal_29
+  - first:
+      213: -4800794335862175744
+    second: arrow-interceptor_32px_side_normal_30
+  - first:
+      213: -1433831215159469447
+    second: arrow-interceptor_32px_side_normal_31
+  - first:
+      213: 3688147002117158144
+    second: arrow-interceptor_32px_side_normal_32
+  - first:
+      213: -7268570846127980723
+    second: arrow-interceptor_32px_side_normal_33
+  - first:
+      213: 1795203805864554937
+    second: arrow-interceptor_32px_side_normal_34
+  - first:
+      213: 1489603375714499010
+    second: arrow-interceptor_32px_side_normal_35
+  - first:
+      213: -3075739406039983054
+    second: arrow-interceptor_32px_side_normal_36
+  - first:
+      213: -4034780257900214560
+    second: arrow-interceptor_32px_side_normal_37
+  - first:
+      213: 2529552935775120244
+    second: arrow-interceptor_32px_side_normal_38
+  - first:
+      213: 6875643586514145
+    second: arrow-interceptor_32px_side_normal_39
+  - first:
+      213: -3593743725913579705
+    second: arrow-interceptor_32px_side_normal_40
+  - first:
+      213: 5732196233680914210
+    second: arrow-interceptor_32px_side_normal_41
+  - first:
+      213: -3633356746526481872
+    second: arrow-interceptor_32px_side_normal_42
+  - first:
+      213: 5333084539470591621
+    second: arrow-interceptor_32px_side_normal_43
+  - first:
+      213: 6548579973733300590
+    second: arrow-interceptor_32px_side_normal_44
+  - first:
+      213: 7725751978077004433
+    second: arrow-interceptor_32px_side_normal_45
+  - first:
+      213: 7749909626558983147
+    second: arrow-interceptor_32px_side_normal_46
+  - first:
+      213: -1159360859831224053
+    second: arrow-interceptor_32px_side_normal_47
+  - first:
+      213: 3627939245002097992
+    second: arrow-interceptor_32px_side_normal_48
+  - first:
+      213: 3113539410262213786
+    second: arrow-interceptor_32px_side_normal_49
+  - first:
+      213: -5535663217796147404
+    second: arrow-interceptor_32px_side_normal_50
+  - first:
+      213: 8022878480914133902
+    second: arrow-interceptor_32px_side_normal_51
+  - first:
+      213: 8463751224722272597
+    second: arrow-interceptor_32px_side_normal_52
+  - first:
+      213: -6092464364245801988
+    second: arrow-interceptor_32px_side_normal_53
+  - first:
+      213: 331440044544482451
+    second: arrow-interceptor_32px_side_normal_54
+  - first:
+      213: -1520008802833168481
+    second: arrow-interceptor_32px_side_normal_55
+  - first:
+      213: 6907539392774026128
+    second: arrow-interceptor_32px_side_normal_56
+  - first:
+      213: 6997115804700677190
+    second: arrow-interceptor_32px_side_normal_57
+  - first:
+      213: 752096841004386487
+    second: arrow-interceptor_32px_side_normal_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 113
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 978fcaa2f239c1ec0800000000000000
+      internalID: -3594836571759773575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 112
+        width: 35
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6528fa015b25710800000000000000
+      internalID: 1680604694231275171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_2
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 110
+        width: 44
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ed0081d80ee06280800000000000000
+      internalID: -9051973529372717596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_3
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 109
+        width: 39
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a099803f098d2d270800000000000000
+      internalID: 8273913582497339658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_4
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 117
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d638aa6e1f2aa20800000000000000
+      internalID: 3072283868825611525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_5
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 106
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8add1f77984c3ad00800000000000000
+      internalID: 982845238398803368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_6
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 127
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d59c82ef55230370800000000000000
+      internalID: 8287508833044829652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_7
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 117
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e8e5f4bede4e720800000000000000
+      internalID: 2874684057073913413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_8
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 127
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f14eb5266c694b470800000000000000
+      internalID: 8409512183005439007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_9
+      rect:
+        serializedVersion: 2
+        x: 459
+        y: 121
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0a3890f95b2f230800000000000000
+      internalID: 3671196340924424354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_10
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 131
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b449b78d22a1270800000000000000
+      internalID: 8221922382899858259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_11
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 110
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8433cf076592bb050800000000000000
+      internalID: 5817288794918630216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_12
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 128
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a601db64949c36d50800000000000000
+      internalID: 6729443584778244202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_13
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 121
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cd576b6557c15e0800000000000000
+      internalID: -1937544724387341248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_14
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 131
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a7d219608b48ba0800000000000000
+      internalID: -6087538457953076653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_15
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 110
+        width: 46
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ff5eb57ae7fc8f0800000000000000
+      internalID: -518056174857879737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_16
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 122
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b305e30752837d4f0800000000000000
+      internalID: -804112275014266821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_17
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 132
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23332cd068b1934a0800000000000000
+      internalID: -6613224315246464206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_18
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 130
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a09d05c862ae93d0800000000000000
+      internalID: -3197940114520174424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_19
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 116
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3acec1301cdf5c0800000000000000
+      internalID: -4179972660015619075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_20
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 118
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62bc4e58b57dfe20800000000000000
+      internalID: 3385991929568997997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_21
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 132
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22308b9a0cf0bfe40800000000000000
+      internalID: 5691159874268300066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_22
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 117
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7a380583320cb720800000000000000
+      internalID: 2863165883399289471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_23
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 120
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a331c92f4cdb53b0800000000000000
+      internalID: -5522578285478726751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_24
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 117
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9858ebc25f3b91fb0800000000000000
+      internalID: -4676508872448506487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_25
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 110
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a273b5264a3cf4c0800000000000000
+      internalID: -4252459875189951836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_26
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 121
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb937cad39fbb520800000000000000
+      internalID: 2719040843329805232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_27
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 111
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7792684f2d9f2ccf0800000000000000
+      internalID: -233349546228962953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_28
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 121
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ebbcb236ac98390800000000000000
+      internalID: -7815493151039439324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_29
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 117
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e91560f1d55a6a560800000000000000
+      internalID: 7324723663335739806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_30
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 121
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0084a3bbcf6206db0800000000000000
+      internalID: -4800794335862175744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_31
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 117
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a9d884b120a1ce0800000000000000
+      internalID: -1433831215159469447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_32
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 117
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0057d94682eee2330800000000000000
+      internalID: 3688147002117158144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_33
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 114
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4ff7c37359d02b90800000000000000
+      internalID: -7268570846127980723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_34
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 121
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b17cfb9958d9e810800000000000000
+      internalID: 1795203805864554937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_35
+      rect:
+        serializedVersion: 2
+        x: 676
+        y: 117
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c97fa1c0622ca410800000000000000
+      internalID: 1489603375714499010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_36
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 122
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cd0516e47c055d0800000000000000
+      internalID: -3075739406039983054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_37
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 112
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6491d8bb49108c0800000000000000
+      internalID: -4034780257900214560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_38
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 112
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b2c613ef6ca1320800000000000000
+      internalID: 2529552935775120244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_39
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 110
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ec83958c5d681000800000000000000
+      internalID: 6875643586514145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_40
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 111
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fd12b2f15702ec0800000000000000
+      internalID: -3593743725913579705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_41
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 79
+        width: 39
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2270263aa1adc8f40800000000000000
+      internalID: 5732196233680914210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_42
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 79
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03225051a49b39dc0800000000000000
+      internalID: -3633356746526481872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_43
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 79
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 586b54cf12ce20a40800000000000000
+      internalID: 5333084539470591621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_44
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 79
+        width: 39
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e693c9d4aca31ea50800000000000000
+      internalID: 6548579973733300590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_45
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 79
+        width: 42
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1922d04cd72673b60800000000000000
+      internalID: 7725751978077004433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_46
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 79
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebad6c9eb53d8b60800000000000000
+      internalID: 7749909626558983147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_47
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 44
+        width: 39
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09b447c07f19efe0800000000000000
+      internalID: -1159360859831224053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_48
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 44
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8458c0d8587095230800000000000000
+      internalID: 3627939245002097992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_49
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 44
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94cbdee893853b20800000000000000
+      internalID: 3113539410262213786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_50
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 44
+        width: 41
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4379013f1af5d23b0800000000000000
+      internalID: -5535663217796147404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_51
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 44
+        width: 39
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83330ba87df65f60800000000000000
+      internalID: 8022878480914133902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_52
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 43
+        width: 42
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55139d065e8457570800000000000000
+      internalID: 8463751224722272597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_53
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 43
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf32762a0f7337ba0800000000000000
+      internalID: -6092464364245801988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_54
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 43
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39cd967e6f2899400800000000000000
+      internalID: 331440044544482451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_55
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 10
+        width: 39
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9789a31c08d7eae0800000000000000
+      internalID: -1520008802833168481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_56
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 8
+        width: 40
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0933052ea728cdf50800000000000000
+      internalID: 6907539392774026128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_57
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 9
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 644947780cfba1160800000000000000
+      internalID: 6997115804700677190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: arrow-interceptor_32px_side_normal_58
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 9
+        width: 39
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b882c4971cff6a00800000000000000
+      internalID: 752096841004386487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      arrow-interceptor_32px_side_normal_0: -3594836571759773575
+      arrow-interceptor_32px_side_normal_1: 1680604694231275171
+      arrow-interceptor_32px_side_normal_10: 8221922382899858259
+      arrow-interceptor_32px_side_normal_11: 5817288794918630216
+      arrow-interceptor_32px_side_normal_12: 6729443584778244202
+      arrow-interceptor_32px_side_normal_13: -1937544724387341248
+      arrow-interceptor_32px_side_normal_14: -6087538457953076653
+      arrow-interceptor_32px_side_normal_15: -518056174857879737
+      arrow-interceptor_32px_side_normal_16: -804112275014266821
+      arrow-interceptor_32px_side_normal_17: -6613224315246464206
+      arrow-interceptor_32px_side_normal_18: -3197940114520174424
+      arrow-interceptor_32px_side_normal_19: -4179972660015619075
+      arrow-interceptor_32px_side_normal_2: -9051973529372717596
+      arrow-interceptor_32px_side_normal_20: 3385991929568997997
+      arrow-interceptor_32px_side_normal_21: 5691159874268300066
+      arrow-interceptor_32px_side_normal_22: 2863165883399289471
+      arrow-interceptor_32px_side_normal_23: -5522578285478726751
+      arrow-interceptor_32px_side_normal_24: -4676508872448506487
+      arrow-interceptor_32px_side_normal_25: -4252459875189951836
+      arrow-interceptor_32px_side_normal_26: 2719040843329805232
+      arrow-interceptor_32px_side_normal_27: -233349546228962953
+      arrow-interceptor_32px_side_normal_28: -7815493151039439324
+      arrow-interceptor_32px_side_normal_29: 7324723663335739806
+      arrow-interceptor_32px_side_normal_3: 8273913582497339658
+      arrow-interceptor_32px_side_normal_30: -4800794335862175744
+      arrow-interceptor_32px_side_normal_31: -1433831215159469447
+      arrow-interceptor_32px_side_normal_32: 3688147002117158144
+      arrow-interceptor_32px_side_normal_33: -7268570846127980723
+      arrow-interceptor_32px_side_normal_34: 1795203805864554937
+      arrow-interceptor_32px_side_normal_35: 1489603375714499010
+      arrow-interceptor_32px_side_normal_36: -3075739406039983054
+      arrow-interceptor_32px_side_normal_37: -4034780257900214560
+      arrow-interceptor_32px_side_normal_38: 2529552935775120244
+      arrow-interceptor_32px_side_normal_39: 6875643586514145
+      arrow-interceptor_32px_side_normal_4: 3072283868825611525
+      arrow-interceptor_32px_side_normal_40: -3593743725913579705
+      arrow-interceptor_32px_side_normal_41: 5732196233680914210
+      arrow-interceptor_32px_side_normal_42: -3633356746526481872
+      arrow-interceptor_32px_side_normal_43: 5333084539470591621
+      arrow-interceptor_32px_side_normal_44: 6548579973733300590
+      arrow-interceptor_32px_side_normal_45: 7725751978077004433
+      arrow-interceptor_32px_side_normal_46: 7749909626558983147
+      arrow-interceptor_32px_side_normal_47: -1159360859831224053
+      arrow-interceptor_32px_side_normal_48: 3627939245002097992
+      arrow-interceptor_32px_side_normal_49: 3113539410262213786
+      arrow-interceptor_32px_side_normal_5: 982845238398803368
+      arrow-interceptor_32px_side_normal_50: -5535663217796147404
+      arrow-interceptor_32px_side_normal_51: 8022878480914133902
+      arrow-interceptor_32px_side_normal_52: 8463751224722272597
+      arrow-interceptor_32px_side_normal_53: -6092464364245801988
+      arrow-interceptor_32px_side_normal_54: 331440044544482451
+      arrow-interceptor_32px_side_normal_55: -1520008802833168481
+      arrow-interceptor_32px_side_normal_56: 6907539392774026128
+      arrow-interceptor_32px_side_normal_57: 6997115804700677190
+      arrow-interceptor_32px_side_normal_58: 752096841004386487
+      arrow-interceptor_32px_side_normal_6: 8287508833044829652
+      arrow-interceptor_32px_side_normal_7: 2874684057073913413
+      arrow-interceptor_32px_side_normal_8: 8409512183005439007
+      arrow-interceptor_32px_side_normal_9: 3671196340924424354
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

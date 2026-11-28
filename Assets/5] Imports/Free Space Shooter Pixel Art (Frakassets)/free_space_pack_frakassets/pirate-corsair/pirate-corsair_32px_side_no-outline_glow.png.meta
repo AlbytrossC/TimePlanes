@@ -1,0 +1,676 @@
+fileFormatVersion: 2
+guid: 9c3f8b005c4b13adc8b3b948115bafbb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4284542257757358900
+    second: pirate-corsair_32px_side_no-outline_glow_0
+  - first:
+      213: -1970385777944353940
+    second: pirate-corsair_32px_side_no-outline_glow_1
+  - first:
+      213: 5708386024584574682
+    second: pirate-corsair_32px_side_no-outline_glow_2
+  - first:
+      213: 129002439363712824
+    second: pirate-corsair_32px_side_no-outline_glow_3
+  - first:
+      213: 7543557240980701842
+    second: pirate-corsair_32px_side_no-outline_glow_4
+  - first:
+      213: 3166483570939133780
+    second: pirate-corsair_32px_side_no-outline_glow_5
+  - first:
+      213: 7238656397607362742
+    second: pirate-corsair_32px_side_no-outline_glow_6
+  - first:
+      213: -4543337395363877589
+    second: pirate-corsair_32px_side_no-outline_glow_7
+  - first:
+      213: 4913099709677130008
+    second: pirate-corsair_32px_side_no-outline_glow_8
+  - first:
+      213: -6886285844716833895
+    second: pirate-corsair_32px_side_no-outline_glow_9
+  - first:
+      213: -5666232295035652082
+    second: pirate-corsair_32px_side_no-outline_glow_10
+  - first:
+      213: -2995307249376877879
+    second: pirate-corsair_32px_side_no-outline_glow_11
+  - first:
+      213: 5039007506821753862
+    second: pirate-corsair_32px_side_no-outline_glow_12
+  - first:
+      213: -3484306419413312323
+    second: pirate-corsair_32px_side_no-outline_glow_13
+  - first:
+      213: 7768890439778653803
+    second: pirate-corsair_32px_side_no-outline_glow_14
+  - first:
+      213: 6572476515849022128
+    second: pirate-corsair_32px_side_no-outline_glow_15
+  - first:
+      213: -1678909786354644343
+    second: pirate-corsair_32px_side_no-outline_glow_16
+  - first:
+      213: 6537296245118024726
+    second: pirate-corsair_32px_side_no-outline_glow_17
+  - first:
+      213: 1856074996225224256
+    second: pirate-corsair_32px_side_no-outline_glow_18
+  - first:
+      213: 924102487279719669
+    second: pirate-corsair_32px_side_no-outline_glow_19
+  - first:
+      213: 3924476376971122184
+    second: pirate-corsair_32px_side_no-outline_glow_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 146
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4f83d548f3a84c0800000000000000
+      internalID: -4284542257757358900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 140
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6325231398c7a4e0800000000000000
+      internalID: -1970385777944353940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 139
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6fa2458d2483f40800000000000000
+      internalID: 5708386024584574682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_3
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 136
+        width: 36
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837de6df80f4ac100800000000000000
+      internalID: 129002439363712824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_4
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 134
+        width: 42
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2920b7bd75910b860800000000000000
+      internalID: 7543557240980701842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_5
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 103
+        width: 37
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fffe0f70c91fb20800000000000000
+      internalID: 3166483570939133780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_6
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 136
+        width: 39
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b0ee7e34afd47460800000000000000
+      internalID: 7238656397607362742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_7
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 60
+        width: 294
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d6696e5b2d2f0c0800000000000000
+      internalID: -4543337395363877589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 98
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 811516db726de2440800000000000000
+      internalID: 4913099709677130008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_9
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 60
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9933ad3628ffe60a0800000000000000
+      internalID: -6886285844716833895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_10
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 99
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e08bd87afbf7d51b0800000000000000
+      internalID: -5666232295035652082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_11
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 14
+        width: 25
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c22dbf2de78e66d0800000000000000
+      internalID: -2995307249376877879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_12
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 99
+        width: 33
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c23a031a62ee540800000000000000
+      internalID: 5039007506821753862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_13
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 60
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc914ea5c145afc0800000000000000
+      internalID: -3484306419413312323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_14
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 60
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b665fe191b4a0db60800000000000000
+      internalID: 7768890439778653803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_15
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 103
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba27c59190263b50800000000000000
+      internalID: 6572476515849022128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_16
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 60
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a876ec17053b8e0800000000000000
+      internalID: -1678909786354644343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_17
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 60
+        width: 6
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c31c18c4429ba50800000000000000
+      internalID: 6537296245118024726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_18
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 17
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e2d7a006a12c910800000000000000
+      internalID: 1856074996225224256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_19
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 13
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4dc5ae05213dc00800000000000000
+      internalID: 924102487279719669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_32px_side_no-outline_glow_20
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 17
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80696cad87a867630800000000000000
+      internalID: 3924476376971122184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pirate-corsair_32px_side_no-outline_glow_0: -4284542257757358900
+      pirate-corsair_32px_side_no-outline_glow_1: -1970385777944353940
+      pirate-corsair_32px_side_no-outline_glow_10: -5666232295035652082
+      pirate-corsair_32px_side_no-outline_glow_11: -2995307249376877879
+      pirate-corsair_32px_side_no-outline_glow_12: 5039007506821753862
+      pirate-corsair_32px_side_no-outline_glow_13: -3484306419413312323
+      pirate-corsair_32px_side_no-outline_glow_14: 7768890439778653803
+      pirate-corsair_32px_side_no-outline_glow_15: 6572476515849022128
+      pirate-corsair_32px_side_no-outline_glow_16: -1678909786354644343
+      pirate-corsair_32px_side_no-outline_glow_17: 6537296245118024726
+      pirate-corsair_32px_side_no-outline_glow_18: 1856074996225224256
+      pirate-corsair_32px_side_no-outline_glow_19: 924102487279719669
+      pirate-corsair_32px_side_no-outline_glow_2: 5708386024584574682
+      pirate-corsair_32px_side_no-outline_glow_20: 3924476376971122184
+      pirate-corsair_32px_side_no-outline_glow_3: 129002439363712824
+      pirate-corsair_32px_side_no-outline_glow_4: 7543557240980701842
+      pirate-corsair_32px_side_no-outline_glow_5: 3166483570939133780
+      pirate-corsair_32px_side_no-outline_glow_6: 7238656397607362742
+      pirate-corsair_32px_side_no-outline_glow_7: -4543337395363877589
+      pirate-corsair_32px_side_no-outline_glow_8: 4913099709677130008
+      pirate-corsair_32px_side_no-outline_glow_9: -6886285844716833895
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

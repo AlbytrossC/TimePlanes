@@ -1,0 +1,1244 @@
+{
+  "frames": [
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Destroyed_East_00.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "8c47dfa3cbb7e37b",
+        "index": 0,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Destroyed_East_01.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 40,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "9441d889f1804776",
+        "index": 1,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Destroyed_East_02.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 80,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "257908f376e9d7ea",
+        "index": 2,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Destroyed_East_03.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 120,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "68a0b57812569b99",
+        "index": 3,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Destroyed_East_04.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 160,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "838b9e0fb4d07fc9",
+        "index": 4,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Destroyed_East_05.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 200,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "7a1481259cb0a41d",
+        "index": 5,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Destroyed_East_06.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 240,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "b231b00c151067b2",
+        "index": 6,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Destroyed_East_07.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 280,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "a7a17b670fa89afc",
+        "index": 7,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Destroyed_East_08.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 320,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "01c54df6ba661590",
+        "index": 8,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Destroyed_East_09.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 360,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "82cc68b9b2b65fdb",
+        "index": 9,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Destroyed_East_10.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 400,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "1cf2fa9fcda3e0eb",
+        "index": 10,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Destroyed_East_11.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 440,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "33ac34669f57259f",
+        "index": 11,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Fire_East_00.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "466d5f55f0da48b9",
+        "index": 0,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Fire_East_01.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 40,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "03ee2d33bab1ada8",
+        "index": 1,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Fire_East_02.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 80,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "3e27bf2c17b9958c",
+        "index": 2,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Fire_East_03.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 120,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "79119aae93f7755b",
+        "index": 3,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Fire_East_04.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 160,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "4c48866d8435ab97",
+        "index": 4,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Fire_East_05.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 200,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "cc9eb52638e03b4b",
+        "index": 5,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Hurt_East_00.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "1cb11fe067bacc2e",
+        "index": 0,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Hurt_East_01.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 40,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "7f11d36efc8fb013",
+        "index": 1,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Hurt_East_02.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 80,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "33de4b8e7ed5fea7",
+        "index": 2,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Hurt_East_03.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 120,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "3d743776224992d0",
+        "index": 3,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Idle_East_00.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "0ae1a5fd1d020503",
+        "index": 0,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Idle_East_01.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 40,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "ccbd4d50157a7a3e",
+        "index": 1,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Idle_East_02.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 80,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "94366ba6b82b5f92",
+        "index": 2,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Idle_East_03.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 120,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "409d9a2acce469f1",
+        "index": 3,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Idle_East_04.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 160,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "20c69812ad858201",
+        "index": 4,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Idle_East_05.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 200,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "865fdc8e0bed0245",
+        "index": 5,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Idle_East_06.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 240,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "0578479cb6e4995a",
+        "index": 6,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Idle_East_07.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 280,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "061a9da13e5a3f84",
+        "index": 7,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Idle_East_08.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 320,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "dd6d3b7f8b3a2b48",
+        "index": 8,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Idle_East_09.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 360,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "81ad67ed63d45053",
+        "index": 9,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "twin-cannon-turret_Idle_East_10.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 400,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "e8568d01177293f3",
+        "index": 10,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "twin-cannon-turret_Idle_East_11.png",
+      "frame": {
+        "h": 25,
+        "w": 40,
+        "x": 440,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 90.0,
+        "id": "b4cfd4cdf2478207",
+        "index": 11,
+        "pivot": {
+          "x": 17,
+          "y": 12
+        },
+        "side": "East",
+        "tag": "Idle_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 40
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 40,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "app": "Pixor",
+    "format": "I8",
+    "frameTags": [
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 0,
+        "name": "Destroyed_East",
+        "to": 11
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 12,
+        "name": "Fire_East",
+        "to": 17
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 18,
+        "name": "Hurt_East",
+        "repeat": "1",
+        "to": 21
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 22,
+        "name": "Idle_East",
+        "to": 33
+      }
+    ],
+    "image": "twin-cannon-turret_32px_side_outline_lit.png",
+    "layers": [
+      {
+        "blendMode": "normal",
+        "name": "final",
+        "opacity": 255
+      }
+    ],
+    "pixor": {
+      "cell": {
+        "h": 25,
+        "w": 40
+      },
+      "emission": "s_emission.png",
+      "hits": {
+        "Hurt_East": 0
+      },
+      "pivot": {
+        "x": 17,
+        "y": 12
+      }
+    },
+    "scale": "1",
+    "size": {
+      "h": 100,
+      "w": 480
+    },
+    "slices": [
+      {
+        "color": "#0000ffff",
+        "keys": [
+          {
+            "bounds": {
+              "h": 25,
+              "w": 40,
+              "x": 0,
+              "y": 0
+            },
+            "frame": 0,
+            "pivot": {
+              "x": 17,
+              "y": 12
+            }
+          }
+        ],
+        "name": "pivot"
+      }
+    ],
+    "version": "2.4.0"
+  }
+}

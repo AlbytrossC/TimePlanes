@@ -1,0 +1,4056 @@
+fileFormatVersion: 2
+guid: ea912c95d72b51ae491332d07731a01f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6455468276705052310
+    second: hive-moth_16px_top-down_outline_shine_0
+  - first:
+      213: -7932242740368900847
+    second: hive-moth_16px_top-down_outline_shine_1
+  - first:
+      213: -8198922589274267921
+    second: hive-moth_16px_top-down_outline_shine_2
+  - first:
+      213: -6614720950867448558
+    second: hive-moth_16px_top-down_outline_shine_3
+  - first:
+      213: 1187190488732098727
+    second: hive-moth_16px_top-down_outline_shine_4
+  - first:
+      213: -3585887290061861097
+    second: hive-moth_16px_top-down_outline_shine_5
+  - first:
+      213: 5360437687263586344
+    second: hive-moth_16px_top-down_outline_shine_6
+  - first:
+      213: 4046762851518438822
+    second: hive-moth_16px_top-down_outline_shine_7
+  - first:
+      213: -2570005407372667420
+    second: hive-moth_16px_top-down_outline_shine_8
+  - first:
+      213: -7452520780308260732
+    second: hive-moth_16px_top-down_outline_shine_9
+  - first:
+      213: 965211614739469968
+    second: hive-moth_16px_top-down_outline_shine_10
+  - first:
+      213: 6962996514415390146
+    second: hive-moth_16px_top-down_outline_shine_11
+  - first:
+      213: -4630117354263260044
+    second: hive-moth_16px_top-down_outline_shine_12
+  - first:
+      213: 6194018052811254820
+    second: hive-moth_16px_top-down_outline_shine_13
+  - first:
+      213: 5796789452289616356
+    second: hive-moth_16px_top-down_outline_shine_14
+  - first:
+      213: -4460824804384059535
+    second: hive-moth_16px_top-down_outline_shine_15
+  - first:
+      213: 3637045585957517704
+    second: hive-moth_16px_top-down_outline_shine_16
+  - first:
+      213: -8769361168073232378
+    second: hive-moth_16px_top-down_outline_shine_17
+  - first:
+      213: 2829741613353730194
+    second: hive-moth_16px_top-down_outline_shine_18
+  - first:
+      213: -3232765146758287632
+    second: hive-moth_16px_top-down_outline_shine_19
+  - first:
+      213: 3766491915498831513
+    second: hive-moth_16px_top-down_outline_shine_20
+  - first:
+      213: 5177528444491047925
+    second: hive-moth_16px_top-down_outline_shine_21
+  - first:
+      213: -7328119021692910705
+    second: hive-moth_16px_top-down_outline_shine_22
+  - first:
+      213: 3545415326399841179
+    second: hive-moth_16px_top-down_outline_shine_23
+  - first:
+      213: -986044199837820570
+    second: hive-moth_16px_top-down_outline_shine_24
+  - first:
+      213: 7188551225579613016
+    second: hive-moth_16px_top-down_outline_shine_25
+  - first:
+      213: -8699638854957972341
+    second: hive-moth_16px_top-down_outline_shine_26
+  - first:
+      213: -4141536450753582044
+    second: hive-moth_16px_top-down_outline_shine_27
+  - first:
+      213: -8473843264037980603
+    second: hive-moth_16px_top-down_outline_shine_28
+  - first:
+      213: -5292023648748272714
+    second: hive-moth_16px_top-down_outline_shine_29
+  - first:
+      213: -842305766518397396
+    second: hive-moth_16px_top-down_outline_shine_30
+  - first:
+      213: -783878420346294313
+    second: hive-moth_16px_top-down_outline_shine_31
+  - first:
+      213: 2163858996296053138
+    second: hive-moth_16px_top-down_outline_shine_32
+  - first:
+      213: -1121590073596270025
+    second: hive-moth_16px_top-down_outline_shine_33
+  - first:
+      213: -1560035655117604873
+    second: hive-moth_16px_top-down_outline_shine_34
+  - first:
+      213: 8248114762600861662
+    second: hive-moth_16px_top-down_outline_shine_35
+  - first:
+      213: 2940702296293948193
+    second: hive-moth_16px_top-down_outline_shine_36
+  - first:
+      213: -1477033684426640935
+    second: hive-moth_16px_top-down_outline_shine_37
+  - first:
+      213: -3707233536331747212
+    second: hive-moth_16px_top-down_outline_shine_38
+  - first:
+      213: 7674815820372176257
+    second: hive-moth_16px_top-down_outline_shine_39
+  - first:
+      213: -971903130069463061
+    second: hive-moth_16px_top-down_outline_shine_40
+  - first:
+      213: 6881769961225360421
+    second: hive-moth_16px_top-down_outline_shine_41
+  - first:
+      213: 8559320270477954831
+    second: hive-moth_16px_top-down_outline_shine_42
+  - first:
+      213: -4671301899963619685
+    second: hive-moth_16px_top-down_outline_shine_43
+  - first:
+      213: -4001344460933799137
+    second: hive-moth_16px_top-down_outline_shine_44
+  - first:
+      213: 6574322640189619969
+    second: hive-moth_16px_top-down_outline_shine_45
+  - first:
+      213: 8833890628043751425
+    second: hive-moth_16px_top-down_outline_shine_46
+  - first:
+      213: -391817787688162646
+    second: hive-moth_16px_top-down_outline_shine_47
+  - first:
+      213: -3726887752947050872
+    second: hive-moth_16px_top-down_outline_shine_48
+  - first:
+      213: -7606301516242842130
+    second: hive-moth_16px_top-down_outline_shine_49
+  - first:
+      213: 7383271340397685469
+    second: hive-moth_16px_top-down_outline_shine_50
+  - first:
+      213: 5188088512457134674
+    second: hive-moth_16px_top-down_outline_shine_51
+  - first:
+      213: -8330601892272389471
+    second: hive-moth_16px_top-down_outline_shine_52
+  - first:
+      213: -118016530496917748
+    second: hive-moth_16px_top-down_outline_shine_53
+  - first:
+      213: 237276495849500693
+    second: hive-moth_16px_top-down_outline_shine_54
+  - first:
+      213: 7203512580016520774
+    second: hive-moth_16px_top-down_outline_shine_55
+  - first:
+      213: -4334648487671973525
+    second: hive-moth_16px_top-down_outline_shine_56
+  - first:
+      213: -3250259937057004730
+    second: hive-moth_16px_top-down_outline_shine_57
+  - first:
+      213: 7123144057454552745
+    second: hive-moth_16px_top-down_outline_shine_58
+  - first:
+      213: 8524617339109711333
+    second: hive-moth_16px_top-down_outline_shine_59
+  - first:
+      213: 39454558670108491
+    second: hive-moth_16px_top-down_outline_shine_60
+  - first:
+      213: 2157513248676858872
+    second: hive-moth_16px_top-down_outline_shine_61
+  - first:
+      213: -5577549104943979488
+    second: hive-moth_16px_top-down_outline_shine_62
+  - first:
+      213: 604943085905657844
+    second: hive-moth_16px_top-down_outline_shine_63
+  - first:
+      213: -5575977735568860779
+    second: hive-moth_16px_top-down_outline_shine_64
+  - first:
+      213: -2423286179345362755
+    second: hive-moth_16px_top-down_outline_shine_65
+  - first:
+      213: 6748259370729057851
+    second: hive-moth_16px_top-down_outline_shine_66
+  - first:
+      213: 5926040491645407125
+    second: hive-moth_16px_top-down_outline_shine_67
+  - first:
+      213: -3726560225979302390
+    second: hive-moth_16px_top-down_outline_shine_68
+  - first:
+      213: -8095439679821543880
+    second: hive-moth_16px_top-down_outline_shine_69
+  - first:
+      213: 634776565854573836
+    second: hive-moth_16px_top-down_outline_shine_70
+  - first:
+      213: 6261152381529631766
+    second: hive-moth_16px_top-down_outline_shine_71
+  - first:
+      213: -6544662756886693231
+    second: hive-moth_16px_top-down_outline_shine_72
+  - first:
+      213: 1363448196230711279
+    second: hive-moth_16px_top-down_outline_shine_73
+  - first:
+      213: 6479516487594471872
+    second: hive-moth_16px_top-down_outline_shine_74
+  - first:
+      213: 1444957937109679086
+    second: hive-moth_16px_top-down_outline_shine_75
+  - first:
+      213: -605018112851302797
+    second: hive-moth_16px_top-down_outline_shine_76
+  - first:
+      213: -6196702860117351617
+    second: hive-moth_16px_top-down_outline_shine_77
+  - first:
+      213: 3662219909188574869
+    second: hive-moth_16px_top-down_outline_shine_78
+  - first:
+      213: 3683816535151719104
+    second: hive-moth_16px_top-down_outline_shine_79
+  - first:
+      213: 3365086178703253435
+    second: hive-moth_16px_top-down_outline_shine_80
+  - first:
+      213: 7765268101483968173
+    second: hive-moth_16px_top-down_outline_shine_81
+  - first:
+      213: 7101175874020824220
+    second: hive-moth_16px_top-down_outline_shine_82
+  - first:
+      213: 2643918811268376606
+    second: hive-moth_16px_top-down_outline_shine_83
+  - first:
+      213: 1828116765176964519
+    second: hive-moth_16px_top-down_outline_shine_84
+  - first:
+      213: -9197063623829441501
+    second: hive-moth_16px_top-down_outline_shine_85
+  - first:
+      213: -4720189296736709185
+    second: hive-moth_16px_top-down_outline_shine_86
+  - first:
+      213: 668146056523713766
+    second: hive-moth_16px_top-down_outline_shine_87
+  - first:
+      213: 7815067294424580589
+    second: hive-moth_16px_top-down_outline_shine_88
+  - first:
+      213: -8261813264002538224
+    second: hive-moth_16px_top-down_outline_shine_89
+  - first:
+      213: 9204938336051635510
+    second: hive-moth_16px_top-down_outline_shine_90
+  - first:
+      213: 4488438993699312664
+    second: hive-moth_16px_top-down_outline_shine_91
+  - first:
+      213: 3319210891717780838
+    second: hive-moth_16px_top-down_outline_shine_92
+  - first:
+      213: -1581558264035885487
+    second: hive-moth_16px_top-down_outline_shine_93
+  - first:
+      213: -2807209095521817765
+    second: hive-moth_16px_top-down_outline_shine_94
+  - first:
+      213: 5328466519329483653
+    second: hive-moth_16px_top-down_outline_shine_95
+  - first:
+      213: -2690174530731879447
+    second: hive-moth_16px_top-down_outline_shine_96
+  - first:
+      213: 7514510402773614043
+    second: hive-moth_16px_top-down_outline_shine_97
+  - first:
+      213: -3156592091968716817
+    second: hive-moth_16px_top-down_outline_shine_98
+  - first:
+      213: -1360318671713703167
+    second: hive-moth_16px_top-down_outline_shine_99
+  - first:
+      213: 903322412876148022
+    second: hive-moth_16px_top-down_outline_shine_100
+  - first:
+      213: -4007659978326959133
+    second: hive-moth_16px_top-down_outline_shine_101
+  - first:
+      213: 5659403332319464083
+    second: hive-moth_16px_top-down_outline_shine_102
+  - first:
+      213: -1648922404979039019
+    second: hive-moth_16px_top-down_outline_shine_103
+  - first:
+      213: -8939827037441312009
+    second: hive-moth_16px_top-down_outline_shine_104
+  - first:
+      213: 2153479193126790517
+    second: hive-moth_16px_top-down_outline_shine_105
+  - first:
+      213: -8157366299152224491
+    second: hive-moth_16px_top-down_outline_shine_106
+  - first:
+      213: 7949877538714515834
+    second: hive-moth_16px_top-down_outline_shine_107
+  - first:
+      213: 8276906481979573427
+    second: hive-moth_16px_top-down_outline_shine_108
+  - first:
+      213: -1693608869285783902
+    second: hive-moth_16px_top-down_outline_shine_109
+  - first:
+      213: -2080035753991903239
+    second: hive-moth_16px_top-down_outline_shine_110
+  - first:
+      213: 1927166691984656538
+    second: hive-moth_16px_top-down_outline_shine_111
+  - first:
+      213: 400192036061633839
+    second: hive-moth_16px_top-down_outline_shine_112
+  - first:
+      213: -6895262071430360564
+    second: hive-moth_16px_top-down_outline_shine_113
+  - first:
+      213: -4788412810270752801
+    second: hive-moth_16px_top-down_outline_shine_114
+  - first:
+      213: -4324188524035154701
+    second: hive-moth_16px_top-down_outline_shine_115
+  - first:
+      213: -4422379633708620442
+    second: hive-moth_16px_top-down_outline_shine_116
+  - first:
+      213: 8673637381043705138
+    second: hive-moth_16px_top-down_outline_shine_117
+  - first:
+      213: 2832265957759277617
+    second: hive-moth_16px_top-down_outline_shine_118
+  - first:
+      213: -4320557329483011056
+    second: hive-moth_16px_top-down_outline_shine_119
+  - first:
+      213: -2358505199400241545
+    second: hive-moth_16px_top-down_outline_shine_120
+  - first:
+      213: -2965221208961490429
+    second: hive-moth_16px_top-down_outline_shine_121
+  - first:
+      213: -1916357043100385981
+    second: hive-moth_16px_top-down_outline_shine_122
+  - first:
+      213: -6217704165200409559
+    second: hive-moth_16px_top-down_outline_shine_123
+  - first:
+      213: 1136584705346464023
+    second: hive-moth_16px_top-down_outline_shine_124
+  - first:
+      213: -4750370848485057849
+    second: hive-moth_16px_top-down_outline_shine_125
+  - first:
+      213: -1573099735198539061
+    second: hive-moth_16px_top-down_outline_shine_126
+  - first:
+      213: -5482333354636894663
+    second: hive-moth_16px_top-down_outline_shine_127
+  - first:
+      213: -2769149132105261100
+    second: hive-moth_16px_top-down_outline_shine_128
+  - first:
+      213: -1519796599454806531
+    second: hive-moth_16px_top-down_outline_shine_129
+  - first:
+      213: -5942466039279406027
+    second: hive-moth_16px_top-down_outline_shine_130
+  - first:
+      213: -884629383271153659
+    second: hive-moth_16px_top-down_outline_shine_131
+  - first:
+      213: -3343376053328117110
+    second: hive-moth_16px_top-down_outline_shine_132
+  - first:
+      213: -1457803039904412463
+    second: hive-moth_16px_top-down_outline_shine_133
+  - first:
+      213: 6039870418150046887
+    second: hive-moth_16px_top-down_outline_shine_134
+  - first:
+      213: -8056995426006383587
+    second: hive-moth_16px_top-down_outline_shine_135
+  - first:
+      213: -751442736667360123
+    second: hive-moth_16px_top-down_outline_shine_136
+  - first:
+      213: 9038782632837511255
+    second: hive-moth_16px_top-down_outline_shine_137
+  - first:
+      213: 2368525276550993920
+    second: hive-moth_16px_top-down_outline_shine_138
+  - first:
+      213: -2884896699078738899
+    second: hive-moth_16px_top-down_outline_shine_139
+  - first:
+      213: 4291737776696839266
+    second: hive-moth_16px_top-down_outline_shine_140
+  - first:
+      213: -1122631917664871961
+    second: hive-moth_16px_top-down_outline_shine_141
+  - first:
+      213: -1440716833606639934
+    second: hive-moth_16px_top-down_outline_shine_142
+  - first:
+      213: -7741608688325742785
+    second: hive-moth_16px_top-down_outline_shine_143
+  - first:
+      213: -2582178987649195934
+    second: hive-moth_16px_top-down_outline_shine_144
+  - first:
+      213: -2871090975915377074
+    second: hive-moth_16px_top-down_outline_shine_145
+  - first:
+      213: -147334234777478468
+    second: hive-moth_16px_top-down_outline_shine_146
+  - first:
+      213: -4163371286816376960
+    second: hive-moth_16px_top-down_outline_shine_147
+  - first:
+      213: 6407929156662340808
+    second: hive-moth_16px_top-down_outline_shine_148
+  - first:
+      213: 1798961197327724145
+    second: hive-moth_16px_top-down_outline_shine_149
+  - first:
+      213: -6852439001011176990
+    second: hive-moth_16px_top-down_outline_shine_150
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_0
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 3310
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69313c0ec19966a0800000000000000
+      internalID: -6455468276705052310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_1
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 3203
+        width: 68
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11df32421430be190800000000000000
+      internalID: -7932242740368900847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_2
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 3310
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fee91654853973e80800000000000000
+      internalID: -8198922589274267921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_3
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 3257
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d263b675ac334a0800000000000000
+      internalID: -6614720950867448558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_4
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 3260
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a06991a57fb97010800000000000000
+      internalID: 1187190488732098727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_5
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 2566
+        width: 168
+        height: 624
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f464f228e5c3ec0800000000000000
+      internalID: -3585887290061861097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_6
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 3177
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82866fdfca9146a40800000000000000
+      internalID: 5360437687263586344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_7
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2503
+        width: 41
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6add00f6f5df82830800000000000000
+      internalID: 4046762851518438822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_8
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 2273
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e518bec2b1855cd0800000000000000
+      internalID: -2570005407372667420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_9
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 2268
+        width: 31
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4885280e5d3539890800000000000000
+      internalID: -7452520780308260732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_10
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 2247
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09690a589de156d00800000000000000
+      internalID: 965211614739469968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_11
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 2248
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cd2306307881a060800000000000000
+      internalID: 6962996514415390146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_12
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 2243
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47454c63cc48ebfb0800000000000000
+      internalID: -4630117354263260044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_13
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 2243
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42ceb2a0a9295f550800000000000000
+      internalID: 6194018052811254820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_14
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 2221
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e9247d4b45527050800000000000000
+      internalID: 5796789452289616356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_15
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 2221
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fcf619977f712c0800000000000000
+      internalID: -4460824804384059535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_16
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 2217
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88976e6c0b1697230800000000000000
+      internalID: 3637045585957517704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_17
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 2217
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600f3edca78fc4680800000000000000
+      internalID: -8769361168073232378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_18
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 2195
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29007163103454720800000000000000
+      internalID: 2829741613353730194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_19
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2195
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe65391a39e223d0800000000000000
+      internalID: -3232765146758287632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_20
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 2191
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99e30b00174454430800000000000000
+      internalID: 3766491915498831513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_21
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 2191
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3ae5440b64ad740800000000000000
+      internalID: 5177528444491047925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_22
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 2169
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f830638639a4d4a90800000000000000
+      internalID: -7328119021692910705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_23
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 2169
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b93c9477478d33130800000000000000
+      internalID: 3545415326399841179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_24
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 2165
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66915d7460ed052f0800000000000000
+      internalID: -986044199837820570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_25
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2165
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85b2f5ac04dd2c360800000000000000
+      internalID: 7188551225579613016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_26
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 2142
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b844b08dd8ca44780800000000000000
+      internalID: -8699638854957972341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_27
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 2142
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c20847a8e4686c0800000000000000
+      internalID: -4141536450753582044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_28
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 2140
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546fdac927cd66a80800000000000000
+      internalID: -8473843264037980603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_29
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2140
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b38461a784fe86b0800000000000000
+      internalID: -5292023648748272714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_30
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 2041
+        width: 31
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26686a3e578f44f0800000000000000
+      internalID: -842305766518397396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_31
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 2115
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df2a28daba1f15f0800000000000000
+      internalID: -783878420346294313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_32
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 2039
+        width: 82
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2917242ea42970e10800000000000000
+      internalID: 2163858996296053138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_33
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 2113
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73aa0bf35cf4f60f0800000000000000
+      internalID: -1121590073596270025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_34
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1857
+        width: 81
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f775cb46d3a95ae0800000000000000
+      internalID: -1560035655117604873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_35
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 1852
+        width: 31
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edfca7b1da0377270800000000000000
+      internalID: 8248114762600861662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_36
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1832
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bb6c078297fc820800000000000000
+      internalID: 2940702296293948193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_37
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1832
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1b67e80b5808be0800000000000000
+      internalID: -1477033684426640935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_38
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1826
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 470f78f8db24d8cc0800000000000000
+      internalID: -3707233536331747212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_39
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1826
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18de4d1635c628a60800000000000000
+      internalID: 7674815820372176257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_40
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 1801
+        width: 36
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef8e18a04b1382f0800000000000000
+      internalID: -971903130069463061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_41
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1803
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5249acc8155f08f50800000000000000
+      internalID: 6881769961225360421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_42
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1800
+        width: 36
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f83a0df60d8c670800000000000000
+      internalID: 8559320270477954831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_43
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1800
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96af0eeba33c2fb0800000000000000
+      internalID: -4671301899963619685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_44
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1780
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13601ea96e5878c0800000000000000
+      internalID: -4001344460933799137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_45
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1779
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f7f47eb9fac3b50800000000000000
+      internalID: 6574322640189619969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_46
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1774
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1004335e8b8489a70800000000000000
+      internalID: 8833890628043751425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_47
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1774
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaaea2c4ccbff8af0800000000000000
+      internalID: -391817787688162646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_48
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1753
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88656d7a55f674cc0800000000000000
+      internalID: -3726887752947050872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_49
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1753
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eed84d5221df07690800000000000000
+      internalID: -7606301516242842130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_50
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 1748
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddae9b47a26a67660800000000000000
+      internalID: 7383271340397685469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_51
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1748
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252da40b30bcff740800000000000000
+      internalID: 5188088512457134674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_52
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1726
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a248e567b1c36c80800000000000000
+      internalID: -8330601892272389471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_53
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1726
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f6b1e3798bc5ef0800000000000000
+      internalID: -118016530496917748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_54
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 1723
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 510b8a047b9fa4300800000000000000
+      internalID: 237276495849500693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_55
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1723
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e31f2968408f360800000000000000
+      internalID: 7203512580016520774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_56
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1700
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69b02a9a2c38d3c0800000000000000
+      internalID: -4334648487671973525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_57
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1699
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643a800dec1c4e2d0800000000000000
+      internalID: -3250259937057004730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_58
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 1678
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6638cb7cd7ad260800000000000000
+      internalID: 7123144057454552745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_59
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1698
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed15c7fd468d4670800000000000000
+      internalID: 8524617339109711333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_60
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1442
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b473d4a46bb2c8000800000000000000
+      internalID: 39454558670108491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_61
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1442
+        width: 36
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb45916ed601fd10800000000000000
+      internalID: 2157513248676858872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_62
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1437
+        width: 57
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0242482e3a09892b0800000000000000
+      internalID: -5577549104943979488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_63
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1436
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff3cb01880356800800000000000000
+      internalID: 604943085905657844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_64
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1415
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5995ee3dac52e92b0800000000000000
+      internalID: -5575977735568860779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_65
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1415
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db0910b1f02ce5ed0800000000000000
+      internalID: -2423286179345362755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_66
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1415
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ea184d422a6ad50800000000000000
+      internalID: 6748259370729057851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_67
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 1411
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f0b1dfd668d3250800000000000000
+      internalID: 5926040491645407125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_68
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 1411
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e7768f739984cc0800000000000000
+      internalID: -3726560225979302390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_69
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 1410
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83682afa08837af80800000000000000
+      internalID: -8095439679821543880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_70
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1389
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0511876ced2fc800800000000000000
+      internalID: 634776565854573836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_71
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1389
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c2aa10be414e650800000000000000
+      internalID: 6261152381529631766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_72
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1389
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19a3a01d5efac25a0800000000000000
+      internalID: -6544662756886693231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_73
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1385
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe78afd19e0fbe210800000000000000
+      internalID: 1363448196230711279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_74
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 1385
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c1fa5f5aeddbe950800000000000000
+      internalID: 6479516487594471872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_75
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1385
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebbdcc86958d0410800000000000000
+      internalID: 1444957937109679086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_76
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1363
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37622dc5b3b8a97f0800000000000000
+      internalID: -605018112851302797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_77
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1363
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33ee0c8493e00aa0800000000000000
+      internalID: -6196702860117351617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_78
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1363
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e5c88aa91d2d230800000000000000
+      internalID: 3662219909188574869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_79
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1359
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2bd6bfe9b8f1330800000000000000
+      internalID: 3683816535151719104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_80
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 1359
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf1f20fc0033be20800000000000000
+      internalID: 3365086178703253435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_81
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1359
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6bf963236c3cb60800000000000000
+      internalID: 7765268101483968173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_82
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1336
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94d59275d17c8260800000000000000
+      internalID: 7101175874020824220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_83
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1336
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e18ef98962611b420800000000000000
+      internalID: 2643918811268376606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_84
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1336
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a52f4c1386ce5910800000000000000
+      internalID: 1828116765176964519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_85
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1333
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324bafcbc577d5080800000000000000
+      internalID: -9197063623829441501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_86
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 1333
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb5586fd7d48e7eb0800000000000000
+      internalID: -4720189296736709185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_87
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1333
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec8c256c4bb54900800000000000000
+      internalID: 668146056523713766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_88
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1310
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de143fb5c42b47c60800000000000000
+      internalID: 7815067294424580589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_89
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1310
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015a48efb94285d80800000000000000
+      internalID: -8261813264002538224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_90
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1310
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 635abb395a28ebf70800000000000000
+      internalID: 9204938336051635510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_91
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 1307
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8149577eb732a4e30800000000000000
+      internalID: 4488438993699312664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_92
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1307
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 665227758b4301e20800000000000000
+      internalID: 3319210891717780838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_93
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1307
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15ebe88632d2d0ae0800000000000000
+      internalID: -1581558264035885487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_94
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1236
+        width: 110
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b2d2b633aca09d0800000000000000
+      internalID: -2807209095521817765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_95
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1207
+        width: 192
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b2232611482f940800000000000000
+      internalID: 5328466519329483653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_96
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 1283
+        width: 31
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e35ce774849aaad0800000000000000
+      internalID: -2690174530731879447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_97
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 1283
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd7c42d567e84860800000000000000
+      internalID: 7514510402773614043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_98
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1282
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefb56977388134d0800000000000000
+      internalID: -3156592091968716817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_99
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 1281
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b6c27106d2f1de0800000000000000
+      internalID: -1360318671713703167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_100
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1025
+        width: 56
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63da121d2fe398c00800000000000000
+      internalID: 903322412876148022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_101
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1025
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb9543bb7ee168c0800000000000000
+      internalID: -4007659978326959133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_102
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 972
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a409f885d3a8e40800000000000000
+      internalID: 5659403332319464083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_103
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 1020
+        width: 36
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4aa0d1fc9dd19e0800000000000000
+      internalID: -1648922404979039019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_104
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1000
+        width: 31
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fab0e7bcaa5fe380800000000000000
+      internalID: -8939827037441312009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_105
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1000
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5756481aae1b2ed10800000000000000
+      internalID: 2153479193126790517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_106
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1000
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fe94c02963bce80800000000000000
+      internalID: -8157366299152224491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_107
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 994
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a797fee4083a35e60800000000000000
+      internalID: 7949877538714515834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_108
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 994
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b44589a79a7dd270800000000000000
+      internalID: 8276906481979573427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_109
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 972
+        width: 34
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a615cdd4b71f78e0800000000000000
+      internalID: -1693608869285783902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_110
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 972
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f76333908a3223e0800000000000000
+      internalID: -2080035753991903239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_111
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 972
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98c5b255ebaeba10800000000000000
+      internalID: 1927166691984656538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_112
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 968
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2dd4675984cd8500800000000000000
+      internalID: 400192036061633839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_113
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 968
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c025b2fbdab1f40a0800000000000000
+      internalID: -6895262071430360564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_114
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 968
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfb1ed4be32c8db0800000000000000
+      internalID: -4788412810270752801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_115
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 947
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc501ba2756df3c0800000000000000
+      internalID: -4324188524035154701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_116
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 947
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66520e6672d80a2c0800000000000000
+      internalID: -4422379633708620442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_117
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 947
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235d8af3e33fe5870800000000000000
+      internalID: 8673637381043705138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_118
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 942
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a5ca1f1ea3e4720800000000000000
+      internalID: 2832265957759277617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_119
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 942
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c6478000c4a04c0800000000000000
+      internalID: -4320557329483011056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_120
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 942
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77636dc5408e44fd0800000000000000
+      internalID: -2358505199400241545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_121
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 921
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3026567550b69d6d0800000000000000
+      internalID: -2965221208961490429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_122
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 921
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34dfe2f2c6bb765e0800000000000000
+      internalID: -1916357043100385981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_123
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 921
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c43ca210746b9a0800000000000000
+      internalID: -6217704165200409559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_124
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 916
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719615384c5f5cf00800000000000000
+      internalID: 1136584705346464023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_125
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 916
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ca5da0c1ea431eb0800000000000000
+      internalID: -4750370848485057849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_126
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 917
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2ea3f102a3b2ae0800000000000000
+      internalID: -1573099735198539061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_127
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 868
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e97905cd6dae3b0800000000000000
+      internalID: -5482333354636894663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_128
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 894
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dfd8c239810299d0800000000000000
+      internalID: -2769149132105261100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_129
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 868
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfd46a68b0998eae0800000000000000
+      internalID: -1519796599454806531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_130
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 894
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534bdee2f9e188da0800000000000000
+      internalID: -5942466039279406027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_131
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 846
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500004c434a29b3f0800000000000000
+      internalID: -884629383271153659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_132
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 868
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8284d68131f991d0800000000000000
+      internalID: -3343376053328117110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_133
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 891
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc4306ebd7d4cbe0800000000000000
+      internalID: -1457803039904412463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_134
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 846
+        width: 8
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac393b052ee1d350800000000000000
+      internalID: 6039870418150046887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_135
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 891
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1441fb095dcf2090800000000000000
+      internalID: -8056995426006383587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_136
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 865
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58405e3ffc65295f0800000000000000
+      internalID: -751442736667360123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_137
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 891
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 758ff304ae4307d70800000000000000
+      internalID: 9038782632837511255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_138
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 865
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0081b56a031bed020800000000000000
+      internalID: 2368525276550993920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_139
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 559
+        width: 62
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cf6bdacb9c6f7d0800000000000000
+      internalID: -2884896699078738899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_140
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 553
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26cc321f4c05f8b30800000000000000
+      internalID: 4291737776696839266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_141
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 527
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9d116083c9b60f0800000000000000
+      internalID: -1122631917664871961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_142
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 377
+        width: 62
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce53fe4cab810ce0800000000000000
+      internalID: -1440716833606639934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_143
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 475
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3f244e2ae7409490800000000000000
+      internalID: -7741608688325742785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_144
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 449
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26021b644e14a2cd0800000000000000
+      internalID: -2582178987649195934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_145
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 144
+        width: 62
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4efbb618f5d728d0800000000000000
+      internalID: -2871090975915377074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_146
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 136
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cba95d84b4094fdf0800000000000000
+      internalID: -147334234777478468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_147
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 64
+        width: 63
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087bf358fdbb836c0800000000000000
+      internalID: -4163371286816376960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_148
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 84
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc2ab80e998de850800000000000000
+      internalID: 6407929156662340808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_149
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 59
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e2e6b7da137f810800000000000000
+      internalID: 1798961197327724145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hive-moth_16px_top-down_outline_shine_150
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 33
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e932bbc80f37e0a0800000000000000
+      internalID: -6852439001011176990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hive-moth_16px_top-down_outline_shine_0: -6455468276705052310
+      hive-moth_16px_top-down_outline_shine_1: -7932242740368900847
+      hive-moth_16px_top-down_outline_shine_10: 965211614739469968
+      hive-moth_16px_top-down_outline_shine_100: 903322412876148022
+      hive-moth_16px_top-down_outline_shine_101: -4007659978326959133
+      hive-moth_16px_top-down_outline_shine_102: 5659403332319464083
+      hive-moth_16px_top-down_outline_shine_103: -1648922404979039019
+      hive-moth_16px_top-down_outline_shine_104: -8939827037441312009
+      hive-moth_16px_top-down_outline_shine_105: 2153479193126790517
+      hive-moth_16px_top-down_outline_shine_106: -8157366299152224491
+      hive-moth_16px_top-down_outline_shine_107: 7949877538714515834
+      hive-moth_16px_top-down_outline_shine_108: 8276906481979573427
+      hive-moth_16px_top-down_outline_shine_109: -1693608869285783902
+      hive-moth_16px_top-down_outline_shine_11: 6962996514415390146
+      hive-moth_16px_top-down_outline_shine_110: -2080035753991903239
+      hive-moth_16px_top-down_outline_shine_111: 1927166691984656538
+      hive-moth_16px_top-down_outline_shine_112: 400192036061633839
+      hive-moth_16px_top-down_outline_shine_113: -6895262071430360564
+      hive-moth_16px_top-down_outline_shine_114: -4788412810270752801
+      hive-moth_16px_top-down_outline_shine_115: -4324188524035154701
+      hive-moth_16px_top-down_outline_shine_116: -4422379633708620442
+      hive-moth_16px_top-down_outline_shine_117: 8673637381043705138
+      hive-moth_16px_top-down_outline_shine_118: 2832265957759277617
+      hive-moth_16px_top-down_outline_shine_119: -4320557329483011056
+      hive-moth_16px_top-down_outline_shine_12: -4630117354263260044
+      hive-moth_16px_top-down_outline_shine_120: -2358505199400241545
+      hive-moth_16px_top-down_outline_shine_121: -2965221208961490429
+      hive-moth_16px_top-down_outline_shine_122: -1916357043100385981
+      hive-moth_16px_top-down_outline_shine_123: -6217704165200409559
+      hive-moth_16px_top-down_outline_shine_124: 1136584705346464023
+      hive-moth_16px_top-down_outline_shine_125: -4750370848485057849
+      hive-moth_16px_top-down_outline_shine_126: -1573099735198539061
+      hive-moth_16px_top-down_outline_shine_127: -5482333354636894663
+      hive-moth_16px_top-down_outline_shine_128: -2769149132105261100
+      hive-moth_16px_top-down_outline_shine_129: -1519796599454806531
+      hive-moth_16px_top-down_outline_shine_13: 6194018052811254820
+      hive-moth_16px_top-down_outline_shine_130: -5942466039279406027
+      hive-moth_16px_top-down_outline_shine_131: -884629383271153659
+      hive-moth_16px_top-down_outline_shine_132: -3343376053328117110
+      hive-moth_16px_top-down_outline_shine_133: -1457803039904412463
+      hive-moth_16px_top-down_outline_shine_134: 6039870418150046887
+      hive-moth_16px_top-down_outline_shine_135: -8056995426006383587
+      hive-moth_16px_top-down_outline_shine_136: -751442736667360123
+      hive-moth_16px_top-down_outline_shine_137: 9038782632837511255
+      hive-moth_16px_top-down_outline_shine_138: 2368525276550993920
+      hive-moth_16px_top-down_outline_shine_139: -2884896699078738899
+      hive-moth_16px_top-down_outline_shine_14: 5796789452289616356
+      hive-moth_16px_top-down_outline_shine_140: 4291737776696839266
+      hive-moth_16px_top-down_outline_shine_141: -1122631917664871961
+      hive-moth_16px_top-down_outline_shine_142: -1440716833606639934
+      hive-moth_16px_top-down_outline_shine_143: -7741608688325742785
+      hive-moth_16px_top-down_outline_shine_144: -2582178987649195934
+      hive-moth_16px_top-down_outline_shine_145: -2871090975915377074
+      hive-moth_16px_top-down_outline_shine_146: -147334234777478468
+      hive-moth_16px_top-down_outline_shine_147: -4163371286816376960
+      hive-moth_16px_top-down_outline_shine_148: 6407929156662340808
+      hive-moth_16px_top-down_outline_shine_149: 1798961197327724145
+      hive-moth_16px_top-down_outline_shine_15: -4460824804384059535
+      hive-moth_16px_top-down_outline_shine_150: -6852439001011176990
+      hive-moth_16px_top-down_outline_shine_16: 3637045585957517704
+      hive-moth_16px_top-down_outline_shine_17: -8769361168073232378
+      hive-moth_16px_top-down_outline_shine_18: 2829741613353730194
+      hive-moth_16px_top-down_outline_shine_19: -3232765146758287632
+      hive-moth_16px_top-down_outline_shine_2: -8198922589274267921
+      hive-moth_16px_top-down_outline_shine_20: 3766491915498831513
+      hive-moth_16px_top-down_outline_shine_21: 5177528444491047925
+      hive-moth_16px_top-down_outline_shine_22: -7328119021692910705
+      hive-moth_16px_top-down_outline_shine_23: 3545415326399841179
+      hive-moth_16px_top-down_outline_shine_24: -986044199837820570
+      hive-moth_16px_top-down_outline_shine_25: 7188551225579613016
+      hive-moth_16px_top-down_outline_shine_26: -8699638854957972341
+      hive-moth_16px_top-down_outline_shine_27: -4141536450753582044
+      hive-moth_16px_top-down_outline_shine_28: -8473843264037980603
+      hive-moth_16px_top-down_outline_shine_29: -5292023648748272714
+      hive-moth_16px_top-down_outline_shine_3: -6614720950867448558
+      hive-moth_16px_top-down_outline_shine_30: -842305766518397396
+      hive-moth_16px_top-down_outline_shine_31: -783878420346294313
+      hive-moth_16px_top-down_outline_shine_32: 2163858996296053138
+      hive-moth_16px_top-down_outline_shine_33: -1121590073596270025
+      hive-moth_16px_top-down_outline_shine_34: -1560035655117604873
+      hive-moth_16px_top-down_outline_shine_35: 8248114762600861662
+      hive-moth_16px_top-down_outline_shine_36: 2940702296293948193
+      hive-moth_16px_top-down_outline_shine_37: -1477033684426640935
+      hive-moth_16px_top-down_outline_shine_38: -3707233536331747212
+      hive-moth_16px_top-down_outline_shine_39: 7674815820372176257
+      hive-moth_16px_top-down_outline_shine_4: 1187190488732098727
+      hive-moth_16px_top-down_outline_shine_40: -971903130069463061
+      hive-moth_16px_top-down_outline_shine_41: 6881769961225360421
+      hive-moth_16px_top-down_outline_shine_42: 8559320270477954831
+      hive-moth_16px_top-down_outline_shine_43: -4671301899963619685
+      hive-moth_16px_top-down_outline_shine_44: -4001344460933799137
+      hive-moth_16px_top-down_outline_shine_45: 6574322640189619969
+      hive-moth_16px_top-down_outline_shine_46: 8833890628043751425
+      hive-moth_16px_top-down_outline_shine_47: -391817787688162646
+      hive-moth_16px_top-down_outline_shine_48: -3726887752947050872
+      hive-moth_16px_top-down_outline_shine_49: -7606301516242842130
+      hive-moth_16px_top-down_outline_shine_5: -3585887290061861097
+      hive-moth_16px_top-down_outline_shine_50: 7383271340397685469
+      hive-moth_16px_top-down_outline_shine_51: 5188088512457134674
+      hive-moth_16px_top-down_outline_shine_52: -8330601892272389471
+      hive-moth_16px_top-down_outline_shine_53: -118016530496917748
+      hive-moth_16px_top-down_outline_shine_54: 237276495849500693
+      hive-moth_16px_top-down_outline_shine_55: 7203512580016520774
+      hive-moth_16px_top-down_outline_shine_56: -4334648487671973525
+      hive-moth_16px_top-down_outline_shine_57: -3250259937057004730
+      hive-moth_16px_top-down_outline_shine_58: 7123144057454552745
+      hive-moth_16px_top-down_outline_shine_59: 8524617339109711333
+      hive-moth_16px_top-down_outline_shine_6: 5360437687263586344
+      hive-moth_16px_top-down_outline_shine_60: 39454558670108491
+      hive-moth_16px_top-down_outline_shine_61: 2157513248676858872
+      hive-moth_16px_top-down_outline_shine_62: -5577549104943979488
+      hive-moth_16px_top-down_outline_shine_63: 604943085905657844
+      hive-moth_16px_top-down_outline_shine_64: -5575977735568860779
+      hive-moth_16px_top-down_outline_shine_65: -2423286179345362755
+      hive-moth_16px_top-down_outline_shine_66: 6748259370729057851
+      hive-moth_16px_top-down_outline_shine_67: 5926040491645407125
+      hive-moth_16px_top-down_outline_shine_68: -3726560225979302390
+      hive-moth_16px_top-down_outline_shine_69: -8095439679821543880
+      hive-moth_16px_top-down_outline_shine_7: 4046762851518438822
+      hive-moth_16px_top-down_outline_shine_70: 634776565854573836
+      hive-moth_16px_top-down_outline_shine_71: 6261152381529631766
+      hive-moth_16px_top-down_outline_shine_72: -6544662756886693231
+      hive-moth_16px_top-down_outline_shine_73: 1363448196230711279
+      hive-moth_16px_top-down_outline_shine_74: 6479516487594471872
+      hive-moth_16px_top-down_outline_shine_75: 1444957937109679086
+      hive-moth_16px_top-down_outline_shine_76: -605018112851302797
+      hive-moth_16px_top-down_outline_shine_77: -6196702860117351617
+      hive-moth_16px_top-down_outline_shine_78: 3662219909188574869
+      hive-moth_16px_top-down_outline_shine_79: 3683816535151719104
+      hive-moth_16px_top-down_outline_shine_8: -2570005407372667420
+      hive-moth_16px_top-down_outline_shine_80: 3365086178703253435
+      hive-moth_16px_top-down_outline_shine_81: 7765268101483968173
+      hive-moth_16px_top-down_outline_shine_82: 7101175874020824220
+      hive-moth_16px_top-down_outline_shine_83: 2643918811268376606
+      hive-moth_16px_top-down_outline_shine_84: 1828116765176964519
+      hive-moth_16px_top-down_outline_shine_85: -9197063623829441501
+      hive-moth_16px_top-down_outline_shine_86: -4720189296736709185
+      hive-moth_16px_top-down_outline_shine_87: 668146056523713766
+      hive-moth_16px_top-down_outline_shine_88: 7815067294424580589
+      hive-moth_16px_top-down_outline_shine_89: -8261813264002538224
+      hive-moth_16px_top-down_outline_shine_9: -7452520780308260732
+      hive-moth_16px_top-down_outline_shine_90: 9204938336051635510
+      hive-moth_16px_top-down_outline_shine_91: 4488438993699312664
+      hive-moth_16px_top-down_outline_shine_92: 3319210891717780838
+      hive-moth_16px_top-down_outline_shine_93: -1581558264035885487
+      hive-moth_16px_top-down_outline_shine_94: -2807209095521817765
+      hive-moth_16px_top-down_outline_shine_95: 5328466519329483653
+      hive-moth_16px_top-down_outline_shine_96: -2690174530731879447
+      hive-moth_16px_top-down_outline_shine_97: 7514510402773614043
+      hive-moth_16px_top-down_outline_shine_98: -3156592091968716817
+      hive-moth_16px_top-down_outline_shine_99: -1360318671713703167
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

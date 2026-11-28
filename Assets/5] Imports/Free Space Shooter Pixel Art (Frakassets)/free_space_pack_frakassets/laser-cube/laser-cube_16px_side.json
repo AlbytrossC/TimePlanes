@@ -1,0 +1,1244 @@
+{
+  "frames": [
+    {
+      "duration": 83,
+      "filename": "laser-cube_Destroyed_East_00.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "892669306426d1c1",
+        "index": 0,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Destroyed_East_01.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 24,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "95ea90d843f6eab0",
+        "index": 1,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Destroyed_East_02.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 48,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "23e1aeaabebec2d4",
+        "index": 2,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Destroyed_East_03.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 72,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "b6c70b259ad500b3",
+        "index": 3,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Destroyed_East_04.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 96,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "c5be74852281cc4f",
+        "index": 4,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Destroyed_East_05.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 120,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "2c7d41663830dc13",
+        "index": 5,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Destroyed_East_06.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 144,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "60c77bb4731d69e8",
+        "index": 6,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Destroyed_East_07.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 168,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "e7186a5ed18de4e2",
+        "index": 7,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Destroyed_East_08.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 192,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "8052bdb2e581a966",
+        "index": 8,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Destroyed_East_09.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 216,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "74b77136b166d989",
+        "index": 9,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Destroyed_East_10.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 240,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "913ada9639cb2925",
+        "index": 10,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Destroyed_East_11.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 264,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "ea6da7774ec2b4e9",
+        "index": 11,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fire_East_00.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "08557843d2e97877",
+        "index": 0,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Fire_East_01.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 24,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "20e0ee268ef32952",
+        "index": 1,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fire_East_02.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 48,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "b59674fb0a82f97e",
+        "index": 2,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fire_East_03.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 72,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "481431237b1581a5",
+        "index": 3,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Fire_East_04.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 96,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "40827d97b3c7cd7d",
+        "index": 4,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fire_East_05.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 120,
+        "y": 25
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "fcd8068397648b69",
+        "index": 5,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fly_East_00.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "d7235511c33a17e9",
+        "index": 0,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Fly_East_01.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 24,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "93251eb8fc4e5ff8",
+        "index": 1,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fly_East_02.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 48,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "e71091259c5db27c",
+        "index": 2,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fly_East_03.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 72,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "26636a8716ba07ab",
+        "index": 3,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Fly_East_04.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 96,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "584930df9192b247",
+        "index": 4,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fly_East_05.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 120,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "2a2780e18b6252bb",
+        "index": 5,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fly_East_06.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 144,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "c06610dffd788c10",
+        "index": 6,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Fly_East_07.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 168,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "3faad45bc153cc6a",
+        "index": 7,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fly_East_08.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 192,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "710796a29ddc239e",
+        "index": 8,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fly_East_09.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 216,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "3debb2f7804c97c1",
+        "index": 9,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Fly_East_10.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 240,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "d5c7c56af9b5256d",
+        "index": 10,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Fly_East_11.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 264,
+        "y": 50
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "87ba3553baa95351",
+        "index": 11,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Hurt_East_00.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "b3a2e50f95cc6bc8",
+        "index": 0,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "laser-cube_Hurt_East_01.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 24,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "b383f50ab24734d9",
+        "index": 1,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Hurt_East_02.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 48,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "76bd67ff2bdc3b0d",
+        "index": 2,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "laser-cube_Hurt_East_03.png",
+      "frame": {
+        "h": 25,
+        "w": 24,
+        "x": 72,
+        "y": 75
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "1510849ed84ba9b6",
+        "index": 3,
+        "pivot": {
+          "x": 12,
+          "y": 18
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 25,
+        "w": 24
+      },
+      "spriteSourceSize": {
+        "h": 25,
+        "w": 24,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "app": "Pixor",
+    "format": "I8",
+    "frameTags": [
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 0,
+        "name": "Destroyed_East",
+        "to": 11
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 12,
+        "name": "Fire_East",
+        "to": 17
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 18,
+        "name": "Fly_East",
+        "to": 29
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 30,
+        "name": "Hurt_East",
+        "repeat": "1",
+        "to": 33
+      }
+    ],
+    "image": "laser-cube_16px_side_outline_lit.png",
+    "layers": [
+      {
+        "blendMode": "normal",
+        "name": "final",
+        "opacity": 255
+      }
+    ],
+    "pixor": {
+      "cell": {
+        "h": 25,
+        "w": 24
+      },
+      "emission": "s_emission.png",
+      "hits": {
+        "Hurt_East": 0
+      },
+      "pivot": {
+        "x": 12,
+        "y": 18
+      }
+    },
+    "scale": "1",
+    "size": {
+      "h": 100,
+      "w": 288
+    },
+    "slices": [
+      {
+        "color": "#0000ffff",
+        "keys": [
+          {
+            "bounds": {
+              "h": 25,
+              "w": 24,
+              "x": 0,
+              "y": 0
+            },
+            "frame": 0,
+            "pivot": {
+              "x": 12,
+              "y": 18
+            }
+          }
+        ],
+        "name": "pivot"
+      }
+    ],
+    "version": "2.4.0"
+  }
+}

@@ -1,0 +1,2239 @@
+{
+  "frames": [
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_00.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "623658c8a6eaed80",
+        "index": 0,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_01.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 124,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "a8486399564278b1",
+        "index": 1,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_02.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 248,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "60b13f5f80823225",
+        "index": 2,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_03.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 372,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "ce3383370fefa9fe",
+        "index": 3,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_04.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 496,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "80275d25a1d3228a",
+        "index": 4,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_05.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 620,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "3c6544774f76412e",
+        "index": 5,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_06.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 744,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "219cfd809b97f551",
+        "index": 6,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_07.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 868,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "d6b65bd93c9cc213",
+        "index": 7,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_08.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 992,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "8b82d3f8bee310a7",
+        "index": 8,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_09.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 1116,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "8060dbe3596dd444",
+        "index": 9,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_10.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 1240,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "5b8bb66276bfc5d0",
+        "index": 10,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_11.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 1364,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "443259871fcabc74",
+        "index": 11,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_12.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 1488,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "629ccb43328628b3",
+        "index": 12,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_13.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 1612,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "8cf3dd2aac780d7d",
+        "index": 13,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_14.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 1736,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "6395b1bc4db06429",
+        "index": 14,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_15.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 1860,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "f23cb30b365417d2",
+        "index": 15,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_16.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 1984,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "3197e23e3127fa86",
+        "index": 16,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_17.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 2108,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "00b6aa3d36419742",
+        "index": 17,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_18.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 2232,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "4f4a4c94a546501d",
+        "index": 18,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_19.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 2356,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "c7e31e9f9840fb67",
+        "index": 19,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_20.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 2480,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "a4e39452a9a65ba3",
+        "index": 20,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_21.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 2604,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "e21335fa6f428730",
+        "index": 21,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_22.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 2728,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "c302ac8916e3e334",
+        "index": 22,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_23.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 2852,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "ea10b5b637c7f9a0",
+        "index": 23,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_24.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 2976,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "d8d7b88bc5937007",
+        "index": 24,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_25.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 3100,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "06242f3b971716e9",
+        "index": 25,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_26.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 3224,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "49cea64fb37a58fd",
+        "index": 26,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_27.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 3348,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "04bf9aff851d2326",
+        "index": 27,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_28.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 3472,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "7a95336a3ad26112",
+        "index": 28,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_29.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 3596,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "0cb11abb4da14f56",
+        "index": 29,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_30.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 3720,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "920a9ea58d007d89",
+        "index": 30,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_31.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 3844,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "54fd1fc4fc6eeacb",
+        "index": 31,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_32.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 3968,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "6a40e36b9b53616f",
+        "index": 32,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_33.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 4092,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "39b20ffb1f40927c",
+        "index": 33,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_34.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 4216,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "8d158cab5a046c98",
+        "index": 34,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_35.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 4340,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "954dfbb8ae32d2ec",
+        "index": 35,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_36.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 4464,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "af038f33dd3bd86b",
+        "index": 36,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_37.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 4588,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "b3ffeda8ec9fc5c5",
+        "index": 37,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_38.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 4712,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "6ba18800e7691011",
+        "index": 38,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_39.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 4836,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "23a81b06cd03a62a",
+        "index": 39,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_40.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 4960,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "02958363c04958be",
+        "index": 40,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_41.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 5084,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "9afd98abce19035a",
+        "index": 41,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_42.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 5208,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "0e648fe66a934965",
+        "index": 42,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_43.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 5332,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "129b837cae88ec24",
+        "index": 43,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_44.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 5456,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "36e0fc4ede0ef65b",
+        "index": 44,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_45.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 5580,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "2ecb784036056538",
+        "index": 45,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_46.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 5704,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "4f9a1cc9fe0b9939",
+        "index": 46,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_47.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 5828,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "1635692f18356768",
+        "index": 47,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_48.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 5952,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "caa5d04fefc1a6cf",
+        "index": 48,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_49.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 6076,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "f91a0c79a747d51e",
+        "index": 49,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_50.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 6200,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "642fd06fc88e3dd5",
+        "index": 50,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_51.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 6324,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "b4fb7253cefcc72e",
+        "index": 51,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_52.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 6448,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "03ed6122602720f7",
+        "index": 52,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_53.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 6572,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "bf704c88c74ba43e",
+        "index": 53,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_54.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 6696,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "a914ea85570c3a01",
+        "index": 54,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_55.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 6820,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "505cd7f5b5460488",
+        "index": 55,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_56.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 6944,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "8cbdd5cc01b19237",
+        "index": 56,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_57.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 7068,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "1578c8e8159bbcb4",
+        "index": 57,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_58.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 7192,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "eecbc626da72a28d",
+        "index": 58,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_59.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 7316,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "e28d63b0979c2b44",
+        "index": 59,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_60.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 7440,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "2ed8ba5c4169e6e3",
+        "index": 60,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "ringed-planet_Idle_South_61.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 7564,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "789274bec430487a",
+        "index": 61,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_62.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 7688,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "0ad8404471c8a2b9",
+        "index": 62,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "ringed-planet_Idle_South_63.png",
+      "frame": {
+        "h": 58,
+        "w": 124,
+        "x": 7812,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Idle",
+        "degrees": 0.0,
+        "id": "f5bb441b7e602382",
+        "index": 63,
+        "pivot": {
+          "x": 62,
+          "y": 29
+        },
+        "side": "South",
+        "tag": "Idle_South"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 58,
+        "w": 124
+      },
+      "spriteSourceSize": {
+        "h": 58,
+        "w": 124,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "app": "Pixor",
+    "format": "I8",
+    "frameTags": [
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 0,
+        "name": "Idle_South",
+        "to": 63
+      }
+    ],
+    "image": "ringed-planet_32px_top-down_outline_lit.png",
+    "layers": [
+      {
+        "blendMode": "normal",
+        "name": "final",
+        "opacity": 255
+      }
+    ],
+    "pixor": {
+      "cell": {
+        "h": 58,
+        "w": 124
+      },
+      "emission": "s_emission.png",
+      "pivot": {
+        "x": 62,
+        "y": 29
+      }
+    },
+    "scale": "1",
+    "size": {
+      "h": 58,
+      "w": 7936
+    },
+    "slices": [
+      {
+        "color": "#0000ffff",
+        "keys": [
+          {
+            "bounds": {
+              "h": 58,
+              "w": 124,
+              "x": 0,
+              "y": 0
+            },
+            "frame": 0,
+            "pivot": {
+              "x": 62,
+              "y": 29
+            }
+          }
+        ],
+        "name": "pivot"
+      }
+    ],
+    "version": "2.4.0"
+  }
+}

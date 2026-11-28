@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 56475557eb49e4979a33a15a61f7e8e0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4432187635579311568
+    second: twin-cannon-turret_32px_side_shadow_0
+  - first:
+      213: 8861896301000365557
+    second: twin-cannon-turret_32px_side_shadow_1
+  - first:
+      213: 2479988292005826318
+    second: twin-cannon-turret_32px_side_shadow_2
+  - first:
+      213: -6528825050578252872
+    second: twin-cannon-turret_32px_side_shadow_3
+  - first:
+      213: -609679801230292382
+    second: twin-cannon-turret_32px_side_shadow_4
+  - first:
+      213: 131797727088187179
+    second: twin-cannon-turret_32px_side_shadow_5
+  - first:
+      213: 8554087577200107194
+    second: twin-cannon-turret_32px_side_shadow_6
+  - first:
+      213: -1409177037417368348
+    second: twin-cannon-turret_32px_side_shadow_7
+  - first:
+      213: 7499430752462360110
+    second: twin-cannon-turret_32px_side_shadow_8
+  - first:
+      213: 2465656635922972309
+    second: twin-cannon-turret_32px_side_shadow_9
+  - first:
+      213: -4977838973668793419
+    second: twin-cannon-turret_32px_side_shadow_10
+  - first:
+      213: 7084882821599752535
+    second: twin-cannon-turret_32px_side_shadow_11
+  - first:
+      213: -2479874357538795823
+    second: twin-cannon-turret_32px_side_shadow_12
+  - first:
+      213: 4248886906075539226
+    second: twin-cannon-turret_32px_side_shadow_13
+  - first:
+      213: -6518164364247981864
+    second: twin-cannon-turret_32px_side_shadow_14
+  - first:
+      213: 6129479338063595851
+    second: twin-cannon-turret_32px_side_shadow_15
+  - first:
+      213: -6039163690762665286
+    second: twin-cannon-turret_32px_side_shadow_16
+  - first:
+      213: -3043563137970823622
+    second: twin-cannon-turret_32px_side_shadow_17
+  - first:
+      213: 8458542840847233446
+    second: twin-cannon-turret_32px_side_shadow_18
+  - first:
+      213: 5327455939398497700
+    second: twin-cannon-turret_32px_side_shadow_19
+  - first:
+      213: -7194622487988254988
+    second: twin-cannon-turret_32px_side_shadow_20
+  - first:
+      213: 6872672875781189056
+    second: twin-cannon-turret_32px_side_shadow_21
+  - first:
+      213: 4101325586728140022
+    second: twin-cannon-turret_32px_side_shadow_22
+  - first:
+      213: -1724173802314123290
+    second: twin-cannon-turret_32px_side_shadow_23
+  - first:
+      213: -534709997798991077
+    second: twin-cannon-turret_32px_side_shadow_24
+  - first:
+      213: 3569140694567588416
+    second: twin-cannon-turret_32px_side_shadow_25
+  - first:
+      213: -2574263797337363455
+    second: twin-cannon-turret_32px_side_shadow_26
+  - first:
+      213: 4814629241344185019
+    second: twin-cannon-turret_32px_side_shadow_27
+  - first:
+      213: 6202284151363389255
+    second: twin-cannon-turret_32px_side_shadow_28
+  - first:
+      213: 2865506388339592317
+    second: twin-cannon-turret_32px_side_shadow_29
+  - first:
+      213: -5927500422705104792
+    second: twin-cannon-turret_32px_side_shadow_30
+  - first:
+      213: -7967409842433085919
+    second: twin-cannon-turret_32px_side_shadow_31
+  - first:
+      213: -533487829993424205
+    second: twin-cannon-turret_32px_side_shadow_32
+  - first:
+      213: -1958059609556325147
+    second: twin-cannon-turret_32px_side_shadow_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03aaa6304d4bd72c0800000000000000
+      internalID: -4432187635579311568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f59971cbb7cbfa70800000000000000
+      internalID: 8861896301000365557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f82284630ba6220800000000000000
+      internalID: 2479988292005826318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb8c9b2534f465a0800000000000000
+      internalID: -6528825050578252872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a00f4737bf987f0800000000000000
+      internalID: -609679801230292382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b279b41a55d34d100800000000000000
+      internalID: 131797727088187179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abe1898745936b670800000000000000
+      internalID: 8554087577200107194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4b91b53f8917ce0800000000000000
+      internalID: -1409177037417368348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ec8222984531860800000000000000
+      internalID: 7499430752462360110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ef54295a5c73220800000000000000
+      internalID: 2465656635922972309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b36061c3d92beab0800000000000000
+      internalID: -4977838973668793419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 81
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75178b0936f825260800000000000000
+      internalID: 7084882821599752535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 56
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1decc472967b59dd0800000000000000
+      internalID: -2479874357538795823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 56
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a17e077212417fa30800000000000000
+      internalID: 4248886906075539226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 56
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0a361ab04da85a0800000000000000
+      internalID: -6518164364247981864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 56
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b49806b8bf8401550800000000000000
+      internalID: 6129479338063595851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 56
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab287afbe94903ca0800000000000000
+      internalID: -6039163690762665286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 56
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e96c5937713c5d0800000000000000
+      internalID: -3043563137970823622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 31
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a17f1206e7c26570800000000000000
+      internalID: 8458542840847233446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 31
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a5746863fceee940800000000000000
+      internalID: 5327455939398497700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 31
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f64c6647f0972c90800000000000000
+      internalID: -7194622487988254988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 31
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cd666a4193a06f50800000000000000
+      internalID: 6872672875781189056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcb62134e5dae830800000000000000
+      internalID: 4101325586728140022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e73806df018218e0800000000000000
+      internalID: -1724173802314123290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b575b07145498f0800000000000000
+      internalID: -534709997798991077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04297153d82288130800000000000000
+      internalID: 3569140694567588416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cee8127b0664cd0800000000000000
+      internalID: -2574263797337363455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb2578739cff0d240800000000000000
+      internalID: 4814629241344185019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747cc061390f21650800000000000000
+      internalID: 6202284151363389255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7c089ac0e254c720800000000000000
+      internalID: 2865506388339592317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_30
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8683fa255c94dbda0800000000000000
+      internalID: -5927500422705104792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_31
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e23d126f21e6190800000000000000
+      internalID: -7967409842433085919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_32
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba7f3925aba898f0800000000000000
+      internalID: -533487829993424205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: twin-cannon-turret_32px_side_shadow_33
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 6
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ecea5bc82393d4e0800000000000000
+      internalID: -1958059609556325147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      twin-cannon-turret_32px_side_shadow_0: -4432187635579311568
+      twin-cannon-turret_32px_side_shadow_1: 8861896301000365557
+      twin-cannon-turret_32px_side_shadow_10: -4977838973668793419
+      twin-cannon-turret_32px_side_shadow_11: 7084882821599752535
+      twin-cannon-turret_32px_side_shadow_12: -2479874357538795823
+      twin-cannon-turret_32px_side_shadow_13: 4248886906075539226
+      twin-cannon-turret_32px_side_shadow_14: -6518164364247981864
+      twin-cannon-turret_32px_side_shadow_15: 6129479338063595851
+      twin-cannon-turret_32px_side_shadow_16: -6039163690762665286
+      twin-cannon-turret_32px_side_shadow_17: -3043563137970823622
+      twin-cannon-turret_32px_side_shadow_18: 8458542840847233446
+      twin-cannon-turret_32px_side_shadow_19: 5327455939398497700
+      twin-cannon-turret_32px_side_shadow_2: 2479988292005826318
+      twin-cannon-turret_32px_side_shadow_20: -7194622487988254988
+      twin-cannon-turret_32px_side_shadow_21: 6872672875781189056
+      twin-cannon-turret_32px_side_shadow_22: 4101325586728140022
+      twin-cannon-turret_32px_side_shadow_23: -1724173802314123290
+      twin-cannon-turret_32px_side_shadow_24: -534709997798991077
+      twin-cannon-turret_32px_side_shadow_25: 3569140694567588416
+      twin-cannon-turret_32px_side_shadow_26: -2574263797337363455
+      twin-cannon-turret_32px_side_shadow_27: 4814629241344185019
+      twin-cannon-turret_32px_side_shadow_28: 6202284151363389255
+      twin-cannon-turret_32px_side_shadow_29: 2865506388339592317
+      twin-cannon-turret_32px_side_shadow_3: -6528825050578252872
+      twin-cannon-turret_32px_side_shadow_30: -5927500422705104792
+      twin-cannon-turret_32px_side_shadow_31: -7967409842433085919
+      twin-cannon-turret_32px_side_shadow_32: -533487829993424205
+      twin-cannon-turret_32px_side_shadow_33: -1958059609556325147
+      twin-cannon-turret_32px_side_shadow_4: -609679801230292382
+      twin-cannon-turret_32px_side_shadow_5: 131797727088187179
+      twin-cannon-turret_32px_side_shadow_6: 8554087577200107194
+      twin-cannon-turret_32px_side_shadow_7: -1409177037417368348
+      twin-cannon-turret_32px_side_shadow_8: 7499430752462360110
+      twin-cannon-turret_32px_side_shadow_9: 2465656635922972309
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

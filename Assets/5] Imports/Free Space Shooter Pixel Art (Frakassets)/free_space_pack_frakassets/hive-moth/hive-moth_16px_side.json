@@ -1,0 +1,1108 @@
+{
+  "frames": [
+    {
+      "duration": 83,
+      "filename": "hive-moth_Destroyed_East_00.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "c3255fa336406e2e",
+        "index": 0,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Destroyed_East_01.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 25,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "25861331cb155213",
+        "index": 1,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Destroyed_East_02.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 50,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "da528b514d5ba0a7",
+        "index": 2,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Destroyed_East_03.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 75,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "e3e87738f0cf34d0",
+        "index": 3,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Destroyed_East_04.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 100,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "72665c9123d1ddb8",
+        "index": 4,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Destroyed_East_05.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 125,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "2b5efc689ab724ec",
+        "index": 5,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Destroyed_East_06.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 150,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "b3388a706c9f103f",
+        "index": 6,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Destroyed_East_07.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 175,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "e3767942e1a72ae9",
+        "index": 7,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Destroyed_East_08.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 200,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "62e93c7161c4d96d",
+        "index": 8,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Destroyed_East_09.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 225,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "ba247b41b5cf3d02",
+        "index": 9,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Destroyed_East_10.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 250,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "784fe2b318a9175a",
+        "index": 10,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Destroyed_East_11.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 275,
+        "y": 0
+      },
+      "pixor": {
+        "action": "Destroyed",
+        "degrees": 90.0,
+        "id": "e403dfe76fe77a3e",
+        "index": 11,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Destroyed_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Fire_East_00.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 16
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "e0e444041dfb2ca6",
+        "index": 0,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Fire_East_01.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 25,
+        "y": 16
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "d6149ba97082e40b",
+        "index": 1,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Fire_East_02.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 50,
+        "y": 16
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "3e6f6973647ff67f",
+        "index": 2,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Fire_East_03.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 75,
+        "y": 16
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "eba52e2fcfca5918",
+        "index": 3,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Fire_East_04.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 100,
+        "y": 16
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "878cc5264d183b40",
+        "index": 4,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Fire_East_05.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 125,
+        "y": 16
+      },
+      "pixor": {
+        "action": "Fire",
+        "degrees": 90.0,
+        "id": "e44fe1d5832736e4",
+        "index": 5,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fire_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Fly_East_00.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 32
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "f68d16998611e612",
+        "index": 0,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Fly_East_01.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 25,
+        "y": 32
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "c4711db2c57551b7",
+        "index": 1,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Fly_East_02.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 50,
+        "y": 32
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "92759b462d33ae83",
+        "index": 2,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Fly_East_03.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 75,
+        "y": 32
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "6a0dee3e9f860804",
+        "index": 3,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Fly_East_04.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 100,
+        "y": 32
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "22b74f4db99a7794",
+        "index": 4,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Fly_East_05.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 125,
+        "y": 32
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "e45c21018a43b1f0",
+        "index": 5,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Fly_East_06.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 150,
+        "y": 32
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "2fdef42e29e14f1b",
+        "index": 6,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Fly_East_07.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 175,
+        "y": 32
+      },
+      "pixor": {
+        "action": "Fly",
+        "degrees": 90.0,
+        "id": "f47772c6bd197ed5",
+        "index": 7,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Fly_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Hurt_East_00.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 48
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "bd01e99a942d5ccd",
+        "index": 0,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 84,
+      "filename": "hive-moth_Hurt_East_01.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 25,
+        "y": 48
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "0e10625214f00bac",
+        "index": 1,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Hurt_East_02.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 50,
+        "y": 48
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "eda94483e752e488",
+        "index": 2,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    },
+    {
+      "duration": 83,
+      "filename": "hive-moth_Hurt_East_03.png",
+      "frame": {
+        "h": 16,
+        "w": 25,
+        "x": 75,
+        "y": 48
+      },
+      "pixor": {
+        "action": "Hurt",
+        "degrees": 90.0,
+        "id": "0155ce3d6293e20f",
+        "index": 3,
+        "pivot": {
+          "x": 13,
+          "y": 9
+        },
+        "side": "East",
+        "tag": "Hurt_East"
+      },
+      "rotated": false,
+      "sourceSize": {
+        "h": 16,
+        "w": 25
+      },
+      "spriteSourceSize": {
+        "h": 16,
+        "w": 25,
+        "x": 0,
+        "y": 0
+      },
+      "trimmed": false
+    }
+  ],
+  "meta": {
+    "app": "Pixor",
+    "format": "I8",
+    "frameTags": [
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 0,
+        "name": "Destroyed_East",
+        "to": 11
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 12,
+        "name": "Fire_East",
+        "to": 17
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 18,
+        "name": "Fly_East",
+        "to": 25
+      },
+      {
+        "color": "#000000ff",
+        "direction": "forward",
+        "from": 26,
+        "name": "Hurt_East",
+        "repeat": "1",
+        "to": 29
+      }
+    ],
+    "image": "hive-moth_16px_side_outline_lit.png",
+    "layers": [
+      {
+        "blendMode": "normal",
+        "name": "final",
+        "opacity": 255
+      }
+    ],
+    "pixor": {
+      "cell": {
+        "h": 16,
+        "w": 25
+      },
+      "emission": "s_emission.png",
+      "hits": {
+        "Hurt_East": 0
+      },
+      "pivot": {
+        "x": 13,
+        "y": 9
+      }
+    },
+    "scale": "1",
+    "size": {
+      "h": 64,
+      "w": 300
+    },
+    "slices": [
+      {
+        "color": "#0000ffff",
+        "keys": [
+          {
+            "bounds": {
+              "h": 16,
+              "w": 25,
+              "x": 0,
+              "y": 0
+            },
+            "frame": 0,
+            "pivot": {
+              "x": 13,
+              "y": 9
+            }
+          }
+        ],
+        "name": "pivot"
+      }
+    ],
+    "version": "2.4.0"
+  }
+}

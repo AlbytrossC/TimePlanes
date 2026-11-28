@@ -1,0 +1,390 @@
+fileFormatVersion: 2
+guid: 26262a334c49f9808867f299fc9fdbc9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7157932138638404893
+    second: shield-cell_32px_top-down_no-outline_shine_0
+  - first:
+      213: 1349392631476893100
+    second: shield-cell_32px_top-down_no-outline_shine_1
+  - first:
+      213: -1455534367780398495
+    second: shield-cell_32px_top-down_no-outline_shine_2
+  - first:
+      213: 8854089144251499121
+    second: shield-cell_32px_top-down_no-outline_shine_3
+  - first:
+      213: 2274549893670273418
+    second: shield-cell_32px_top-down_no-outline_shine_4
+  - first:
+      213: 8196920137268095095
+    second: shield-cell_32px_top-down_no-outline_shine_5
+  - first:
+      213: -8687283750843691157
+    second: shield-cell_32px_top-down_no-outline_shine_6
+  - first:
+      213: 1444179795512643589
+    second: shield-cell_32px_top-down_no-outline_shine_7
+  - first:
+      213: -1969849716315343142
+    second: shield-cell_32px_top-down_no-outline_shine_8
+  - first:
+      213: 8486971804125748752
+    second: shield-cell_32px_top-down_no-outline_shine_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_0
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 5
+        width: 44
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e21b1ee4aae9ac90800000000000000
+      internalID: -7157932138638404893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_1
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 5
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca5b5bde2710ab210800000000000000
+      internalID: 1349392631476893100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_2
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 5
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a931a4437eccbe0800000000000000
+      internalID: -1455534367780398495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_3
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 4
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172c0cc6a2b00ea70800000000000000
+      internalID: 8854089144251499121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_4
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 5
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a818e14c313d09f10800000000000000
+      internalID: 2274549893670273418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_5
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 5
+        width: 57
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7786c1a8f6f41c170800000000000000
+      internalID: 8196920137268095095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_6
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 5
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6f40ffa471907780800000000000000
+      internalID: -8687283750843691157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_7
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 5
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500d3575fd1ca0410800000000000000
+      internalID: 1444179795512643589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_8
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 4
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad6be16ae10b9a4e0800000000000000
+      internalID: -1969849716315343142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shield-cell_32px_top-down_no-outline_shine_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 5
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01edba3d3e7c7c570800000000000000
+      internalID: 8486971804125748752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shield-cell_32px_top-down_no-outline_shine_0: -7157932138638404893
+      shield-cell_32px_top-down_no-outline_shine_1: 1349392631476893100
+      shield-cell_32px_top-down_no-outline_shine_2: -1455534367780398495
+      shield-cell_32px_top-down_no-outline_shine_3: 8854089144251499121
+      shield-cell_32px_top-down_no-outline_shine_4: 2274549893670273418
+      shield-cell_32px_top-down_no-outline_shine_5: 8196920137268095095
+      shield-cell_32px_top-down_no-outline_shine_6: -8687283750843691157
+      shield-cell_32px_top-down_no-outline_shine_7: 1444179795512643589
+      shield-cell_32px_top-down_no-outline_shine_8: -1969849716315343142
+      shield-cell_32px_top-down_no-outline_shine_9: 8486971804125748752
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

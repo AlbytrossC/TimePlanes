@@ -1,0 +1,1664 @@
+fileFormatVersion: 2
+guid: 15c2fbf41d363500789ac6e7e0e13c74
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7122153045490155464
+    second: shumped_asset_0
+  - first:
+      213: -189440463268766622
+    second: shumped_asset_1
+  - first:
+      213: -4526705371505820311
+    second: shumped_asset_2
+  - first:
+      213: 3799946577828665784
+    second: shumped_asset_3
+  - first:
+      213: 8381930018133934609
+    second: shumped_asset_4
+  - first:
+      213: -7863008410763989033
+    second: shumped_asset_5
+  - first:
+      213: -4106966159291136738
+    second: shumped_asset_6
+  - first:
+      213: -8732479491738699154
+    second: shumped_asset_7
+  - first:
+      213: -7487385784674912321
+    second: shumped_asset_8
+  - first:
+      213: -8760105090145935499
+    second: shumped_asset_9
+  - first:
+      213: -8269756812246070932
+    second: shumped_asset_10
+  - first:
+      213: 501658290179044520
+    second: shumped_asset_11
+  - first:
+      213: 3544825527197273749
+    second: shumped_asset_12
+  - first:
+      213: -7674669785630670875
+    second: shumped_asset_13
+  - first:
+      213: -6770374342340286005
+    second: shumped_asset_14
+  - first:
+      213: -4308796731499608847
+    second: shumped_asset_15
+  - first:
+      213: 6221575827141183027
+    second: shumped_asset_16
+  - first:
+      213: 1836324098613091064
+    second: shumped_asset_17
+  - first:
+      213: -8739778119184936862
+    second: shumped_asset_18
+  - first:
+      213: -5534717587399963695
+    second: shumped_asset_19
+  - first:
+      213: -3945039919748738602
+    second: shumped_asset_20
+  - first:
+      213: -1501520473615928162
+    second: shumped_asset_21
+  - first:
+      213: 8485938886756689141
+    second: shumped_asset_22
+  - first:
+      213: -4319613761043682334
+    second: shumped_asset_23
+  - first:
+      213: 8087790060871602501
+    second: shumped_asset_24
+  - first:
+      213: -5385857420556193658
+    second: shumped_asset_25
+  - first:
+      213: 5886420443246140180
+    second: shumped_asset_26
+  - first:
+      213: -8349913325569341424
+    second: shumped_asset_27
+  - first:
+      213: -1351388308910587411
+    second: shumped_asset_28
+  - first:
+      213: 7009460683610614744
+    second: shumped_asset_29
+  - first:
+      213: 927160451872121080
+    second: shumped_asset_30
+  - first:
+      213: 7483413658203119329
+    second: shumped_asset_31
+  - first:
+      213: 3720781547894208042
+    second: shumped_asset_32
+  - first:
+      213: 2825389616075924778
+    second: shumped_asset_33
+  - first:
+      213: -196048562980714061
+    second: shumped_asset_34
+  - first:
+      213: -5555915387639838118
+    second: shumped_asset_35
+  - first:
+      213: -1904180863803360194
+    second: shumped_asset_36
+  - first:
+      213: -3881035974387680328
+    second: shumped_asset_37
+  - first:
+      213: 6349923853119847530
+    second: shumped_asset_38
+  - first:
+      213: -7533282532901986453
+    second: shumped_asset_39
+  - first:
+      213: -4563808182346310236
+    second: shumped_asset_40
+  - first:
+      213: -8350075482232530249
+    second: shumped_asset_41
+  - first:
+      213: 8574292716438077708
+    second: shumped_asset_42
+  - first:
+      213: 2646095894389929187
+    second: shumped_asset_43
+  - first:
+      213: 1623611571331585675
+    second: shumped_asset_44
+  - first:
+      213: 6384079104645894013
+    second: shumped_asset_45
+  - first:
+      213: -4884118832503724634
+    second: shumped_asset_46
+  - first:
+      213: 2080680332680325222
+    second: shumped_asset_47
+  - first:
+      213: 538196534191302959
+    second: shumped_asset_48
+  - first:
+      213: -808149981927406615
+    second: shumped_asset_49
+  - first:
+      213: -6073512438242199185
+    second: shumped_asset_50
+  - first:
+      213: -6910806848128306459
+    second: shumped_asset_51
+  - first:
+      213: 6441767576857892156
+    second: shumped_asset_52
+  - first:
+      213: -794746170201256355
+    second: shumped_asset_53
+  - first:
+      213: -6441683163911528529
+    second: shumped_asset_54
+  - first:
+      213: 3154512418742778278
+    second: shumped_asset_55
+  - first:
+      213: 7541600299819470762
+    second: shumped_asset_56
+  - first:
+      213: -2898506670619298771
+    second: shumped_asset_57
+  - first:
+      213: -5085138968963234450
+    second: shumped_asset_58
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shumped_asset_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 227
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf3868c578f6d260800000000000000
+      internalID: 7122153045490155464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_1
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 228
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c97c007e8fe5df0800000000000000
+      internalID: -189440463268766622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_2
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 230
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96dfa88b279ed21c0800000000000000
+      internalID: -4526705371505820311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_3
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 227
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b950f0974f1cb430800000000000000
+      internalID: 3799946577828665784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_4
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 228
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1128e0f21f8925470800000000000000
+      internalID: 8381930018133934609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_5
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 227
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dfe08aa28bf0e290800000000000000
+      internalID: -7863008410763989033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_6
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 229
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15c6eaa9002107c0800000000000000
+      internalID: -4106966159291136738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_7
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 226
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6af78e3b2000d680800000000000000
+      internalID: -8732479491738699154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_8
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 227
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb774287c46771890800000000000000
+      internalID: -7487385784674912321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_9
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 227
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f92c265dadd6680800000000000000
+      internalID: -8760105090145935499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_10
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 226
+        width: 28
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69c43b8efbeb3d80800000000000000
+      internalID: -8269756812246070932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_11
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 191
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a470c89e8f36f600800000000000000
+      internalID: 501658290179044520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_12
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 179
+        width: 48
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e84532900c13130800000000000000
+      internalID: 3544825527197273749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_13
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 191
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ef7f0bfd781e7590800000000000000
+      internalID: -7674669785630670875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_14
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 182
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc96368186cca02a0800000000000000
+      internalID: -6770374342340286005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_15
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 179
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f40a91a3341434c0800000000000000
+      internalID: -4308796731499608847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_16
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 165
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33648ef504a775650800000000000000
+      internalID: 6221575827141183027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_17
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 186
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa9256d90feb7910800000000000000
+      internalID: 1836324098613091064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_18
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 178
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260104e1b1216b680800000000000000
+      internalID: -8739778119184936862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_19
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 165
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1db0beeadabb033b0800000000000000
+      internalID: -5534717587399963695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_20
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 143
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d114ae38176049c0800000000000000
+      internalID: -3945039919748738602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_21
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 147
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e94752ba517892be0800000000000000
+      internalID: -1501520473615928162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_22
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 147
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f46ec2057c14c570800000000000000
+      internalID: 8485938886756689141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_23
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 147
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eb2a1eab26ad04c0800000000000000
+      internalID: -4319613761043682334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_24
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 132
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541df2c953a9d3070800000000000000
+      internalID: 8087790060871602501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_25
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 131
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680b8d426379145b0800000000000000
+      internalID: -5385857420556193658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_26
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 130
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41b984e9434c0b150800000000000000
+      internalID: 5886420443246140180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_27
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 131
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0188324f1162f1c80800000000000000
+      internalID: -8349913325569341424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_28
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 132
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1c4c53e77ee3de0800000000000000
+      internalID: -1351388308910587411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_29
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 134
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db6da1aa5b964160800000000000000
+      internalID: 7009460683610614744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_30
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 131
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f0e0a7c48feddc00800000000000000
+      internalID: 927160451872121080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_31
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 111
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1eed084c21d6ad760800000000000000
+      internalID: 7483413658203119329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_32
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 96
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26ff01ba1fd2a330800000000000000
+      internalID: 3720781547894208042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_33
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 96
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a256842e2ecc53720800000000000000
+      internalID: 2825389616075924778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_34
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 75
+        width: 54
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b90fc4eede774df0800000000000000
+      internalID: -196048562980714061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_35
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 52
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ac995346c65e2b0800000000000000
+      internalID: -5555915387639838118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_36
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 50
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3c77e8d79df295e0800000000000000
+      internalID: -1904180863803360194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_37
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 48
+        width: 42
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bb3c1a085ac32ac0800000000000000
+      internalID: -3881035974387680328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_38
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 67
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6cfcffd9167f1850800000000000000
+      internalID: 6349923853119847530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_39
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 63
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6fd8b90377647790800000000000000
+      internalID: -7533282532901986453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_40
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 41
+        width: 59
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ad1a3463a81aa0c0800000000000000
+      internalID: -4563808182346310236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_41
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 53
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bad4d9e6929e1c80800000000000000
+      internalID: -8350075482232530249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_42
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 49
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01c28b0cc10ef670800000000000000
+      internalID: 8574292716438077708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_43
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 47
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e43bb24232d8b420800000000000000
+      internalID: 2646095894389929187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_44
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 15
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b86de623f1a388610800000000000000
+      internalID: 1623611571331585675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_45
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 16
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f89621f1ec89850800000000000000
+      internalID: 6384079104645894013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_46
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 18
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a5e1db8ccf183cb0800000000000000
+      internalID: -4884118832503724634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_47
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 32
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6686d881dbf00ec10800000000000000
+      internalID: 2080680332680325222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_48
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 30
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f29a1d775ee087700800000000000000
+      internalID: 538196534191302959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_49
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 30
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e38af98fdfd8c4f0800000000000000
+      internalID: -808149981927406615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_50
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 32
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6938a3cd9c86bba0800000000000000
+      internalID: -6073512438242199185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_51
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 39
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2b9f169c1e710a0800000000000000
+      internalID: -6910806848128306459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_52
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 16
+        width: 14
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c355e303b71c56950800000000000000
+      internalID: 6441767576857892156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_53
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 38
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e4d86a19e78f4f0800000000000000
+      internalID: -794746170201256355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_54
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 15
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf507bba4b8a96a0800000000000000
+      internalID: -6441683163911528529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_55
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 18
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9b8bed45417cb20800000000000000
+      internalID: 3154512418742778278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_56
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 19
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaf08bcf38529a860800000000000000
+      internalID: 7541600299819470762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_57
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 18
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24f2ae3a8f66c7d0800000000000000
+      internalID: -2898506670619298771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shumped_asset_58
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 15
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e654379cc05fd69b0800000000000000
+      internalID: -5085138968963234450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shumped_asset_0: 7122153045490155464
+      shumped_asset_1: -189440463268766622
+      shumped_asset_10: -8269756812246070932
+      shumped_asset_11: 501658290179044520
+      shumped_asset_12: 3544825527197273749
+      shumped_asset_13: -7674669785630670875
+      shumped_asset_14: -6770374342340286005
+      shumped_asset_15: -4308796731499608847
+      shumped_asset_16: 6221575827141183027
+      shumped_asset_17: 1836324098613091064
+      shumped_asset_18: -8739778119184936862
+      shumped_asset_19: -5534717587399963695
+      shumped_asset_2: -4526705371505820311
+      shumped_asset_20: -3945039919748738602
+      shumped_asset_21: -1501520473615928162
+      shumped_asset_22: 8485938886756689141
+      shumped_asset_23: -4319613761043682334
+      shumped_asset_24: 8087790060871602501
+      shumped_asset_25: -5385857420556193658
+      shumped_asset_26: 5886420443246140180
+      shumped_asset_27: -8349913325569341424
+      shumped_asset_28: -1351388308910587411
+      shumped_asset_29: 7009460683610614744
+      shumped_asset_3: 3799946577828665784
+      shumped_asset_30: 927160451872121080
+      shumped_asset_31: 7483413658203119329
+      shumped_asset_32: 3720781547894208042
+      shumped_asset_33: 2825389616075924778
+      shumped_asset_34: -196048562980714061
+      shumped_asset_35: -5555915387639838118
+      shumped_asset_36: -1904180863803360194
+      shumped_asset_37: -3881035974387680328
+      shumped_asset_38: 6349923853119847530
+      shumped_asset_39: -7533282532901986453
+      shumped_asset_4: 8381930018133934609
+      shumped_asset_40: -4563808182346310236
+      shumped_asset_41: -8350075482232530249
+      shumped_asset_42: 8574292716438077708
+      shumped_asset_43: 2646095894389929187
+      shumped_asset_44: 1623611571331585675
+      shumped_asset_45: 6384079104645894013
+      shumped_asset_46: -4884118832503724634
+      shumped_asset_47: 2080680332680325222
+      shumped_asset_48: 538196534191302959
+      shumped_asset_49: -808149981927406615
+      shumped_asset_5: -7863008410763989033
+      shumped_asset_50: -6073512438242199185
+      shumped_asset_51: -6910806848128306459
+      shumped_asset_52: 6441767576857892156
+      shumped_asset_53: -794746170201256355
+      shumped_asset_54: -6441683163911528529
+      shumped_asset_55: 3154512418742778278
+      shumped_asset_56: 7541600299819470762
+      shumped_asset_57: -2898506670619298771
+      shumped_asset_58: -5085138968963234450
+      shumped_asset_6: -4106966159291136738
+      shumped_asset_7: -8732479491738699154
+      shumped_asset_8: -7487385784674912321
+      shumped_asset_9: -8760105090145935499
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

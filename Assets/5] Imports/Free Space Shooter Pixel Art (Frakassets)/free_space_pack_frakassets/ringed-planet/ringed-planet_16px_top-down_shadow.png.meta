@@ -1,0 +1,1794 @@
+fileFormatVersion: 2
+guid: 3e921a742d2803222b2bd2703cc7d6b8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2786275225527249879
+    second: ringed-planet_16px_top-down_shadow_0
+  - first:
+      213: 7118148237089728233
+    second: ringed-planet_16px_top-down_shadow_1
+  - first:
+      213: -5670557239174019085
+    second: ringed-planet_16px_top-down_shadow_2
+  - first:
+      213: -5465931935096227812
+    second: ringed-planet_16px_top-down_shadow_3
+  - first:
+      213: -2479451231931665362
+    second: ringed-planet_16px_top-down_shadow_4
+  - first:
+      213: -1601661071448589735
+    second: ringed-planet_16px_top-down_shadow_5
+  - first:
+      213: 5194698534179398484
+    second: ringed-planet_16px_top-down_shadow_6
+  - first:
+      213: -978120976157756327
+    second: ringed-planet_16px_top-down_shadow_7
+  - first:
+      213: -5035214947071387023
+    second: ringed-planet_16px_top-down_shadow_8
+  - first:
+      213: 5851130976650659499
+    second: ringed-planet_16px_top-down_shadow_9
+  - first:
+      213: 2461936517665338565
+    second: ringed-planet_16px_top-down_shadow_10
+  - first:
+      213: -6401091039686300141
+    second: ringed-planet_16px_top-down_shadow_11
+  - first:
+      213: -4602390717871286190
+    second: ringed-planet_16px_top-down_shadow_12
+  - first:
+      213: 345458584452302247
+    second: ringed-planet_16px_top-down_shadow_13
+  - first:
+      213: 8420157054089441803
+    second: ringed-planet_16px_top-down_shadow_14
+  - first:
+      213: 1418554318621610946
+    second: ringed-planet_16px_top-down_shadow_15
+  - first:
+      213: -1379597344949547553
+    second: ringed-planet_16px_top-down_shadow_16
+  - first:
+      213: 8005946354424536835
+    second: ringed-planet_16px_top-down_shadow_17
+  - first:
+      213: 8668911258742139671
+    second: ringed-planet_16px_top-down_shadow_18
+  - first:
+      213: 1171400618707965176
+    second: ringed-planet_16px_top-down_shadow_19
+  - first:
+      213: 2765493188233314739
+    second: ringed-planet_16px_top-down_shadow_20
+  - first:
+      213: -6561584387572251037
+    second: ringed-planet_16px_top-down_shadow_21
+  - first:
+      213: 1413195897009530141
+    second: ringed-planet_16px_top-down_shadow_22
+  - first:
+      213: 7672722357785362069
+    second: ringed-planet_16px_top-down_shadow_23
+  - first:
+      213: -2932668654697490368
+    second: ringed-planet_16px_top-down_shadow_24
+  - first:
+      213: -6839576509043943263
+    second: ringed-planet_16px_top-down_shadow_25
+  - first:
+      213: 160440594236154748
+    second: ringed-planet_16px_top-down_shadow_26
+  - first:
+      213: -6598351894250501726
+    second: ringed-planet_16px_top-down_shadow_27
+  - first:
+      213: -3113957081136523762
+    second: ringed-planet_16px_top-down_shadow_28
+  - first:
+      213: 5158774917238731642
+    second: ringed-planet_16px_top-down_shadow_29
+  - first:
+      213: 2951895544304498803
+    second: ringed-planet_16px_top-down_shadow_30
+  - first:
+      213: -3135010117032360748
+    second: ringed-planet_16px_top-down_shadow_31
+  - first:
+      213: -7002787309710299105
+    second: ringed-planet_16px_top-down_shadow_32
+  - first:
+      213: 3689344352744907702
+    second: ringed-planet_16px_top-down_shadow_33
+  - first:
+      213: -2828741256079615282
+    second: ringed-planet_16px_top-down_shadow_34
+  - first:
+      213: 5857883462037956606
+    second: ringed-planet_16px_top-down_shadow_35
+  - first:
+      213: -8462936544775689290
+    second: ringed-planet_16px_top-down_shadow_36
+  - first:
+      213: 6740427279401952914
+    second: ringed-planet_16px_top-down_shadow_37
+  - first:
+      213: 1577806708206404171
+    second: ringed-planet_16px_top-down_shadow_38
+  - first:
+      213: 1204525094091965992
+    second: ringed-planet_16px_top-down_shadow_39
+  - first:
+      213: -226067066861742077
+    second: ringed-planet_16px_top-down_shadow_40
+  - first:
+      213: 6740269432969476774
+    second: ringed-planet_16px_top-down_shadow_41
+  - first:
+      213: 4652982128844553821
+    second: ringed-planet_16px_top-down_shadow_42
+  - first:
+      213: -772216190523409153
+    second: ringed-planet_16px_top-down_shadow_43
+  - first:
+      213: 3615079531086765339
+    second: ringed-planet_16px_top-down_shadow_44
+  - first:
+      213: -2935442751224025974
+    second: ringed-planet_16px_top-down_shadow_45
+  - first:
+      213: -4673527314286309688
+    second: ringed-planet_16px_top-down_shadow_46
+  - first:
+      213: -1282466562571887772
+    second: ringed-planet_16px_top-down_shadow_47
+  - first:
+      213: 8722871193860293124
+    second: ringed-planet_16px_top-down_shadow_48
+  - first:
+      213: -3769775805097475115
+    second: ringed-planet_16px_top-down_shadow_49
+  - first:
+      213: -6994805026800317374
+    second: ringed-planet_16px_top-down_shadow_50
+  - first:
+      213: -5458089175655246639
+    second: ringed-planet_16px_top-down_shadow_51
+  - first:
+      213: 35768534737261493
+    second: ringed-planet_16px_top-down_shadow_52
+  - first:
+      213: -4613651436842107899
+    second: ringed-planet_16px_top-down_shadow_53
+  - first:
+      213: -31554702914807391
+    second: ringed-planet_16px_top-down_shadow_54
+  - first:
+      213: 6207610848902083212
+    second: ringed-planet_16px_top-down_shadow_55
+  - first:
+      213: -1697999087783391371
+    second: ringed-planet_16px_top-down_shadow_56
+  - first:
+      213: -619778174488124361
+    second: ringed-planet_16px_top-down_shadow_57
+  - first:
+      213: 404085684527165442
+    second: ringed-planet_16px_top-down_shadow_58
+  - first:
+      213: -8175796975873370207
+    second: ringed-planet_16px_top-down_shadow_59
+  - first:
+      213: -4715566078344832172
+    second: ringed-planet_16px_top-down_shadow_60
+  - first:
+      213: 571487440773532608
+    second: ringed-planet_16px_top-down_shadow_61
+  - first:
+      213: 3850420787236025109
+    second: ringed-planet_16px_top-down_shadow_62
+  - first:
+      213: 3924918384101648658
+    second: ringed-planet_16px_top-down_shadow_63
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbe5082e86daa620800000000000000
+      internalID: 2786275225527249879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e66e4aab1eb8c260800000000000000
+      internalID: 7118148237089728233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f743802c322e41b0800000000000000
+      internalID: -5670557239174019085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1830226ddb1524b0800000000000000
+      internalID: -5465931935096227812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e24fec2cd38379dd0800000000000000
+      internalID: -2479451231931665362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a3cb1ddb1c5c9e0800000000000000
+      internalID: -1601661071448589735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453610d4bc6471840800000000000000
+      internalID: 5194698534179398484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95432cc87240d62f0800000000000000
+      internalID: -978120976157756327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a9210fea25f1ab0800000000000000
+      internalID: -5035214947071387023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba60c856f94633150800000000000000
+      internalID: 5851130976650659499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4310b083e8a2220800000000000000
+      internalID: 2461936517665338565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31eef842d91ca27a0800000000000000
+      internalID: -6401091039686300141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2581abfc6060120c0800000000000000
+      internalID: -4602390717871286190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a583e290c05bc400800000000000000
+      internalID: 345458584452302247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0230029a386ad470800000000000000
+      internalID: 8420157054089441803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c3990013a7bfa310800000000000000
+      internalID: 1418554318621610946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 1030
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddc531368faadce0800000000000000
+      internalID: -1379597344949547553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30fde42cac5da1f60800000000000000
+      internalID: 8005946354424536835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ba5b62cd82e4870800000000000000
+      internalID: 8668911258742139671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4d2c708a6a14010800000000000000
+      internalID: 1171400618707965176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1c8690761016620800000000000000
+      internalID: 2765493188233314739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366c107a3c190f4a0800000000000000
+      internalID: -6561584387572251037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d15ea4f4e2eac9310800000000000000
+      internalID: 1413195897009530141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 1478
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59e7ef3255cfa7a60800000000000000
+      internalID: 7672722357785362069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 1542
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04855d085611d47d0800000000000000
+      internalID: -2932668654697490368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 1606
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a854541761f411a0800000000000000
+      internalID: -6839576509043943263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73aff2dedff93200800000000000000
+      internalID: 160440594236154748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 1734
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a94c2869e1fd64a0800000000000000
+      internalID: -6598351894250501726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 1798
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e069b0d788009c4d0800000000000000
+      internalID: -3113957081136523762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73b5327476a79740800000000000000
+      internalID: 5158774917238731642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_30
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 378f3549b5d37f820800000000000000
+      internalID: 2951895544304498803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_31
+      rect:
+        serializedVersion: 2
+        x: 1990
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d4c70798e43e74d0800000000000000
+      internalID: -3135010117032360748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_32
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f10ba1f4b0a11de90800000000000000
+      internalID: -7002787309710299105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_33
+      rect:
+        serializedVersion: 2
+        x: 2118
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3247f442f233330800000000000000
+      internalID: 3689344352744907702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_34
+      rect:
+        serializedVersion: 2
+        x: 2182
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecad1ed90da4eb8d0800000000000000
+      internalID: -2828741256079615282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_35
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7686ae8f16b4150800000000000000
+      internalID: 5857883462037956606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_36
+      rect:
+        serializedVersion: 2
+        x: 2310
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb29f31d0c9d8a80800000000000000
+      internalID: -8462936544775689290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_37
+      rect:
+        serializedVersion: 2
+        x: 2374
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2962b17f5eeca8d50800000000000000
+      internalID: 6740427279401952914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_38
+      rect:
+        serializedVersion: 2
+        x: 2438
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b420fde67de75e510800000000000000
+      internalID: 1577806708206404171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_39
+      rect:
+        serializedVersion: 2
+        x: 2502
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8264564f03557b010800000000000000
+      internalID: 1204525094091965992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_40
+      rect:
+        serializedVersion: 2
+        x: 2566
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3089a405339dcdcf0800000000000000
+      internalID: -226067066861742077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_41
+      rect:
+        serializedVersion: 2
+        x: 2630
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aab19a765f3a8d50800000000000000
+      internalID: 6740269432969476774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_42
+      rect:
+        serializedVersion: 2
+        x: 2694
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e3508f796b29040800000000000000
+      internalID: 4652982128844553821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_43
+      rect:
+        serializedVersion: 2
+        x: 2758
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcfb0257798845f0800000000000000
+      internalID: -772216190523409153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_44
+      rect:
+        serializedVersion: 2
+        x: 2822
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1d56351ea75b2230800000000000000
+      internalID: 3615079531086765339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_45
+      rect:
+        serializedVersion: 2
+        x: 2886
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8cebc2de563347d0800000000000000
+      internalID: -2935442751224025974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_46
+      rect:
+        serializedVersion: 2
+        x: 2950
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce01e74bab442fb0800000000000000
+      internalID: -4673527314286309688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_47
+      rect:
+        serializedVersion: 2
+        x: 3014
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b1695c473c33ee0800000000000000
+      internalID: -1282466562571887772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_48
+      rect:
+        serializedVersion: 2
+        x: 3078
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 402c783922ddd0970800000000000000
+      internalID: 8722871193860293124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_49
+      rect:
+        serializedVersion: 2
+        x: 3142
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d38d4ed0e01fabc0800000000000000
+      internalID: -3769775805097475115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_50
+      rect:
+        serializedVersion: 2
+        x: 3206
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24c437063e57dee90800000000000000
+      internalID: -6994805026800317374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_51
+      rect:
+        serializedVersion: 2
+        x: 3270
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d41aac10d8f044b0800000000000000
+      internalID: -5458089175655246639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_52
+      rect:
+        serializedVersion: 2
+        x: 3334
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b39627fa431f7000800000000000000
+      internalID: 35768534737261493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_53
+      rect:
+        serializedVersion: 2
+        x: 3398
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c3e8d567409ffb0800000000000000
+      internalID: -4613651436842107899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_54
+      rect:
+        serializedVersion: 2
+        x: 3462
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a915c53a25ef8ff0800000000000000
+      internalID: -31554702914807391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_55
+      rect:
+        serializedVersion: 2
+        x: 3526
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c827ba08d2dd52650800000000000000
+      internalID: 6207610848902083212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_56
+      rect:
+        serializedVersion: 2
+        x: 3590
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fcbb773de7f68e0800000000000000
+      internalID: -1697999087783391371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_57
+      rect:
+        serializedVersion: 2
+        x: 3654
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7346816b80b1667f0800000000000000
+      internalID: -619778174488124361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_58
+      rect:
+        serializedVersion: 2
+        x: 3718
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200ff050ac99b9500800000000000000
+      internalID: 404085684527165442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_59
+      rect:
+        serializedVersion: 2
+        x: 3782
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7da59b7fbb98e80800000000000000
+      internalID: -8175796975873370207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_60
+      rect:
+        serializedVersion: 2
+        x: 3846
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bdf59c2a1fe8eb0800000000000000
+      internalID: -4715566078344832172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_61
+      rect:
+        serializedVersion: 2
+        x: 3910
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb47ecacc45ee700800000000000000
+      internalID: 571487440773532608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_62
+      rect:
+        serializedVersion: 2
+        x: 3974
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 513bbfa3e417f6530800000000000000
+      internalID: 3850420787236025109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ringed-planet_16px_top-down_shadow_63
+      rect:
+        serializedVersion: 2
+        x: 4038
+        y: 0
+        width: 52
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21967c8a97c187630800000000000000
+      internalID: 3924918384101648658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      ringed-planet_16px_top-down_shadow_0: 2786275225527249879
+      ringed-planet_16px_top-down_shadow_1: 7118148237089728233
+      ringed-planet_16px_top-down_shadow_10: 2461936517665338565
+      ringed-planet_16px_top-down_shadow_11: -6401091039686300141
+      ringed-planet_16px_top-down_shadow_12: -4602390717871286190
+      ringed-planet_16px_top-down_shadow_13: 345458584452302247
+      ringed-planet_16px_top-down_shadow_14: 8420157054089441803
+      ringed-planet_16px_top-down_shadow_15: 1418554318621610946
+      ringed-planet_16px_top-down_shadow_16: -1379597344949547553
+      ringed-planet_16px_top-down_shadow_17: 8005946354424536835
+      ringed-planet_16px_top-down_shadow_18: 8668911258742139671
+      ringed-planet_16px_top-down_shadow_19: 1171400618707965176
+      ringed-planet_16px_top-down_shadow_2: -5670557239174019085
+      ringed-planet_16px_top-down_shadow_20: 2765493188233314739
+      ringed-planet_16px_top-down_shadow_21: -6561584387572251037
+      ringed-planet_16px_top-down_shadow_22: 1413195897009530141
+      ringed-planet_16px_top-down_shadow_23: 7672722357785362069
+      ringed-planet_16px_top-down_shadow_24: -2932668654697490368
+      ringed-planet_16px_top-down_shadow_25: -6839576509043943263
+      ringed-planet_16px_top-down_shadow_26: 160440594236154748
+      ringed-planet_16px_top-down_shadow_27: -6598351894250501726
+      ringed-planet_16px_top-down_shadow_28: -3113957081136523762
+      ringed-planet_16px_top-down_shadow_29: 5158774917238731642
+      ringed-planet_16px_top-down_shadow_3: -5465931935096227812
+      ringed-planet_16px_top-down_shadow_30: 2951895544304498803
+      ringed-planet_16px_top-down_shadow_31: -3135010117032360748
+      ringed-planet_16px_top-down_shadow_32: -7002787309710299105
+      ringed-planet_16px_top-down_shadow_33: 3689344352744907702
+      ringed-planet_16px_top-down_shadow_34: -2828741256079615282
+      ringed-planet_16px_top-down_shadow_35: 5857883462037956606
+      ringed-planet_16px_top-down_shadow_36: -8462936544775689290
+      ringed-planet_16px_top-down_shadow_37: 6740427279401952914
+      ringed-planet_16px_top-down_shadow_38: 1577806708206404171
+      ringed-planet_16px_top-down_shadow_39: 1204525094091965992
+      ringed-planet_16px_top-down_shadow_4: -2479451231931665362
+      ringed-planet_16px_top-down_shadow_40: -226067066861742077
+      ringed-planet_16px_top-down_shadow_41: 6740269432969476774
+      ringed-planet_16px_top-down_shadow_42: 4652982128844553821
+      ringed-planet_16px_top-down_shadow_43: -772216190523409153
+      ringed-planet_16px_top-down_shadow_44: 3615079531086765339
+      ringed-planet_16px_top-down_shadow_45: -2935442751224025974
+      ringed-planet_16px_top-down_shadow_46: -4673527314286309688
+      ringed-planet_16px_top-down_shadow_47: -1282466562571887772
+      ringed-planet_16px_top-down_shadow_48: 8722871193860293124
+      ringed-planet_16px_top-down_shadow_49: -3769775805097475115
+      ringed-planet_16px_top-down_shadow_5: -1601661071448589735
+      ringed-planet_16px_top-down_shadow_50: -6994805026800317374
+      ringed-planet_16px_top-down_shadow_51: -5458089175655246639
+      ringed-planet_16px_top-down_shadow_52: 35768534737261493
+      ringed-planet_16px_top-down_shadow_53: -4613651436842107899
+      ringed-planet_16px_top-down_shadow_54: -31554702914807391
+      ringed-planet_16px_top-down_shadow_55: 6207610848902083212
+      ringed-planet_16px_top-down_shadow_56: -1697999087783391371
+      ringed-planet_16px_top-down_shadow_57: -619778174488124361
+      ringed-planet_16px_top-down_shadow_58: 404085684527165442
+      ringed-planet_16px_top-down_shadow_59: -8175796975873370207
+      ringed-planet_16px_top-down_shadow_6: 5194698534179398484
+      ringed-planet_16px_top-down_shadow_60: -4715566078344832172
+      ringed-planet_16px_top-down_shadow_61: 571487440773532608
+      ringed-planet_16px_top-down_shadow_62: 3850420787236025109
+      ringed-planet_16px_top-down_shadow_63: 3924918384101648658
+      ringed-planet_16px_top-down_shadow_7: -978120976157756327
+      ringed-planet_16px_top-down_shadow_8: -5035214947071387023
+      ringed-planet_16px_top-down_shadow_9: 5851130976650659499
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

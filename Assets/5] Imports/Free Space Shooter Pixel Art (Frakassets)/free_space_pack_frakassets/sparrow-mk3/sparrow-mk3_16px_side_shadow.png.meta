@@ -1,0 +1,910 @@
+fileFormatVersion: 2
+guid: e3fcb9046a1c11feab0a618ec9041d92
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7452169097400289376
+    second: sparrow-mk3_16px_side_shadow_0
+  - first:
+      213: -7121930981710001111
+    second: sparrow-mk3_16px_side_shadow_1
+  - first:
+      213: 3043843493847658880
+    second: sparrow-mk3_16px_side_shadow_2
+  - first:
+      213: 2194359808918525611
+    second: sparrow-mk3_16px_side_shadow_3
+  - first:
+      213: 7145293103956606179
+    second: sparrow-mk3_16px_side_shadow_4
+  - first:
+      213: 7292802240755359279
+    second: sparrow-mk3_16px_side_shadow_5
+  - first:
+      213: 9215686630428639047
+    second: sparrow-mk3_16px_side_shadow_6
+  - first:
+      213: -8408896080172647021
+    second: sparrow-mk3_16px_side_shadow_7
+  - first:
+      213: 2791067260149540908
+    second: sparrow-mk3_16px_side_shadow_8
+  - first:
+      213: 2386379331200073094
+    second: sparrow-mk3_16px_side_shadow_9
+  - first:
+      213: -2374226981841638449
+    second: sparrow-mk3_16px_side_shadow_10
+  - first:
+      213: -2324214566260206950
+    second: sparrow-mk3_16px_side_shadow_11
+  - first:
+      213: 1069049085969561455
+    second: sparrow-mk3_16px_side_shadow_12
+  - first:
+      213: 1134487947774210255
+    second: sparrow-mk3_16px_side_shadow_13
+  - first:
+      213: 4126396274696956749
+    second: sparrow-mk3_16px_side_shadow_14
+  - first:
+      213: -3817886827174563036
+    second: sparrow-mk3_16px_side_shadow_15
+  - first:
+      213: -4243170881237098008
+    second: sparrow-mk3_16px_side_shadow_16
+  - first:
+      213: -5974916662746640234
+    second: sparrow-mk3_16px_side_shadow_17
+  - first:
+      213: 6380716696863773819
+    second: sparrow-mk3_16px_side_shadow_18
+  - first:
+      213: 2923091014705406521
+    second: sparrow-mk3_16px_side_shadow_19
+  - first:
+      213: -5616559548213042690
+    second: sparrow-mk3_16px_side_shadow_20
+  - first:
+      213: -7665712459484471875
+    second: sparrow-mk3_16px_side_shadow_21
+  - first:
+      213: -176730762224836743
+    second: sparrow-mk3_16px_side_shadow_22
+  - first:
+      213: -96253813841908473
+    second: sparrow-mk3_16px_side_shadow_23
+  - first:
+      213: -8966964164109768358
+    second: sparrow-mk3_16px_side_shadow_24
+  - first:
+      213: -2441628787606340326
+    second: sparrow-mk3_16px_side_shadow_25
+  - first:
+      213: -1464695475676157594
+    second: sparrow-mk3_16px_side_shadow_26
+  - first:
+      213: 9214979740965256713
+    second: sparrow-mk3_16px_side_shadow_27
+  - first:
+      213: 7817691337156731843
+    second: sparrow-mk3_16px_side_shadow_28
+  - first:
+      213: -8669231578288762598
+    second: sparrow-mk3_16px_side_shadow_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_0
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7ff4f60b3949890800000000000000
+      internalID: -7452169097400289376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92c83587181d92d90800000000000000
+      internalID: -7121930981710001111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_2
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0817caad787ed3a20800000000000000
+      internalID: 3043843493847658880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_3
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba69bf7be9ee37e10800000000000000
+      internalID: 2194359808918525611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_4
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecb16d783e292360800000000000000
+      internalID: 7145293103956606179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_5
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e5561cffc353560800000000000000
+      internalID: 7292802240755359279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_6
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ff300e922b4ef70800000000000000
+      internalID: 9215686630428639047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_7
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39d722c31999d4b80800000000000000
+      internalID: -8408896080172647021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_8
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28af69a2ecdbb620800000000000000
+      internalID: 2791067260149540908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_9
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68db38fab5f1e1120800000000000000
+      internalID: 2386379331200073094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_10
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb6e23a32d0d0fd0800000000000000
+      internalID: -2374226981841638449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_11
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 76
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a92954c8a2bbebfd0800000000000000
+      internalID: -2324214566260206950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_12
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 52
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f67fba8ca7606de00800000000000000
+      internalID: 1069049085969561455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_13
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 52
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc03b0917c28ebf00800000000000000
+      internalID: 1134487947774210255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_14
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 52
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4baecb9c87e34930800000000000000
+      internalID: 4126396274696956749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_15
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 52
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 423fd91a824240bc0800000000000000
+      internalID: -3817886827174563036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_16
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 52
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1e496909a3d15c0800000000000000
+      internalID: -4243170881237098008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_17
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 52
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6909c62a3f4d41da0800000000000000
+      internalID: -5974916662746640234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_18
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 28
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7418f0870cdc8850800000000000000
+      internalID: 6380716696863773819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_19
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 28
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932e6a96ac7e09820800000000000000
+      internalID: 2923091014705406521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_20
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 28
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef1eee449d8fd02b0800000000000000
+      internalID: -5616559548213042690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_21
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 28
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd542ef12bed9590800000000000000
+      internalID: -7665712459484471875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_22
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 28
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f54b0ee402c8df0800000000000000
+      internalID: -176730762224836743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_23
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 28
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d2da19aa90aaef0800000000000000
+      internalID: -96253813841908473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_24
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 28
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a59649c0a91fe8380800000000000000
+      internalID: -8966964164109768358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_25
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 28
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d3b51dd879d1ed0800000000000000
+      internalID: -2441628787606340326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_26
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 4
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6696334a93b5cabe0800000000000000
+      internalID: -1464695475676157594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_27
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 4
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90eb7a8504f22ef70800000000000000
+      internalID: 9214979740965256713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_28
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 4
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c320eae9d40e7c60800000000000000
+      internalID: 7817691337156731843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparrow-mk3_16px_side_shadow_29
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 4
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11df74afc3b0b780800000000000000
+      internalID: -8669231578288762598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sparrow-mk3_16px_side_shadow_0: -7452169097400289376
+      sparrow-mk3_16px_side_shadow_1: -7121930981710001111
+      sparrow-mk3_16px_side_shadow_10: -2374226981841638449
+      sparrow-mk3_16px_side_shadow_11: -2324214566260206950
+      sparrow-mk3_16px_side_shadow_12: 1069049085969561455
+      sparrow-mk3_16px_side_shadow_13: 1134487947774210255
+      sparrow-mk3_16px_side_shadow_14: 4126396274696956749
+      sparrow-mk3_16px_side_shadow_15: -3817886827174563036
+      sparrow-mk3_16px_side_shadow_16: -4243170881237098008
+      sparrow-mk3_16px_side_shadow_17: -5974916662746640234
+      sparrow-mk3_16px_side_shadow_18: 6380716696863773819
+      sparrow-mk3_16px_side_shadow_19: 2923091014705406521
+      sparrow-mk3_16px_side_shadow_2: 3043843493847658880
+      sparrow-mk3_16px_side_shadow_20: -5616559548213042690
+      sparrow-mk3_16px_side_shadow_21: -7665712459484471875
+      sparrow-mk3_16px_side_shadow_22: -176730762224836743
+      sparrow-mk3_16px_side_shadow_23: -96253813841908473
+      sparrow-mk3_16px_side_shadow_24: -8966964164109768358
+      sparrow-mk3_16px_side_shadow_25: -2441628787606340326
+      sparrow-mk3_16px_side_shadow_26: -1464695475676157594
+      sparrow-mk3_16px_side_shadow_27: 9214979740965256713
+      sparrow-mk3_16px_side_shadow_28: 7817691337156731843
+      sparrow-mk3_16px_side_shadow_29: -8669231578288762598
+      sparrow-mk3_16px_side_shadow_3: 2194359808918525611
+      sparrow-mk3_16px_side_shadow_4: 7145293103956606179
+      sparrow-mk3_16px_side_shadow_5: 7292802240755359279
+      sparrow-mk3_16px_side_shadow_6: 9215686630428639047
+      sparrow-mk3_16px_side_shadow_7: -8408896080172647021
+      sparrow-mk3_16px_side_shadow_8: 2791067260149540908
+      sparrow-mk3_16px_side_shadow_9: 2386379331200073094
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

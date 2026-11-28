@@ -1,0 +1,5954 @@
+fileFormatVersion: 2
+guid: d038c63afc5910b79a331ce40111917d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4927521151230621169
+    second: pirate-corsair_16px_top-down_outline_shine_0
+  - first:
+      213: 1520178675259131149
+    second: pirate-corsair_16px_top-down_outline_shine_1
+  - first:
+      213: 3670551225359493619
+    second: pirate-corsair_16px_top-down_outline_shine_2
+  - first:
+      213: -1267741160759972390
+    second: pirate-corsair_16px_top-down_outline_shine_3
+  - first:
+      213: -502317536806006111
+    second: pirate-corsair_16px_top-down_outline_shine_4
+  - first:
+      213: 802271135792188231
+    second: pirate-corsair_16px_top-down_outline_shine_5
+  - first:
+      213: 7063317727365670913
+    second: pirate-corsair_16px_top-down_outline_shine_6
+  - first:
+      213: -8984513418089473457
+    second: pirate-corsair_16px_top-down_outline_shine_7
+  - first:
+      213: -7220285181426054520
+    second: pirate-corsair_16px_top-down_outline_shine_8
+  - first:
+      213: -2200002000798219098
+    second: pirate-corsair_16px_top-down_outline_shine_9
+  - first:
+      213: -6875151118595630344
+    second: pirate-corsair_16px_top-down_outline_shine_10
+  - first:
+      213: -3219962116483175996
+    second: pirate-corsair_16px_top-down_outline_shine_11
+  - first:
+      213: -222592320825033633
+    second: pirate-corsair_16px_top-down_outline_shine_12
+  - first:
+      213: 5529268177524189113
+    second: pirate-corsair_16px_top-down_outline_shine_13
+  - first:
+      213: -8380385152822364288
+    second: pirate-corsair_16px_top-down_outline_shine_14
+  - first:
+      213: -1533921724018139162
+    second: pirate-corsair_16px_top-down_outline_shine_15
+  - first:
+      213: 4655209795994415976
+    second: pirate-corsair_16px_top-down_outline_shine_16
+  - first:
+      213: 8050589605418609077
+    second: pirate-corsair_16px_top-down_outline_shine_17
+  - first:
+      213: -7217966878297039942
+    second: pirate-corsair_16px_top-down_outline_shine_18
+  - first:
+      213: 4608539912378996834
+    second: pirate-corsair_16px_top-down_outline_shine_19
+  - first:
+      213: 6441052394753704424
+    second: pirate-corsair_16px_top-down_outline_shine_20
+  - first:
+      213: 2311733112884535686
+    second: pirate-corsair_16px_top-down_outline_shine_21
+  - first:
+      213: -8054628016380144088
+    second: pirate-corsair_16px_top-down_outline_shine_22
+  - first:
+      213: -8757740795256168182
+    second: pirate-corsair_16px_top-down_outline_shine_23
+  - first:
+      213: -3864762220908609468
+    second: pirate-corsair_16px_top-down_outline_shine_24
+  - first:
+      213: 2317114170487118814
+    second: pirate-corsair_16px_top-down_outline_shine_25
+  - first:
+      213: 2750152156947747721
+    second: pirate-corsair_16px_top-down_outline_shine_26
+  - first:
+      213: -9201719995037426227
+    second: pirate-corsair_16px_top-down_outline_shine_27
+  - first:
+      213: 4752383760112415295
+    second: pirate-corsair_16px_top-down_outline_shine_28
+  - first:
+      213: 8129333399051008696
+    second: pirate-corsair_16px_top-down_outline_shine_29
+  - first:
+      213: 398071528576429925
+    second: pirate-corsair_16px_top-down_outline_shine_30
+  - first:
+      213: 5607119303537788802
+    second: pirate-corsair_16px_top-down_outline_shine_31
+  - first:
+      213: 8212065240211838186
+    second: pirate-corsair_16px_top-down_outline_shine_32
+  - first:
+      213: -2732560051185565219
+    second: pirate-corsair_16px_top-down_outline_shine_33
+  - first:
+      213: 5827781807308498351
+    second: pirate-corsair_16px_top-down_outline_shine_34
+  - first:
+      213: 1964478619828597223
+    second: pirate-corsair_16px_top-down_outline_shine_35
+  - first:
+      213: -7187475527808827328
+    second: pirate-corsair_16px_top-down_outline_shine_36
+  - first:
+      213: 8775952281864754842
+    second: pirate-corsair_16px_top-down_outline_shine_37
+  - first:
+      213: 4320770796538579747
+    second: pirate-corsair_16px_top-down_outline_shine_38
+  - first:
+      213: 5997650266280861232
+    second: pirate-corsair_16px_top-down_outline_shine_39
+  - first:
+      213: -6120111218558850424
+    second: pirate-corsair_16px_top-down_outline_shine_40
+  - first:
+      213: -1917664392706094659
+    second: pirate-corsair_16px_top-down_outline_shine_41
+  - first:
+      213: -7801363622080019067
+    second: pirate-corsair_16px_top-down_outline_shine_42
+  - first:
+      213: -7995889802605517887
+    second: pirate-corsair_16px_top-down_outline_shine_43
+  - first:
+      213: -1414195674595647575
+    second: pirate-corsair_16px_top-down_outline_shine_44
+  - first:
+      213: 6445780969356621607
+    second: pirate-corsair_16px_top-down_outline_shine_45
+  - first:
+      213: -7029292645530558988
+    second: pirate-corsair_16px_top-down_outline_shine_46
+  - first:
+      213: -70127456125778383
+    second: pirate-corsair_16px_top-down_outline_shine_47
+  - first:
+      213: -4113515392474178365
+    second: pirate-corsair_16px_top-down_outline_shine_48
+  - first:
+      213: 1350151260989261645
+    second: pirate-corsair_16px_top-down_outline_shine_49
+  - first:
+      213: -6290908795064726387
+    second: pirate-corsair_16px_top-down_outline_shine_50
+  - first:
+      213: -3294382398788656002
+    second: pirate-corsair_16px_top-down_outline_shine_51
+  - first:
+      213: 2179364090534471578
+    second: pirate-corsair_16px_top-down_outline_shine_52
+  - first:
+      213: 247121484199719592
+    second: pirate-corsair_16px_top-down_outline_shine_53
+  - first:
+      213: 1515113800459935721
+    second: pirate-corsair_16px_top-down_outline_shine_54
+  - first:
+      213: -1665339529554926656
+    second: pirate-corsair_16px_top-down_outline_shine_55
+  - first:
+      213: -4989043447498179198
+    second: pirate-corsair_16px_top-down_outline_shine_56
+  - first:
+      213: -8294679065647461514
+    second: pirate-corsair_16px_top-down_outline_shine_57
+  - first:
+      213: -2194037927840182767
+    second: pirate-corsair_16px_top-down_outline_shine_58
+  - first:
+      213: 6992466372604854885
+    second: pirate-corsair_16px_top-down_outline_shine_59
+  - first:
+      213: 7877047613785769827
+    second: pirate-corsair_16px_top-down_outline_shine_60
+  - first:
+      213: -8246545017006383292
+    second: pirate-corsair_16px_top-down_outline_shine_61
+  - first:
+      213: 7374308949895152279
+    second: pirate-corsair_16px_top-down_outline_shine_62
+  - first:
+      213: -6409340489934574604
+    second: pirate-corsair_16px_top-down_outline_shine_63
+  - first:
+      213: -7404479117672599438
+    second: pirate-corsair_16px_top-down_outline_shine_64
+  - first:
+      213: 4141924700500600495
+    second: pirate-corsair_16px_top-down_outline_shine_65
+  - first:
+      213: 1330369340717687001
+    second: pirate-corsair_16px_top-down_outline_shine_66
+  - first:
+      213: 9087479931917737341
+    second: pirate-corsair_16px_top-down_outline_shine_67
+  - first:
+      213: -1508661646547430453
+    second: pirate-corsair_16px_top-down_outline_shine_68
+  - first:
+      213: -5147934747228241323
+    second: pirate-corsair_16px_top-down_outline_shine_69
+  - first:
+      213: -4735670059307521751
+    second: pirate-corsair_16px_top-down_outline_shine_70
+  - first:
+      213: 3446573045647664659
+    second: pirate-corsair_16px_top-down_outline_shine_71
+  - first:
+      213: 7287939394091536122
+    second: pirate-corsair_16px_top-down_outline_shine_72
+  - first:
+      213: 7530424044066396334
+    second: pirate-corsair_16px_top-down_outline_shine_73
+  - first:
+      213: 4746890092884915507
+    second: pirate-corsair_16px_top-down_outline_shine_74
+  - first:
+      213: -4537248007623252418
+    second: pirate-corsair_16px_top-down_outline_shine_75
+  - first:
+      213: 6043353809169628605
+    second: pirate-corsair_16px_top-down_outline_shine_76
+  - first:
+      213: 6470801991870138305
+    second: pirate-corsair_16px_top-down_outline_shine_77
+  - first:
+      213: 8619660884841022162
+    second: pirate-corsair_16px_top-down_outline_shine_78
+  - first:
+      213: 6284886359731289021
+    second: pirate-corsair_16px_top-down_outline_shine_79
+  - first:
+      213: -7680202820908428747
+    second: pirate-corsair_16px_top-down_outline_shine_80
+  - first:
+      213: 2453610333499764037
+    second: pirate-corsair_16px_top-down_outline_shine_81
+  - first:
+      213: -4082129688476485420
+    second: pirate-corsair_16px_top-down_outline_shine_82
+  - first:
+      213: -2138590287679444177
+    second: pirate-corsair_16px_top-down_outline_shine_83
+  - first:
+      213: 5664277965699224383
+    second: pirate-corsair_16px_top-down_outline_shine_84
+  - first:
+      213: -4991678295789479025
+    second: pirate-corsair_16px_top-down_outline_shine_85
+  - first:
+      213: -7835674502419811101
+    second: pirate-corsair_16px_top-down_outline_shine_86
+  - first:
+      213: 2856916571644984674
+    second: pirate-corsair_16px_top-down_outline_shine_87
+  - first:
+      213: 5086906838294262088
+    second: pirate-corsair_16px_top-down_outline_shine_88
+  - first:
+      213: 6858253644849507767
+    second: pirate-corsair_16px_top-down_outline_shine_89
+  - first:
+      213: 1347561596971272582
+    second: pirate-corsair_16px_top-down_outline_shine_90
+  - first:
+      213: 2176022558888184523
+    second: pirate-corsair_16px_top-down_outline_shine_91
+  - first:
+      213: -2946415916241860391
+    second: pirate-corsair_16px_top-down_outline_shine_92
+  - first:
+      213: 9024630936495192125
+    second: pirate-corsair_16px_top-down_outline_shine_93
+  - first:
+      213: -302012198515365129
+    second: pirate-corsair_16px_top-down_outline_shine_94
+  - first:
+      213: 1079968182646006793
+    second: pirate-corsair_16px_top-down_outline_shine_95
+  - first:
+      213: -7487261093705786826
+    second: pirate-corsair_16px_top-down_outline_shine_96
+  - first:
+      213: 6953159509787426433
+    second: pirate-corsair_16px_top-down_outline_shine_97
+  - first:
+      213: -5529275604382165494
+    second: pirate-corsair_16px_top-down_outline_shine_98
+  - first:
+      213: 351550564787552524
+    second: pirate-corsair_16px_top-down_outline_shine_99
+  - first:
+      213: 7580233379653527065
+    second: pirate-corsair_16px_top-down_outline_shine_100
+  - first:
+      213: -7474178274545253420
+    second: pirate-corsair_16px_top-down_outline_shine_101
+  - first:
+      213: 2929519458776109352
+    second: pirate-corsair_16px_top-down_outline_shine_102
+  - first:
+      213: 1360978607561796166
+    second: pirate-corsair_16px_top-down_outline_shine_103
+  - first:
+      213: 4601484572670948211
+    second: pirate-corsair_16px_top-down_outline_shine_104
+  - first:
+      213: 7241142551801910473
+    second: pirate-corsair_16px_top-down_outline_shine_105
+  - first:
+      213: 1460869372193460260
+    second: pirate-corsair_16px_top-down_outline_shine_106
+  - first:
+      213: 6671226774710805655
+    second: pirate-corsair_16px_top-down_outline_shine_107
+  - first:
+      213: -4640751738172083201
+    second: pirate-corsair_16px_top-down_outline_shine_108
+  - first:
+      213: 3622216959417897862
+    second: pirate-corsair_16px_top-down_outline_shine_109
+  - first:
+      213: -719155285203436731
+    second: pirate-corsair_16px_top-down_outline_shine_110
+  - first:
+      213: 8507128321869069810
+    second: pirate-corsair_16px_top-down_outline_shine_111
+  - first:
+      213: -1261442445955074337
+    second: pirate-corsair_16px_top-down_outline_shine_112
+  - first:
+      213: -7686260646311533532
+    second: pirate-corsair_16px_top-down_outline_shine_113
+  - first:
+      213: 6285597709637886254
+    second: pirate-corsair_16px_top-down_outline_shine_114
+  - first:
+      213: 3325283075363773399
+    second: pirate-corsair_16px_top-down_outline_shine_115
+  - first:
+      213: 4483998260540511054
+    second: pirate-corsair_16px_top-down_outline_shine_116
+  - first:
+      213: -5122173729360425496
+    second: pirate-corsair_16px_top-down_outline_shine_117
+  - first:
+      213: -5204411823854804661
+    second: pirate-corsair_16px_top-down_outline_shine_118
+  - first:
+      213: -8274699686486262340
+    second: pirate-corsair_16px_top-down_outline_shine_119
+  - first:
+      213: 7573035129387551034
+    second: pirate-corsair_16px_top-down_outline_shine_120
+  - first:
+      213: 4014454687305498215
+    second: pirate-corsair_16px_top-down_outline_shine_121
+  - first:
+      213: -3423152669276503379
+    second: pirate-corsair_16px_top-down_outline_shine_122
+  - first:
+      213: -2415182702784273730
+    second: pirate-corsair_16px_top-down_outline_shine_123
+  - first:
+      213: -4721507593231712103
+    second: pirate-corsair_16px_top-down_outline_shine_124
+  - first:
+      213: -5322684606754096213
+    second: pirate-corsair_16px_top-down_outline_shine_125
+  - first:
+      213: -8051638651598024420
+    second: pirate-corsair_16px_top-down_outline_shine_126
+  - first:
+      213: -9012221852131418701
+    second: pirate-corsair_16px_top-down_outline_shine_127
+  - first:
+      213: 791959547353232229
+    second: pirate-corsair_16px_top-down_outline_shine_128
+  - first:
+      213: -8120354839324420568
+    second: pirate-corsair_16px_top-down_outline_shine_129
+  - first:
+      213: 2686593940390017975
+    second: pirate-corsair_16px_top-down_outline_shine_130
+  - first:
+      213: -1868481393027594485
+    second: pirate-corsair_16px_top-down_outline_shine_131
+  - first:
+      213: -263691300319608097
+    second: pirate-corsair_16px_top-down_outline_shine_132
+  - first:
+      213: -6789312155474828061
+    second: pirate-corsair_16px_top-down_outline_shine_133
+  - first:
+      213: -7415145020467690705
+    second: pirate-corsair_16px_top-down_outline_shine_134
+  - first:
+      213: 4849871926809694098
+    second: pirate-corsair_16px_top-down_outline_shine_135
+  - first:
+      213: -6298647377959148283
+    second: pirate-corsair_16px_top-down_outline_shine_136
+  - first:
+      213: -1760432191206516550
+    second: pirate-corsair_16px_top-down_outline_shine_137
+  - first:
+      213: 5116070336364658512
+    second: pirate-corsair_16px_top-down_outline_shine_138
+  - first:
+      213: 125620954347578999
+    second: pirate-corsair_16px_top-down_outline_shine_139
+  - first:
+      213: -555073423586405611
+    second: pirate-corsair_16px_top-down_outline_shine_140
+  - first:
+      213: 7209480759034682821
+    second: pirate-corsair_16px_top-down_outline_shine_141
+  - first:
+      213: -2745037960440579462
+    second: pirate-corsair_16px_top-down_outline_shine_142
+  - first:
+      213: 1128852482183531774
+    second: pirate-corsair_16px_top-down_outline_shine_143
+  - first:
+      213: 9197387826688421081
+    second: pirate-corsair_16px_top-down_outline_shine_144
+  - first:
+      213: -6821044309278600791
+    second: pirate-corsair_16px_top-down_outline_shine_145
+  - first:
+      213: 5336507697726958415
+    second: pirate-corsair_16px_top-down_outline_shine_146
+  - first:
+      213: -8391977176208924118
+    second: pirate-corsair_16px_top-down_outline_shine_147
+  - first:
+      213: 2319905913130766220
+    second: pirate-corsair_16px_top-down_outline_shine_148
+  - first:
+      213: 8415160496485084375
+    second: pirate-corsair_16px_top-down_outline_shine_149
+  - first:
+      213: 4834782849832450203
+    second: pirate-corsair_16px_top-down_outline_shine_150
+  - first:
+      213: -2615196247279191792
+    second: pirate-corsair_16px_top-down_outline_shine_151
+  - first:
+      213: -679500459270188442
+    second: pirate-corsair_16px_top-down_outline_shine_152
+  - first:
+      213: 4192284400441836805
+    second: pirate-corsair_16px_top-down_outline_shine_153
+  - first:
+      213: -2835094440235444547
+    second: pirate-corsair_16px_top-down_outline_shine_154
+  - first:
+      213: 6247975470092404388
+    second: pirate-corsair_16px_top-down_outline_shine_155
+  - first:
+      213: -2519937129706465434
+    second: pirate-corsair_16px_top-down_outline_shine_156
+  - first:
+      213: -6905463050975254651
+    second: pirate-corsair_16px_top-down_outline_shine_157
+  - first:
+      213: 913455095415779778
+    second: pirate-corsair_16px_top-down_outline_shine_158
+  - first:
+      213: 5845794553919783651
+    second: pirate-corsair_16px_top-down_outline_shine_159
+  - first:
+      213: 7552479081325676678
+    second: pirate-corsair_16px_top-down_outline_shine_160
+  - first:
+      213: -6879555712179182295
+    second: pirate-corsair_16px_top-down_outline_shine_161
+  - first:
+      213: 1537232051178788332
+    second: pirate-corsair_16px_top-down_outline_shine_162
+  - first:
+      213: 2612725790002333237
+    second: pirate-corsair_16px_top-down_outline_shine_163
+  - first:
+      213: -3613285297057500243
+    second: pirate-corsair_16px_top-down_outline_shine_164
+  - first:
+      213: -3699640525552721050
+    second: pirate-corsair_16px_top-down_outline_shine_165
+  - first:
+      213: -9186015258353321299
+    second: pirate-corsair_16px_top-down_outline_shine_166
+  - first:
+      213: 458198688575313926
+    second: pirate-corsair_16px_top-down_outline_shine_167
+  - first:
+      213: 1345874817231653378
+    second: pirate-corsair_16px_top-down_outline_shine_168
+  - first:
+      213: 2504679735129811428
+    second: pirate-corsair_16px_top-down_outline_shine_169
+  - first:
+      213: -2726891332530378885
+    second: pirate-corsair_16px_top-down_outline_shine_170
+  - first:
+      213: 2627551938076095103
+    second: pirate-corsair_16px_top-down_outline_shine_171
+  - first:
+      213: 5930997965556796079
+    second: pirate-corsair_16px_top-down_outline_shine_172
+  - first:
+      213: -7067828944657016330
+    second: pirate-corsair_16px_top-down_outline_shine_173
+  - first:
+      213: -5806157890891378421
+    second: pirate-corsair_16px_top-down_outline_shine_174
+  - first:
+      213: 2407987673315071562
+    second: pirate-corsair_16px_top-down_outline_shine_175
+  - first:
+      213: 6810897438346121020
+    second: pirate-corsair_16px_top-down_outline_shine_176
+  - first:
+      213: -1214179904682415927
+    second: pirate-corsair_16px_top-down_outline_shine_177
+  - first:
+      213: 1958873849159065620
+    second: pirate-corsair_16px_top-down_outline_shine_178
+  - first:
+      213: 2414041214816253891
+    second: pirate-corsair_16px_top-down_outline_shine_179
+  - first:
+      213: 7899810208619876749
+    second: pirate-corsair_16px_top-down_outline_shine_180
+  - first:
+      213: -3621830417291025049
+    second: pirate-corsair_16px_top-down_outline_shine_181
+  - first:
+      213: 7579403852731300668
+    second: pirate-corsair_16px_top-down_outline_shine_182
+  - first:
+      213: -6017450084222692570
+    second: pirate-corsair_16px_top-down_outline_shine_183
+  - first:
+      213: -8092642540153107469
+    second: pirate-corsair_16px_top-down_outline_shine_184
+  - first:
+      213: 56639377394272200
+    second: pirate-corsair_16px_top-down_outline_shine_185
+  - first:
+      213: 9098036585221637413
+    second: pirate-corsair_16px_top-down_outline_shine_186
+  - first:
+      213: -3320484279415564377
+    second: pirate-corsair_16px_top-down_outline_shine_187
+  - first:
+      213: -3302365776771960445
+    second: pirate-corsair_16px_top-down_outline_shine_188
+  - first:
+      213: 2121079110312358936
+    second: pirate-corsair_16px_top-down_outline_shine_189
+  - first:
+      213: -8957530425358674368
+    second: pirate-corsair_16px_top-down_outline_shine_190
+  - first:
+      213: 4890953879908255083
+    second: pirate-corsair_16px_top-down_outline_shine_191
+  - first:
+      213: 1034092769909820832
+    second: pirate-corsair_16px_top-down_outline_shine_192
+  - first:
+      213: 96920589269800883
+    second: pirate-corsair_16px_top-down_outline_shine_193
+  - first:
+      213: 3788525420555435334
+    second: pirate-corsair_16px_top-down_outline_shine_194
+  - first:
+      213: 7146005520636497647
+    second: pirate-corsair_16px_top-down_outline_shine_195
+  - first:
+      213: -7276037017736344731
+    second: pirate-corsair_16px_top-down_outline_shine_196
+  - first:
+      213: -2202017992848555697
+    second: pirate-corsair_16px_top-down_outline_shine_197
+  - first:
+      213: 5947293814866063227
+    second: pirate-corsair_16px_top-down_outline_shine_198
+  - first:
+      213: 4222803008628406379
+    second: pirate-corsair_16px_top-down_outline_shine_199
+  - first:
+      213: -2204758152567017978
+    second: pirate-corsair_16px_top-down_outline_shine_200
+  - first:
+      213: -2446206966947273674
+    second: pirate-corsair_16px_top-down_outline_shine_201
+  - first:
+      213: -8921035877470011623
+    second: pirate-corsair_16px_top-down_outline_shine_202
+  - first:
+      213: -5983319708750198524
+    second: pirate-corsair_16px_top-down_outline_shine_203
+  - first:
+      213: 5981402352695870822
+    second: pirate-corsair_16px_top-down_outline_shine_204
+  - first:
+      213: 7035529552181162137
+    second: pirate-corsair_16px_top-down_outline_shine_205
+  - first:
+      213: 845836657944589016
+    second: pirate-corsair_16px_top-down_outline_shine_206
+  - first:
+      213: -3815900136601821132
+    second: pirate-corsair_16px_top-down_outline_shine_207
+  - first:
+      213: 1546784826213816805
+    second: pirate-corsair_16px_top-down_outline_shine_208
+  - first:
+      213: -1458925845798554748
+    second: pirate-corsair_16px_top-down_outline_shine_209
+  - first:
+      213: 6567097029929677786
+    second: pirate-corsair_16px_top-down_outline_shine_210
+  - first:
+      213: -9062147155780896683
+    second: pirate-corsair_16px_top-down_outline_shine_211
+  - first:
+      213: -5183052873641829403
+    second: pirate-corsair_16px_top-down_outline_shine_212
+  - first:
+      213: -4579665431898084726
+    second: pirate-corsair_16px_top-down_outline_shine_213
+  - first:
+      213: -1812576969376988032
+    second: pirate-corsair_16px_top-down_outline_shine_214
+  - first:
+      213: -7824529028142337122
+    second: pirate-corsair_16px_top-down_outline_shine_215
+  - first:
+      213: 1083656804174935799
+    second: pirate-corsair_16px_top-down_outline_shine_216
+  - first:
+      213: -1153659263014607987
+    second: pirate-corsair_16px_top-down_outline_shine_217
+  - first:
+      213: 7530146630793376465
+    second: pirate-corsair_16px_top-down_outline_shine_218
+  - first:
+      213: -7119280556570091286
+    second: pirate-corsair_16px_top-down_outline_shine_219
+  - first:
+      213: 7272097249464864320
+    second: pirate-corsair_16px_top-down_outline_shine_220
+  - first:
+      213: -8088526433831123098
+    second: pirate-corsair_16px_top-down_outline_shine_221
+  - first:
+      213: 1053651554193646879
+    second: pirate-corsair_16px_top-down_outline_shine_222
+  - first:
+      213: -8150735693251093479
+    second: pirate-corsair_16px_top-down_outline_shine_223
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 5358
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f533524162126440800000000000000
+      internalID: 4927521151230621169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_1
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 5316
+        width: 53
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05c1fd6372c81510800000000000000
+      internalID: 1520178675259131149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_2
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 4059
+        width: 324
+        height: 1313
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f96d6d54ea60f230800000000000000
+      internalID: 3670551225359493619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_3
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 5355
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adda2cd8124186ee0800000000000000
+      internalID: -1267741160759972390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_4
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 5340
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a29a369cd86709f0800000000000000
+      internalID: -502317536806006111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_5
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 5311
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b417ee85d322b00800000000000000
+      internalID: 802271135792188231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_6
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 5301
+        width: 6
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108a95bcc02f50260800000000000000
+      internalID: 7063317727365670913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_7
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 5311
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4adb03f5a8905380800000000000000
+      internalID: -8984513418089473457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_8
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 5299
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a4518d1e46ccb90800000000000000
+      internalID: -7220285181426054520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_9
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 5269
+        width: 51
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a4064d16d50871e0800000000000000
+      internalID: -2200002000798219098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_10
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 5267
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa5af6db7e8690a0800000000000000
+      internalID: -6875151118595630344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_11
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 5256
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c92ec0e3856053d0800000000000000
+      internalID: -3219962116483175996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_12
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 5268
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5c7e7ba67139ecf0800000000000000
+      internalID: -222592320825033633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_13
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 5257
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b76335bc18ebbc40800000000000000
+      internalID: 5529268177524189113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_14
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 5184
+        width: 95
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087b01dca14e2bb80800000000000000
+      internalID: -8380385152822364288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_15
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 5222
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6efd4aea15a66bae0800000000000000
+      internalID: -1533921724018139162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_16
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 5218
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8637a2525a0aa9040800000000000000
+      internalID: 4655209795994415976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_17
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 5224
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9ad6f979079bf60800000000000000
+      internalID: 8050589605418609077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_18
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 5225
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abbd19add51a4db90800000000000000
+      internalID: -7217966878297039942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_19
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 4882
+        width: 152
+        height: 316
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2685f8a12a2d4ff30800000000000000
+      internalID: 4608539912378996834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_20
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 5180
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e149f0e607336950800000000000000
+      internalID: 6441052394753704424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_21
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 5183
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681adf0a40de41020800000000000000
+      internalID: 2311733112884535686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_22
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 5061
+        width: 58
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82690cd8e76383090800000000000000
+      internalID: -8054628016380144088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_23
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 5136
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a012fcfa521467680800000000000000
+      internalID: -8757740795256168182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_24
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 5093
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44084698c3b9d5ac0800000000000000
+      internalID: -3864762220908609468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_25
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 5094
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edb98ebbf0b082020800000000000000
+      internalID: 2317114170487118814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_26
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 5021
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9831529d0d08a2620800000000000000
+      internalID: 2750152156947747721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_27
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 5023
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcd5f25da6cec4080800000000000000
+      internalID: -9201719995037426227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_28
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 5013
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32f5d1c9dbd3f140800000000000000
+      internalID: 4752383760112415295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_29
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 4979
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba7727c7a131d070800000000000000
+      internalID: 8129333399051008696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_30
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 4979
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56faef732fb368500800000000000000
+      internalID: 398071528576429925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_31
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 4974
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2870b9c7c4d70dd40800000000000000
+      internalID: 5607119303537788802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_32
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 4977
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4d82b93dd17f170800000000000000
+      internalID: 8212065240211838186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_33
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 4969
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd149a57c1ff31ad0800000000000000
+      internalID: -2732560051185565219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_34
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 4963
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa56b154da070e050800000000000000
+      internalID: 5827781807308498351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_35
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 4962
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1bbbf75ea334b10800000000000000
+      internalID: 1964478619828597223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_36
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 4922
+        width: 12
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040442d9615f04c90800000000000000
+      internalID: -7187475527808827328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_37
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 4935
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96d3567a127ac970800000000000000
+      internalID: 8775952281864754842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_38
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 4937
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b4093a52676fb30800000000000000
+      internalID: 4320770796538579747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_39
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 4925
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03e92b8e32feb3350800000000000000
+      internalID: 5997650266280861232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_40
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 4919
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88aaaefb54ff01ba0800000000000000
+      internalID: -6120111218558850424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_41
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 4894
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9865225661365e0800000000000000
+      internalID: -1917664392706094659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_42
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 4895
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585044e7e1dfbb390800000000000000
+      internalID: -7801363622080019067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_43
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 4898
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3a78ca694e80190800000000000000
+      internalID: -7995889802605517887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_44
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 4879
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af15d4d684cf5ce0800000000000000
+      internalID: -1414195674595647575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_45
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 4878
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7277972f3a3047950800000000000000
+      internalID: 6445780969356621607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_46
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 4689
+        width: 19
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd92e8e49fe27e90800000000000000
+      internalID: -7029292645530558988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_47
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 4843
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1360f90437bd60ff0800000000000000
+      internalID: -70127456125778383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_48
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 4841
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cc997d7b8bd9e6c0800000000000000
+      internalID: -4113515392474178365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_49
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 4851
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d478f402b63bcb210800000000000000
+      internalID: 1350151260989261645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_50
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 4839
+        width: 10
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c49c318c332b8a0800000000000000
+      internalID: -6290908795064726387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_51
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 4856
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7427e5a9a00842d0800000000000000
+      internalID: -3294382398788656002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_52
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 4856
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97ac84f718ae3e10800000000000000
+      internalID: 2179364090534471578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_53
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 4857
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2771a3ea3fd6300800000000000000
+      internalID: 247121484199719592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_54
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 4840
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9efd4be59f3c60510800000000000000
+      internalID: 1515113800459935721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_55
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 4839
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3667e658683e8e0800000000000000
+      internalID: -1665339529554926656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_56
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 4839
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d71e6ea6b53cab0800000000000000
+      internalID: -4989043447498179198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_57
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 4837
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67bc63e365163ec80800000000000000
+      internalID: -8294679065647461514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_58
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 4476
+        width: 105
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e0a5f01263d81e0800000000000000
+      internalID: -2194037927840182767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_59
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 4815
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5620af24e1b3a0160800000000000000
+      internalID: 6992466372604854885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_60
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 4816
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3670a820215e05d60800000000000000
+      internalID: 7877047613785769827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_61
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 4817
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44f1115cff26e8d80800000000000000
+      internalID: -8246545017006383292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_62
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 4817
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7920c7e4beec65660800000000000000
+      internalID: 7374308949895152279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_63
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 4809
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbebe458c27d07a0800000000000000
+      internalID: -6409340489934574604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_64
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 4797
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270b35c19710e3990800000000000000
+      internalID: -7404479117672599438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_65
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 4798
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa621cbf1921b7930800000000000000
+      internalID: 4141924700500600495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_66
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 4797
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d06c85eddb667210800000000000000
+      internalID: 1330369340717687001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_67
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 4798
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d927db9d63d1e70800000000000000
+      internalID: 9087479931917737341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_68
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 4773
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3d847c938201be0800000000000000
+      internalID: -1508661646547430453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_69
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 4775
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55202905f9cde88b0800000000000000
+      internalID: -5147934747228241323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_70
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 4777
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929a585fb25874eb0800000000000000
+      internalID: -4735670059307521751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_71
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 4756
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 316e34e9cefa4df20800000000000000
+      internalID: 3446573045647664659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_72
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 4758
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afec6690446f32560800000000000000
+      internalID: 7287939394091536122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_73
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 4758
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea853aa25c0718860800000000000000
+      internalID: 7530424044066396334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_74
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 4758
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 335f93ea36750e140800000000000000
+      internalID: 4746890092884915507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_75
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 4713
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3664c7f9f47801c0800000000000000
+      internalID: -4537248007623252418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_76
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 4736
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd3f87354e4ed350800000000000000
+      internalID: 6043353809169628605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_77
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 4737
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c74f49b028ecc950800000000000000
+      internalID: 6470801991870138305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_78
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 4720
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d24745e7ef2f9770800000000000000
+      internalID: 8619660884841022162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_79
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 4258
+        width: 152
+        height: 430
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb3b7d68d6683750800000000000000
+      internalID: 6284886359731289021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_80
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 4688
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532dcc0d9307a6590800000000000000
+      internalID: -7680202820908428747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_81
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 4679
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54d2b793999fc0220800000000000000
+      internalID: 2453610333499764037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_82
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 4679
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d878472dac5957c0800000000000000
+      internalID: -4082129688476485420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_83
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 4679
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2b24cec6733252e0800000000000000
+      internalID: -2138590287679444177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_84
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 4638
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3313969cce8b9e40800000000000000
+      internalID: 5664277965699224383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_85
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 4640
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8bd07a790ff9bab0800000000000000
+      internalID: -4991678295789479025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_86
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 4609
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e47ea32e87124390800000000000000
+      internalID: -7835674502419811101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_87
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 4600
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d73dd3c7ec5a720800000000000000
+      internalID: 2856916571644984674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_88
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 4564
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841f80e51d2589640800000000000000
+      internalID: 5086906838294262088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_89
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 4389
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bd68c87a596d2f50800000000000000
+      internalID: 6858253644849507767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_90
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 4346
+        width: 50
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6894e6cf12083b210800000000000000
+      internalID: 1347561596971272582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_91
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 4058
+        width: 59
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca44cdfcf8c23e10800000000000000
+      internalID: 2176022558888184523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_92
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 4223
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8c8dfb55a3c17d0800000000000000
+      internalID: -2946415916241860391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_93
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 4224
+        width: 17
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38fbcea50eed3d70800000000000000
+      internalID: 9024630936495192125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_94
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 4175
+        width: 16
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa28ad61890fcbf0800000000000000
+      internalID: -302012198515365129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_95
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 4132
+        width: 49
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 904e6571751dcfe00800000000000000
+      internalID: 1079968182646006793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_96
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 4100
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a501954b7e71890800000000000000
+      internalID: -7487261093705786826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_97
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 4097
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e32871cb59e7060800000000000000
+      internalID: 6953159509787426433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_98
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 4090
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a06519712211443b0800000000000000
+      internalID: -5529275604382165494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_99
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 4082
+        width: 12
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0100c64065f0e400800000000000000
+      internalID: 351550564787552524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_100
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 4053
+        width: 47
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916aec4d816623960800000000000000
+      internalID: 7580233379653527065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_101
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 4052
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3c9cd8572664890800000000000000
+      internalID: -7474178274545253420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_102
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 4055
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821d1fe2d6eb7a820800000000000000
+      internalID: 2929519458776109352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_103
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 4041
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a60a235da23e210800000000000000
+      internalID: 1360978607561796166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_104
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 3583
+        width: 59
+        height: 439
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373fd71d6d1cbdf30800000000000000
+      internalID: 4601484572670948211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_105
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3541
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c45e1029c4bd7460800000000000000
+      internalID: 7241142551801910473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_106
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 4016
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420d6d834fc064410800000000000000
+      internalID: 1460869372193460260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_107
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 3541
+        width: 188
+        height: 481
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79466bae765f49c50800000000000000
+      internalID: 6671226774710805655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_108
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 4014
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3f973c1ecb89fb0800000000000000
+      internalID: -4640751738172083201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_109
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 4014
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683df7d1223b44230800000000000000
+      internalID: 3622216959417897862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_110
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 3508
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54bba1f041c0506f0800000000000000
+      internalID: -719155285203436731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_111
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 3374
+        width: 19
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fdbba3d2246f0670800000000000000
+      internalID: 8507128321869069810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_112
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 3508
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd67f3067c47e7ee0800000000000000
+      internalID: -1261442445955074337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_113
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 3508
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424698d6aaae45590800000000000000
+      internalID: -7686260646311533532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_114
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 3508
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21a9fb70ddea3750800000000000000
+      internalID: 6285597709637886254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_115
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 3508
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db1da4c657c52e20800000000000000
+      internalID: 3325283075363773399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_116
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 3377
+        width: 17
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e439cf429ac5a3e30800000000000000
+      internalID: 4483998260540511054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_117
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 3377
+        width: 18
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed42afa1226ae8b0800000000000000
+      internalID: -5122173729360425496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_118
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3377
+        width: 18
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41aa46350736c7b0800000000000000
+      internalID: -5204411823854804661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_119
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 3498
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd33f3f97c5a2d80800000000000000
+      internalID: -8274699686486262340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_120
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 3377
+        width: 58
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3903b69353d81960800000000000000
+      internalID: 7573035129387551034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_121
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 3003
+        width: 230
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76efeb3c44536b730800000000000000
+      internalID: 4014454687305498215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_122
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 3175
+        width: 51
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da208dfa8c48e70d0800000000000000
+      internalID: -3423152669276503379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_123
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 3174
+        width: 54
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb220e4c02c8b7ed0800000000000000
+      internalID: -2415182702784273730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_124
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 3341
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9904d1d0cd5d97eb0800000000000000
+      internalID: -4721507593231712103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_125
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 3301
+        width: 8
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab7bfa0d860226b0800000000000000
+      internalID: -5322684606754096213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_126
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 3132
+        width: 14
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c11d1b74e45d24090800000000000000
+      internalID: -8051638651598024420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_127
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3132
+        width: 14
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd91ba69f72ee280800000000000000
+      internalID: -9012221852131418701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_128
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 3131
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 563f778230b9dfa00800000000000000
+      internalID: 791959547353232229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_129
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 3132
+        width: 48
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82691ff0c44be4f80800000000000000
+      internalID: -8120354839324420568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_130
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2959
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbf9a064f2b84520800000000000000
+      internalID: 2686593940390017975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_131
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2917
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b07c92b9212d116e0800000000000000
+      internalID: -1868481393027594485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_132
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 2917
+        width: 19
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd2c612d82e275cf0800000000000000
+      internalID: -263691300319608097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_133
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 2916
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e46eafd09487c1a0800000000000000
+      internalID: -6789312155474828061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_134
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 2916
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23440914ec181990800000000000000
+      internalID: -7415145020467690705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_135
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 2916
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29f81ab52d43e4340800000000000000
+      internalID: 4849871926809694098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_136
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 2916
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505ac47d495b698a0800000000000000
+      internalID: -6298647377959148283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_137
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1916
+        width: 314
+        height: 971
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab819ffcf30b197e0800000000000000
+      internalID: -1760432191206516550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_138
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 2839
+        width: 16
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05fbde46ddeeff640800000000000000
+      internalID: 5116070336364658512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_139
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 2840
+        width: 16
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 776ab38a79b4eb100800000000000000
+      internalID: 125620954347578999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_140
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 2712
+        width: 96
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5135fd289abfb48f0800000000000000
+      internalID: -555073423586405611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_141
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 2873
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd96498d883d0460800000000000000
+      internalID: 7209480759034682821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_142
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2879
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7af9f0d48aa7e9d0800000000000000
+      internalID: -2745037960440579462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_143
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2751
+        width: 57
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc0e540a5d7aaf00800000000000000
+      internalID: 1128852482183531774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_144
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 2540
+        width: 12
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dce34f9f7fa3af70800000000000000
+      internalID: 9197387826688421081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_145
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2629
+        width: 8
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1df341758c651a0800000000000000
+      internalID: -6821044309278600791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_146
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 2669
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b27202a751f0a40800000000000000
+      internalID: 5336507697726958415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_147
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 2629
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22a1e88835b98b80800000000000000
+      internalID: -8391977176208924118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_148
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 2670
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8fcc78f226f13020800000000000000
+      internalID: 2319905913130766220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_149
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2156
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dca4e8d2e7a8c470800000000000000
+      internalID: 8415160496485084375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_150
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 2156
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98f96ad269981340800000000000000
+      internalID: 4834782849832450203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_151
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 2155
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0193df67ed4f4bbd0800000000000000
+      internalID: -2615196247279191792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_152
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 2154
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6625c74beede196f0800000000000000
+      internalID: -679500459270188442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_153
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 2155
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5054fb5537cfd2a30800000000000000
+      internalID: 4192284400441836805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_154
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 2123
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6d419a0a8b7a8d0800000000000000
+      internalID: -2835094440235444547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_155
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 2082
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a6463c369445b650800000000000000
+      internalID: 6247975470092404388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_156
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 2082
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 667578f1882670dd0800000000000000
+      internalID: -2519937129706465434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_157
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 2000
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587e80d11fdda20a0800000000000000
+      internalID: -6905463050975254651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_158
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 1997
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c13780d19e3dac00800000000000000
+      internalID: 913455095415779778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_159
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 1999
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e24d48ac2f602150800000000000000
+      internalID: 5845794553919783651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_160
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1997
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6884cffa5bbcfc860800000000000000
+      internalID: 7552479081325676678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_161
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 2000
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925ec0b7788e680a0800000000000000
+      internalID: -6879555712179182295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_162
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 1958
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce55bdbe768555510800000000000000
+      internalID: 1537232051178788332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_163
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 1915
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53647906344424420800000000000000
+      internalID: 2612725790002333237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_164
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1916
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3feb49a280bddc0800000000000000
+      internalID: -3613285297057500243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_165
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1915
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6636ac52b8c38acc0800000000000000
+      internalID: -3699640525552721050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_166
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 1916
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daa3888cac7b48080800000000000000
+      internalID: -9186015258353321299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_167
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 1874
+        width: 7
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608d4159749db5600800000000000000
+      internalID: 458198688575313926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_168
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1916
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a8c39f3028da210800000000000000
+      internalID: 1345874817231653378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_169
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1649
+        width: 104
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e92880e2f862c220800000000000000
+      internalID: 2504679735129811428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_170
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1870
+        width: 54
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b776f6fd7c2282ad0800000000000000
+      internalID: -2726891332530378885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_171
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 1788
+        width: 54
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f723ae9f090f67420800000000000000
+      internalID: 2627551938076095103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_172
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 1874
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faac394d9332f4250800000000000000
+      internalID: 5930997965556796079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_173
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 1788
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f99e7495070aed90800000000000000
+      internalID: -7067828944657016330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_174
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 1831
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b01969b19226c6fa0800000000000000
+      internalID: -5806157890891378421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_175
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1783
+        width: 16
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46d673e704ea6120800000000000000
+      internalID: 2407987673315071562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_176
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 1744
+        width: 61
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f0d3e622b258e50800000000000000
+      internalID: 6810897438346121020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_177
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 1783
+        width: 16
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8acf74fcd562fe0800000000000000
+      internalID: -1214179904682415927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_178
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1831
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410ade223615f2b10800000000000000
+      internalID: 1958873849159065620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_179
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1788
+        width: 56
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7764ad1b5608120800000000000000
+      internalID: 2414041214816253891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_180
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1830
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81dacd9783c1ad60800000000000000
+      internalID: 7899810208619876749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_181
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 1701
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765e9acbc6cacbdc0800000000000000
+      internalID: -3621830417291025049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_182
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1701
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3bb64b85a37f2960800000000000000
+      internalID: 7579403852731300668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_183
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 1649
+        width: 20
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 623134cb709bd7ca0800000000000000
+      internalID: -6017450084222692570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_184
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 1659
+        width: 105
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb85f38c7821bf80800000000000000
+      internalID: -8092642540153107469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_185
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 1659
+        width: 40
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c782e1b63939c000800000000000000
+      internalID: 56639377394272200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_186
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 1660
+        width: 51
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525c4af1218b24e70800000000000000
+      internalID: 9098036585221637413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_187
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 1572
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a79a2bf3254be1d0800000000000000
+      internalID: -3320484279415564377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_188
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 18
+        width: 149
+        height: 1609
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381b91d92d3ab22d0800000000000000
+      internalID: -3302365776771960445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_189
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 1528
+        width: 19
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8147bae76369f6d10800000000000000
+      internalID: 2121079110312358936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_190
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 1615
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0461eb3898570b380800000000000000
+      internalID: -8957530425358674368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_191
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 1572
+        width: 20
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6500c0f3a820e340800000000000000
+      internalID: 4890953879908255083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_192
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 1614
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad464735e5d95e00800000000000000
+      internalID: 1034092769909820832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_193
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1616
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b719de23c4585100800000000000000
+      internalID: 96920589269800883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_194
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 1614
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64d7eba2ccb839430800000000000000
+      internalID: 3788525420555435334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_195
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 1535
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feec48ce826bb2360800000000000000
+      internalID: 7146005520636497647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_196
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 1365
+        width: 129
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b8b39e1e2560b90800000000000000
+      internalID: -7276037017736344731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_197
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 1535
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f414e336d4cd071e0800000000000000
+      internalID: -2202017992848555697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_198
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1572
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7f28f9e638098250800000000000000
+      internalID: 5947293814866063227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_199
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1449
+        width: 61
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b683fb586f86a9a30800000000000000
+      internalID: 4222803008628406379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_200
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 1528
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60ea89c34202761e0800000000000000
+      internalID: -2204758152567017978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_201
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 1412
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634a50069b35d0ed0800000000000000
+      internalID: -2446206966947273674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_202
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1407
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f72e6922d123480800000000000000
+      internalID: -8921035877470011623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_203
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1368
+        width: 13
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409c9560d6af6fca0800000000000000
+      internalID: -5983319708750198524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_204
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 1328
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6658f1bbfb5320350800000000000000
+      internalID: 5981402352695870822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_205
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 1326
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99075841ad833a160800000000000000
+      internalID: 7035529552181162137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_206
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 1026
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d27ace75f30dbb00800000000000000
+      internalID: 845836657944589016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_207
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 936
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430eb731b033b0bc0800000000000000
+      internalID: -3815900136601821132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_208
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 899
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e9507eaa98477510800000000000000
+      internalID: 1546784826213816805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_209
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 820
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4837a874caad0cbe0800000000000000
+      internalID: -1458925845798554748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_210
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 812
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad33b7a64f3032b50800000000000000
+      internalID: 6567097029929677786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_211
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 779
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 558fc55dc29cc3280800000000000000
+      internalID: -9062147155780896683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_212
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 693
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ebd2865fd81218b0800000000000000
+      internalID: -5183052873641829403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_213
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 656
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8a2495cd82c170c0800000000000000
+      internalID: -4579665431898084726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_214
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 613
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0840b3c89de68d6e0800000000000000
+      internalID: -1812576969376988032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_215
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 488
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93f7d61e40b96390800000000000000
+      internalID: -7824529028142337122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_216
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 487
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f638473f1ce90f00800000000000000
+      internalID: 1083656804174935799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_217
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 357
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83ec2c33016dffe0800000000000000
+      internalID: -1153659263014607987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_218
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 359
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d23b0bd674708860800000000000000
+      internalID: 7530146630793376465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_219
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 358
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae06b49ad0c333d90800000000000000
+      internalID: -7119280556570091286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_220
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 277
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04ec27e4bedabe460800000000000000
+      internalID: 7272097249464864320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_221
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 271
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66783233018cfbf80800000000000000
+      internalID: -8088526433831123098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_222
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 191
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1520cc81825f9e00800000000000000
+      internalID: 1053651554193646879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: pirate-corsair_16px_top-down_outline_shine_223
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 141
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91cdba94215c2ee80800000000000000
+      internalID: -8150735693251093479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      pirate-corsair_16px_top-down_outline_shine_0: 4927521151230621169
+      pirate-corsair_16px_top-down_outline_shine_1: 1520178675259131149
+      pirate-corsair_16px_top-down_outline_shine_10: -6875151118595630344
+      pirate-corsair_16px_top-down_outline_shine_100: 7580233379653527065
+      pirate-corsair_16px_top-down_outline_shine_101: -7474178274545253420
+      pirate-corsair_16px_top-down_outline_shine_102: 2929519458776109352
+      pirate-corsair_16px_top-down_outline_shine_103: 1360978607561796166
+      pirate-corsair_16px_top-down_outline_shine_104: 4601484572670948211
+      pirate-corsair_16px_top-down_outline_shine_105: 7241142551801910473
+      pirate-corsair_16px_top-down_outline_shine_106: 1460869372193460260
+      pirate-corsair_16px_top-down_outline_shine_107: 6671226774710805655
+      pirate-corsair_16px_top-down_outline_shine_108: -4640751738172083201
+      pirate-corsair_16px_top-down_outline_shine_109: 3622216959417897862
+      pirate-corsair_16px_top-down_outline_shine_11: -3219962116483175996
+      pirate-corsair_16px_top-down_outline_shine_110: -719155285203436731
+      pirate-corsair_16px_top-down_outline_shine_111: 8507128321869069810
+      pirate-corsair_16px_top-down_outline_shine_112: -1261442445955074337
+      pirate-corsair_16px_top-down_outline_shine_113: -7686260646311533532
+      pirate-corsair_16px_top-down_outline_shine_114: 6285597709637886254
+      pirate-corsair_16px_top-down_outline_shine_115: 3325283075363773399
+      pirate-corsair_16px_top-down_outline_shine_116: 4483998260540511054
+      pirate-corsair_16px_top-down_outline_shine_117: -5122173729360425496
+      pirate-corsair_16px_top-down_outline_shine_118: -5204411823854804661
+      pirate-corsair_16px_top-down_outline_shine_119: -8274699686486262340
+      pirate-corsair_16px_top-down_outline_shine_12: -222592320825033633
+      pirate-corsair_16px_top-down_outline_shine_120: 7573035129387551034
+      pirate-corsair_16px_top-down_outline_shine_121: 4014454687305498215
+      pirate-corsair_16px_top-down_outline_shine_122: -3423152669276503379
+      pirate-corsair_16px_top-down_outline_shine_123: -2415182702784273730
+      pirate-corsair_16px_top-down_outline_shine_124: -4721507593231712103
+      pirate-corsair_16px_top-down_outline_shine_125: -5322684606754096213
+      pirate-corsair_16px_top-down_outline_shine_126: -8051638651598024420
+      pirate-corsair_16px_top-down_outline_shine_127: -9012221852131418701
+      pirate-corsair_16px_top-down_outline_shine_128: 791959547353232229
+      pirate-corsair_16px_top-down_outline_shine_129: -8120354839324420568
+      pirate-corsair_16px_top-down_outline_shine_13: 5529268177524189113
+      pirate-corsair_16px_top-down_outline_shine_130: 2686593940390017975
+      pirate-corsair_16px_top-down_outline_shine_131: -1868481393027594485
+      pirate-corsair_16px_top-down_outline_shine_132: -263691300319608097
+      pirate-corsair_16px_top-down_outline_shine_133: -6789312155474828061
+      pirate-corsair_16px_top-down_outline_shine_134: -7415145020467690705
+      pirate-corsair_16px_top-down_outline_shine_135: 4849871926809694098
+      pirate-corsair_16px_top-down_outline_shine_136: -6298647377959148283
+      pirate-corsair_16px_top-down_outline_shine_137: -1760432191206516550
+      pirate-corsair_16px_top-down_outline_shine_138: 5116070336364658512
+      pirate-corsair_16px_top-down_outline_shine_139: 125620954347578999
+      pirate-corsair_16px_top-down_outline_shine_14: -8380385152822364288
+      pirate-corsair_16px_top-down_outline_shine_140: -555073423586405611
+      pirate-corsair_16px_top-down_outline_shine_141: 7209480759034682821
+      pirate-corsair_16px_top-down_outline_shine_142: -2745037960440579462
+      pirate-corsair_16px_top-down_outline_shine_143: 1128852482183531774
+      pirate-corsair_16px_top-down_outline_shine_144: 9197387826688421081
+      pirate-corsair_16px_top-down_outline_shine_145: -6821044309278600791
+      pirate-corsair_16px_top-down_outline_shine_146: 5336507697726958415
+      pirate-corsair_16px_top-down_outline_shine_147: -8391977176208924118
+      pirate-corsair_16px_top-down_outline_shine_148: 2319905913130766220
+      pirate-corsair_16px_top-down_outline_shine_149: 8415160496485084375
+      pirate-corsair_16px_top-down_outline_shine_15: -1533921724018139162
+      pirate-corsair_16px_top-down_outline_shine_150: 4834782849832450203
+      pirate-corsair_16px_top-down_outline_shine_151: -2615196247279191792
+      pirate-corsair_16px_top-down_outline_shine_152: -679500459270188442
+      pirate-corsair_16px_top-down_outline_shine_153: 4192284400441836805
+      pirate-corsair_16px_top-down_outline_shine_154: -2835094440235444547
+      pirate-corsair_16px_top-down_outline_shine_155: 6247975470092404388
+      pirate-corsair_16px_top-down_outline_shine_156: -2519937129706465434
+      pirate-corsair_16px_top-down_outline_shine_157: -6905463050975254651
+      pirate-corsair_16px_top-down_outline_shine_158: 913455095415779778
+      pirate-corsair_16px_top-down_outline_shine_159: 5845794553919783651
+      pirate-corsair_16px_top-down_outline_shine_16: 4655209795994415976
+      pirate-corsair_16px_top-down_outline_shine_160: 7552479081325676678
+      pirate-corsair_16px_top-down_outline_shine_161: -6879555712179182295
+      pirate-corsair_16px_top-down_outline_shine_162: 1537232051178788332
+      pirate-corsair_16px_top-down_outline_shine_163: 2612725790002333237
+      pirate-corsair_16px_top-down_outline_shine_164: -3613285297057500243
+      pirate-corsair_16px_top-down_outline_shine_165: -3699640525552721050
+      pirate-corsair_16px_top-down_outline_shine_166: -9186015258353321299
+      pirate-corsair_16px_top-down_outline_shine_167: 458198688575313926
+      pirate-corsair_16px_top-down_outline_shine_168: 1345874817231653378
+      pirate-corsair_16px_top-down_outline_shine_169: 2504679735129811428
+      pirate-corsair_16px_top-down_outline_shine_17: 8050589605418609077
+      pirate-corsair_16px_top-down_outline_shine_170: -2726891332530378885
+      pirate-corsair_16px_top-down_outline_shine_171: 2627551938076095103
+      pirate-corsair_16px_top-down_outline_shine_172: 5930997965556796079
+      pirate-corsair_16px_top-down_outline_shine_173: -7067828944657016330
+      pirate-corsair_16px_top-down_outline_shine_174: -5806157890891378421
+      pirate-corsair_16px_top-down_outline_shine_175: 2407987673315071562
+      pirate-corsair_16px_top-down_outline_shine_176: 6810897438346121020
+      pirate-corsair_16px_top-down_outline_shine_177: -1214179904682415927
+      pirate-corsair_16px_top-down_outline_shine_178: 1958873849159065620
+      pirate-corsair_16px_top-down_outline_shine_179: 2414041214816253891
+      pirate-corsair_16px_top-down_outline_shine_18: -7217966878297039942
+      pirate-corsair_16px_top-down_outline_shine_180: 7899810208619876749
+      pirate-corsair_16px_top-down_outline_shine_181: -3621830417291025049
+      pirate-corsair_16px_top-down_outline_shine_182: 7579403852731300668
+      pirate-corsair_16px_top-down_outline_shine_183: -6017450084222692570
+      pirate-corsair_16px_top-down_outline_shine_184: -8092642540153107469
+      pirate-corsair_16px_top-down_outline_shine_185: 56639377394272200
+      pirate-corsair_16px_top-down_outline_shine_186: 9098036585221637413
+      pirate-corsair_16px_top-down_outline_shine_187: -3320484279415564377
+      pirate-corsair_16px_top-down_outline_shine_188: -3302365776771960445
+      pirate-corsair_16px_top-down_outline_shine_189: 2121079110312358936
+      pirate-corsair_16px_top-down_outline_shine_19: 4608539912378996834
+      pirate-corsair_16px_top-down_outline_shine_190: -8957530425358674368
+      pirate-corsair_16px_top-down_outline_shine_191: 4890953879908255083
+      pirate-corsair_16px_top-down_outline_shine_192: 1034092769909820832
+      pirate-corsair_16px_top-down_outline_shine_193: 96920589269800883
+      pirate-corsair_16px_top-down_outline_shine_194: 3788525420555435334
+      pirate-corsair_16px_top-down_outline_shine_195: 7146005520636497647
+      pirate-corsair_16px_top-down_outline_shine_196: -7276037017736344731
+      pirate-corsair_16px_top-down_outline_shine_197: -2202017992848555697
+      pirate-corsair_16px_top-down_outline_shine_198: 5947293814866063227
+      pirate-corsair_16px_top-down_outline_shine_199: 4222803008628406379
+      pirate-corsair_16px_top-down_outline_shine_2: 3670551225359493619
+      pirate-corsair_16px_top-down_outline_shine_20: 6441052394753704424
+      pirate-corsair_16px_top-down_outline_shine_200: -2204758152567017978
+      pirate-corsair_16px_top-down_outline_shine_201: -2446206966947273674
+      pirate-corsair_16px_top-down_outline_shine_202: -8921035877470011623
+      pirate-corsair_16px_top-down_outline_shine_203: -5983319708750198524
+      pirate-corsair_16px_top-down_outline_shine_204: 5981402352695870822
+      pirate-corsair_16px_top-down_outline_shine_205: 7035529552181162137
+      pirate-corsair_16px_top-down_outline_shine_206: 845836657944589016
+      pirate-corsair_16px_top-down_outline_shine_207: -3815900136601821132
+      pirate-corsair_16px_top-down_outline_shine_208: 1546784826213816805
+      pirate-corsair_16px_top-down_outline_shine_209: -1458925845798554748
+      pirate-corsair_16px_top-down_outline_shine_21: 2311733112884535686
+      pirate-corsair_16px_top-down_outline_shine_210: 6567097029929677786
+      pirate-corsair_16px_top-down_outline_shine_211: -9062147155780896683
+      pirate-corsair_16px_top-down_outline_shine_212: -5183052873641829403
+      pirate-corsair_16px_top-down_outline_shine_213: -4579665431898084726
+      pirate-corsair_16px_top-down_outline_shine_214: -1812576969376988032
+      pirate-corsair_16px_top-down_outline_shine_215: -7824529028142337122
+      pirate-corsair_16px_top-down_outline_shine_216: 1083656804174935799
+      pirate-corsair_16px_top-down_outline_shine_217: -1153659263014607987
+      pirate-corsair_16px_top-down_outline_shine_218: 7530146630793376465
+      pirate-corsair_16px_top-down_outline_shine_219: -7119280556570091286
+      pirate-corsair_16px_top-down_outline_shine_22: -8054628016380144088
+      pirate-corsair_16px_top-down_outline_shine_220: 7272097249464864320
+      pirate-corsair_16px_top-down_outline_shine_221: -8088526433831123098
+      pirate-corsair_16px_top-down_outline_shine_222: 1053651554193646879
+      pirate-corsair_16px_top-down_outline_shine_223: -8150735693251093479
+      pirate-corsair_16px_top-down_outline_shine_23: -8757740795256168182
+      pirate-corsair_16px_top-down_outline_shine_24: -3864762220908609468
+      pirate-corsair_16px_top-down_outline_shine_25: 2317114170487118814
+      pirate-corsair_16px_top-down_outline_shine_26: 2750152156947747721
+      pirate-corsair_16px_top-down_outline_shine_27: -9201719995037426227
+      pirate-corsair_16px_top-down_outline_shine_28: 4752383760112415295
+      pirate-corsair_16px_top-down_outline_shine_29: 8129333399051008696
+      pirate-corsair_16px_top-down_outline_shine_3: -1267741160759972390
+      pirate-corsair_16px_top-down_outline_shine_30: 398071528576429925
+      pirate-corsair_16px_top-down_outline_shine_31: 5607119303537788802
+      pirate-corsair_16px_top-down_outline_shine_32: 8212065240211838186
+      pirate-corsair_16px_top-down_outline_shine_33: -2732560051185565219
+      pirate-corsair_16px_top-down_outline_shine_34: 5827781807308498351
+      pirate-corsair_16px_top-down_outline_shine_35: 1964478619828597223
+      pirate-corsair_16px_top-down_outline_shine_36: -7187475527808827328
+      pirate-corsair_16px_top-down_outline_shine_37: 8775952281864754842
+      pirate-corsair_16px_top-down_outline_shine_38: 4320770796538579747
+      pirate-corsair_16px_top-down_outline_shine_39: 5997650266280861232
+      pirate-corsair_16px_top-down_outline_shine_4: -502317536806006111
+      pirate-corsair_16px_top-down_outline_shine_40: -6120111218558850424
+      pirate-corsair_16px_top-down_outline_shine_41: -1917664392706094659
+      pirate-corsair_16px_top-down_outline_shine_42: -7801363622080019067
+      pirate-corsair_16px_top-down_outline_shine_43: -7995889802605517887
+      pirate-corsair_16px_top-down_outline_shine_44: -1414195674595647575
+      pirate-corsair_16px_top-down_outline_shine_45: 6445780969356621607
+      pirate-corsair_16px_top-down_outline_shine_46: -7029292645530558988
+      pirate-corsair_16px_top-down_outline_shine_47: -70127456125778383
+      pirate-corsair_16px_top-down_outline_shine_48: -4113515392474178365
+      pirate-corsair_16px_top-down_outline_shine_49: 1350151260989261645
+      pirate-corsair_16px_top-down_outline_shine_5: 802271135792188231
+      pirate-corsair_16px_top-down_outline_shine_50: -6290908795064726387
+      pirate-corsair_16px_top-down_outline_shine_51: -3294382398788656002
+      pirate-corsair_16px_top-down_outline_shine_52: 2179364090534471578
+      pirate-corsair_16px_top-down_outline_shine_53: 247121484199719592
+      pirate-corsair_16px_top-down_outline_shine_54: 1515113800459935721
+      pirate-corsair_16px_top-down_outline_shine_55: -1665339529554926656
+      pirate-corsair_16px_top-down_outline_shine_56: -4989043447498179198
+      pirate-corsair_16px_top-down_outline_shine_57: -8294679065647461514
+      pirate-corsair_16px_top-down_outline_shine_58: -2194037927840182767
+      pirate-corsair_16px_top-down_outline_shine_59: 6992466372604854885
+      pirate-corsair_16px_top-down_outline_shine_6: 7063317727365670913
+      pirate-corsair_16px_top-down_outline_shine_60: 7877047613785769827
+      pirate-corsair_16px_top-down_outline_shine_61: -8246545017006383292
+      pirate-corsair_16px_top-down_outline_shine_62: 7374308949895152279
+      pirate-corsair_16px_top-down_outline_shine_63: -6409340489934574604
+      pirate-corsair_16px_top-down_outline_shine_64: -7404479117672599438
+      pirate-corsair_16px_top-down_outline_shine_65: 4141924700500600495
+      pirate-corsair_16px_top-down_outline_shine_66: 1330369340717687001
+      pirate-corsair_16px_top-down_outline_shine_67: 9087479931917737341
+      pirate-corsair_16px_top-down_outline_shine_68: -1508661646547430453
+      pirate-corsair_16px_top-down_outline_shine_69: -5147934747228241323
+      pirate-corsair_16px_top-down_outline_shine_7: -8984513418089473457
+      pirate-corsair_16px_top-down_outline_shine_70: -4735670059307521751
+      pirate-corsair_16px_top-down_outline_shine_71: 3446573045647664659
+      pirate-corsair_16px_top-down_outline_shine_72: 7287939394091536122
+      pirate-corsair_16px_top-down_outline_shine_73: 7530424044066396334
+      pirate-corsair_16px_top-down_outline_shine_74: 4746890092884915507
+      pirate-corsair_16px_top-down_outline_shine_75: -4537248007623252418
+      pirate-corsair_16px_top-down_outline_shine_76: 6043353809169628605
+      pirate-corsair_16px_top-down_outline_shine_77: 6470801991870138305
+      pirate-corsair_16px_top-down_outline_shine_78: 8619660884841022162
+      pirate-corsair_16px_top-down_outline_shine_79: 6284886359731289021
+      pirate-corsair_16px_top-down_outline_shine_8: -7220285181426054520
+      pirate-corsair_16px_top-down_outline_shine_80: -7680202820908428747
+      pirate-corsair_16px_top-down_outline_shine_81: 2453610333499764037
+      pirate-corsair_16px_top-down_outline_shine_82: -4082129688476485420
+      pirate-corsair_16px_top-down_outline_shine_83: -2138590287679444177
+      pirate-corsair_16px_top-down_outline_shine_84: 5664277965699224383
+      pirate-corsair_16px_top-down_outline_shine_85: -4991678295789479025
+      pirate-corsair_16px_top-down_outline_shine_86: -7835674502419811101
+      pirate-corsair_16px_top-down_outline_shine_87: 2856916571644984674
+      pirate-corsair_16px_top-down_outline_shine_88: 5086906838294262088
+      pirate-corsair_16px_top-down_outline_shine_89: 6858253644849507767
+      pirate-corsair_16px_top-down_outline_shine_9: -2200002000798219098
+      pirate-corsair_16px_top-down_outline_shine_90: 1347561596971272582
+      pirate-corsair_16px_top-down_outline_shine_91: 2176022558888184523
+      pirate-corsair_16px_top-down_outline_shine_92: -2946415916241860391
+      pirate-corsair_16px_top-down_outline_shine_93: 9024630936495192125
+      pirate-corsair_16px_top-down_outline_shine_94: -302012198515365129
+      pirate-corsair_16px_top-down_outline_shine_95: 1079968182646006793
+      pirate-corsair_16px_top-down_outline_shine_96: -7487261093705786826
+      pirate-corsair_16px_top-down_outline_shine_97: 6953159509787426433
+      pirate-corsair_16px_top-down_outline_shine_98: -5529275604382165494
+      pirate-corsair_16px_top-down_outline_shine_99: 351550564787552524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
