@@ -12,8 +12,31 @@ EditorBuildSettings:
     path: Assets/1] Scenes/Stage_Select.unity
     guid: 6e1a81f881d3abb4581503188200251d
   - enabled: 1
-    path: Assets/1] Scenes/Stage_One/Stage_One_Level_A.unity
+    path: Assets/1] Scenes/Level_One/Level_One_Stage_A.unity
     guid: 4dd46498c9aa1744d9d922ff35d90210
-  m_configObjects:
-    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  - enabled: 1
+    path: Assets/1] Scenes/Level_One/Level_One_Stage_B.unity
+    guid: a1b2c3d4e5f647119000000000000102
+  - enabled: 1
+    path: Assets/1] Scenes/Level_One/Level_One_Stage_C.unity
+    guid: a1b2c3d4e5f647119000000000000103
+  - enabled: 1
+    path: Assets/1] Scenes/Level_Two/Level_Two_Stage_A.unity
+    guid: a1b2c3d4e5f647119000000000000201
+  - enabled: 1
+    path: Assets/1] Scenes/Level_Two/Level_Two_Stage_B.unity
+    guid: a1b2c3d4e5f647119000000000000202
+  - enabled: 1
+    path: Assets/1] Scenes/Level_Two/Level_Two_Stage_C.unity
+    guid: a1b2c3d4e5f647119000000000000203
+  - enabled: 1
+    path: Assets/1] Scenes/Level_Three/Level_Three_Stage_A.unity
+    guid: a1b2c3d4e5f647119000000000000301
+  - enabled: 1
+    path: Assets/1] Scenes/Level_Three/Level_Three_Stage_B.unity
+    guid: a1b2c3d4e5f647119000000000000302
+  - enabled: 1
+    path: Assets/1] Scenes/Level_Three/Level_Three_Stage_C.unity
+    guid: a1b2c3d4e5f647119000000000000303
+  m_configObjects: {}
   m_UseUCBPForAssetBundles: 0

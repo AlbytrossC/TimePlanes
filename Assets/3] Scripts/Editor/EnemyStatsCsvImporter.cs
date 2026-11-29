@@ -12,6 +12,7 @@ public static class EnemyStatsCsvImporter
     private const string DefinitionsFolder = "Assets/7] Definitions";
     private const string PrefabsFolder = "Assets/2] Prefabs";
 
+    /// <summary>Reads EnemyStats.csv and updates all matching EnemyDefinition assets in Assets/7] Definitions.</summary>
     [MenuItem("TimePlanes/Sync Enemy Stats from CSV")]
     public static void SyncFromCsv()
     {
@@ -99,6 +100,7 @@ public static class EnemyStatsCsvImporter
         Debug.Log($"[EnemyStatsCsvImporter] Synced {updated} EnemyDefinition assets from {CsvAssetPath}.");
     }
 
+    /// <summary>Loads a prefab from Assets/2] Prefabs by name, or returns null if blank.</summary>
     private static GameObject LoadPrefabByName(string prefabName)
     {
         if (string.IsNullOrEmpty(prefabName))
@@ -108,21 +110,25 @@ public static class EnemyStatsCsvImporter
         return AssetDatabase.LoadAssetAtPath<GameObject>($"{PrefabsFolder}/{prefabName}.prefab");
     }
 
+    /// <summary>Parses an invariant-culture integer from a CSV cell, returning fallback on failure.</summary>
     private static int ParseInt(string s, int fallback)
     {
         return int.TryParse(s.Trim(), NumberStyles.Integer, CultureInfo.InvariantCulture, out int v) ? v : fallback;
     }
 
+    /// <summary>Parses an invariant-culture float from a CSV cell, returning fallback on failure.</summary>
     private static float ParseFloat(string s, float fallback)
     {
         return float.TryParse(s.Trim(), NumberStyles.Float, CultureInfo.InvariantCulture, out float v) ? v : fallback;
     }
 
+    /// <summary>Parses a boolean from a CSV cell, returning fallback on failure.</summary>
     private static bool ParseBool(string s, bool fallback)
     {
         return bool.TryParse(s.Trim(), out bool v) ? v : fallback;
     }
 
+    /// <summary>Parses an EnemyFirePattern enum value from a CSV cell, defaulting to Aimed.</summary>
     private static EnemyFirePattern ParsePattern(string s)
     {
         return Enum.TryParse(s.Trim(), true, out EnemyFirePattern p) ? p : EnemyFirePattern.Aimed;

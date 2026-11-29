@@ -22,7 +22,7 @@ MonoBehaviour:
   leaderFutureSprite: {fileID: 0}
   existsInPast: 1
   existsInFuture: 0
-  alternateTimelinePrefab: {fileID: 0}
+  alternateTimelinePrefab: {fileID: 1000000000000000001, guid: 8b7c6d5e4f3a4290b1c2d3e4f5061728, type: 3}
   pastStats:
     maxHP: 1
     maxShield: 0

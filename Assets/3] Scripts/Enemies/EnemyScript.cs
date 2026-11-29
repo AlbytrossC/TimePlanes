@@ -7,6 +7,10 @@ public class EnemyScript : MonoBehaviour
     [SerializeField] private GameObject explosionPrefab;
     [SerializeField] private GameObject alternateTimelinePrefab;
 
+    [Header("Pickup Drops")]
+    [SerializeField] private GameObject pickupPrefab;
+    [Range(0f, 1f)] [SerializeField] private float pickupDropChance = 0.15f;
+
     private int currentHP;
     private GameObject spriteObj;
     private GameObject hitboxObj;
@@ -171,6 +175,17 @@ public class EnemyScript : MonoBehaviour
         }
     }
 
+    /// <summary>Destroys the enemy cleanly when collected as an alternate-timeline pickup (no K.I.A./M.I.A.).</summary>
+    public void CollectAsPickup()
+    {
+        if (isDead)
+        {
+            return;
+        }
+        isDead = true;
+        Destroy(gameObject);
+    }
+
     /// <summary>Spawns the explosion effect (if assigned), records a K.I.A., and destroys the enemy.</summary>
     private void Die()
     {
@@ -188,6 +203,16 @@ public class EnemyScript : MonoBehaviour
         if (explosionPrefab != null)
         {
             Instantiate(explosionPrefab, transform.position, Quaternion.identity);
+        }
+
+        if (pickupPrefab != null && Random.value <= pickupDropChance)
+        {
+            GameObject drop = Instantiate(pickupPrefab, transform.position, Quaternion.identity);
+            PickupItem pickup = drop.GetComponent<PickupItem>();
+            if (pickup != null)
+            {
+                pickup.ConfigureRandom();
+            }
         }
 
         // Scoring and drops can hook in here later

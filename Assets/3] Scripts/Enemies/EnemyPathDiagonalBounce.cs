@@ -3,7 +3,9 @@ using UnityEngine;
 // Flies an enemy diagonally down the screen, smoothly banking off the left and right play area edges
 public class EnemyPathDiagonalBounce : MonoBehaviour, ISpeedModifiable
 {
+    /// <summary>Initial horizontal travel direction before banking off the play-area edge.</summary>
     public enum HorizontalDirection { Right, Left }
+    /// <summary>Current movement phase of the diagonal-bounce flight path.</summary>
     private enum Phase { Flying, Turning }
 
     [SerializeField] private HorizontalDirection horizontalDirection = HorizontalDirection.Right;

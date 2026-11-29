@@ -27,19 +27,19 @@ MonoBehaviour:
     maxHP: 6
     maxShield: 0
     moveSpeed: 1.6
-    bulletPrefab: {fileID: 1000000000000000001, guid: 549e459e8ee24022bb32ef7a1df516e5, type: 3}
+    bulletPrefab: {fileID: 1000000000000000001, guid: cf27fc16ee3050a29625930350246c29, type: 3}
     fireRate: 0.4
     bulletSpeed: 2.6
     bulletDamage: 25
     firePattern: 1
-    burstCount: 2
+    burstCount: 1
   futureStats:
     maxHP: 6
     maxShield: 3
     moveSpeed: 1.8
-    bulletPrefab: {fileID: 1000000000000000001, guid: 3997b08aaf4e48269175da032239c8cf, type: 3}
+    bulletPrefab: {fileID: 1000000000000000001, guid: 5eba99ced92c558093d57b4a7ca4caa0, type: 3}
     fireRate: 0.45
     bulletSpeed: 2.9
     bulletDamage: 25
-    firePattern: 2
+    firePattern: 0
     burstCount: 1

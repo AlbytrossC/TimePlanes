@@ -22,7 +22,7 @@ MonoBehaviour:
   leaderFutureSprite: {fileID: 0}
   existsInPast: 0
   existsInFuture: 1
-  alternateTimelinePrefab: {fileID: 1000000000000000001, guid: 49f5321a03bd4370805e35d342d9052c, type: 3}
+  alternateTimelinePrefab: {fileID: 1000000000000000001, guid: 8b7c6d5e4f3a4290b1c2d3e4f5061728, type: 3}
   pastStats:
     maxHP: 0
     maxShield: 0
@@ -37,7 +37,7 @@ MonoBehaviour:
     maxHP: 1
     maxShield: 0
     moveSpeed: 2.4
-    bulletPrefab: {fileID: 1000000000000000001, guid: 49f5321a03bd4370805e35d342d9052c, type: 3}
+    bulletPrefab: {fileID: 1000000000000000001, guid: b990cf8d43545b3889b8159d6ae5e9ee, type: 3}
     fireRate: 0.5
     bulletSpeed: 3.1
     bulletDamage: 10

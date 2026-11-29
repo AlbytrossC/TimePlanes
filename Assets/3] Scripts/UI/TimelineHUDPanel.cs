@@ -93,9 +93,18 @@ public class TimelineHUDPanel : MonoBehaviour
     public void ApplyTimeline(Timeline timeline)
     {
         bool isPast = timeline == Timeline.Past;
-        if (fillImage != null) fillImage.color = isPast ? pastFillColor : futureFillColor;
-        if (gridImage != null) gridImage.color = isPast ? pastGridColor : futureGridColor;
-        if (borderImage != null) borderImage.color = isPast ? pastBorderColor : futureBorderColor;
+        if (fillImage != null)
+        {
+            fillImage.color = isPast ? pastFillColor : futureFillColor;
+        }
+        if (gridImage != null)
+        {
+            gridImage.color = isPast ? pastGridColor : futureGridColor;
+        }
+        if (borderImage != null)
+        {
+            borderImage.color = isPast ? pastBorderColor : futureBorderColor;
+        }
         UpdateGridUV();
     }
 

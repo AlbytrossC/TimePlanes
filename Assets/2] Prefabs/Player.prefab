@@ -49,20 +49,38 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerScript
   maxHP: 100
-  collisionDamage: 25
-  ghostDuration: 2.5
+  startingLives: 3
+  collisionDamage: 15
+  collisionTickCooldown: 0.5
+  bombLevelSprites:
+  - {fileID: 21300000, guid: 7dc5d63eb0e95fc4a9e4f33b2d9cd0ac, type: 3}
+  - {fileID: 21300000, guid: dc79a288acc15d56b30028b2070b192a, type: 3}
+  - {fileID: 21300000, guid: e1bd04ff0e3e5a289e0d43bf7086ad9a, type: 3}
+  - {fileID: 21300000, guid: 7e25d7fc2913517d927466fe3cf39a88, type: 3}
+  bombExplosionPrefab: {fileID: 7229062567347953345, guid: a4ebdd8f65bc3c63d8c8bbfc079ff409, type: 3}
+  ghostDuration: 5
   ghostAlpha: 0.4
   ghostFlickerOnTime: 0.1
   ghostFlickerOffTime: 0.1
   moveSpeed: 3
   shootingMode: 0
-  bulletPrefab: {fileID: 9074245055872525730, guid: 223ba054c01a86bf1a7d65b725cc973b, type: 3}
+  bulletPrefab: {fileID: 1000000000000000001, guid: e9cec4bac7e25df8aca3ce700fe3818d, type: 3}
+  doubleBulletPrefab: {fileID: 1000000000000000001, guid: a5bacb5268fe5f49953d959844419759, type: 3}
+  tripleBulletPrefab: {fileID: 1000000000000000001, guid: 738b3d6e4a0c528baf64c01be10e8b5c, type: 3}
   muzzleFlashPrefab: {fileID: 2043791036193222452, guid: 86b57bbb4c56d32d5b18a19457e413e9, type: 3}
   fireRate: 8
   muzzleOffsetY: 0.45
   wingOffsetX: 0.22
   wingOffsetY: 0.08
   wideAngleDegrees: 18
+  lazerBeamFrames:
+  - {fileID: 21300000, guid: 9c4e7a2b1d8f4056a3b7c9d1e2f40861, type: 3}
+  - {fileID: 21300002, guid: 9c4e7a2b1d8f4056a3b7c9d1e2f40861, type: 3}
+  - {fileID: 21300004, guid: 9c4e7a2b1d8f4056a3b7c9d1e2f40861, type: 3}
+  - {fileID: 21300006, guid: 9c4e7a2b1d8f4056a3b7c9d1e2f40861, type: 3}
+  lazerEndGlowSprite: {fileID: 21300000, guid: 17e37e741a1a5d47b88895f7a406239f, type: 3}
+  lazerAnimFps: 14
+  lazerBeamWidth: 0.45
   playAreaPadding: 0.5
   sprite: {fileID: 2000000000000000010}
   hitbox: {fileID: 2000000000000000020}
@@ -105,6 +123,10 @@ MonoBehaviour:
   rollSquash: 0.24
   maxRollAngle: 8
   rollSpeed: 10
+  shieldLv1Sprite: {fileID: 21300000, guid: 93515e342e32599184eef8609b65cbf7, type: 3}
+  shieldLv2Sprite: {fileID: 21300000, guid: 42c1fe75827e5878a43988064334e191, type: 3}
+  shieldLv3Sprite: {fileID: 21300000, guid: c63d2d95694d5b04bfde0a55fa9f41e6, type: 3}
+  shieldLv4Sprite: {fileID: 21300000, guid: 2f624b11f60458078b920cfe8a57943f, type: 3}
   verticalThreshold: 0.1
 --- !u!50 &2000000000000000005
 Rigidbody2D:

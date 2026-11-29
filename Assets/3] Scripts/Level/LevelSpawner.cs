@@ -4,6 +4,7 @@ using UnityEngine;
 // Spawns enemy waves and formations once the level reaches each entry's scroll distance
 public class LevelSpawner : MonoBehaviour
 {
+    /// <summary>Defines an enemy or formation prefab and the scroll distance and world position at which it spawns.</summary>
     [System.Serializable]
     public class SpawnEntry
     {

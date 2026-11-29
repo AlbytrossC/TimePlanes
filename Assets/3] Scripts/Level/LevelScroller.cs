@@ -8,7 +8,12 @@ public class LevelScroller : MonoBehaviour
     #region Inspector Settings
     [Header("Scrolling")]
     [SerializeField] private float scrollSpeed = 2f;
+    [SerializeField] private float jetsLv1ScrollMultiplier = 1.15f;
+    [SerializeField] private float jetsLv2ScrollMultiplier = 1.30f;
+    [SerializeField] private float scrollSpeedLerpRate = 4f;
     [SerializeField] private bool loopMode = false;
+
+    public float ScrollSpeed => scrollSpeed * currentScrollMultiplier;
 
     [Header("Tiles (bottom to top)")]
     [SerializeField] private GameObject[] tiles = new GameObject[0];
@@ -44,6 +49,7 @@ public class LevelScroller : MonoBehaviour
     #endregion
 
     #region Runtime State
+    /// <summary>Tracks an instantiated scrolling background tile and its current vertical world bounds.</summary>
     private struct ActiveTile
     {
         public Transform Instance;
@@ -52,6 +58,9 @@ public class LevelScroller : MonoBehaviour
     }
 
     private readonly List<ActiveTile> activeTiles = new List<ActiveTile>();
+    private PlayerScript player;
+    private float currentScrollMultiplier = 1f;
+    private float targetScrollMultiplier = 1f;
     private float stackTopY;
     private float maxContentHalfWidth = -1f;
     private int nextTileIndex;
@@ -61,12 +70,15 @@ public class LevelScroller : MonoBehaviour
     private const float CullPadding = 0.5f;
 
     public float ScrolledDistance { get; private set; }
+    public bool HasReachedEnd { get; private set; }
+
+    public event System.Action OnLevelScrollComplete;
 
     private float ScreenBottomY => viewCamera.transform.position.y - viewCamera.orthographicSize;
     private float ScreenTopY => viewCamera.transform.position.y + viewCamera.orthographicSize;
     #endregion
 
-    /// <summary>Finds the camera, hides scene tile templates, and spawns the initial visible tiles.</summary>
+    /// <summary>Finds the camera, hides scene tile templates, subscribes to player Jets upgrades, and spawns the initial visible tiles.</summary>
     private void Start()
     {
         if (viewCamera == null)
@@ -86,10 +98,35 @@ public class LevelScroller : MonoBehaviour
             return;
         }
 
+        player = FindFirstObjectByType<PlayerScript>();
+        if (player != null)
+        {
+            player.OnJetsLevelChanged += UpdateJetsScrollMultiplier;
+            UpdateJetsScrollMultiplier(player.JetsLevel);
+            currentScrollMultiplier = targetScrollMultiplier;
+        }
+
         HideSceneTemplates();
 
         stackTopY = ScreenBottomY;
         FillCoverage();
+    }
+
+    /// <summary>Unsubscribes from player Jets upgrade events when destroyed.</summary>
+    private void OnDestroy()
+    {
+        if (player != null)
+        {
+            player.OnJetsLevelChanged -= UpdateJetsScrollMultiplier;
+        }
+    }
+
+    /// <summary>Sets the target scroll speed multiplier based on the player's current Jets upgrade level.</summary>
+    private void UpdateJetsScrollMultiplier(int jetsLevel)
+    {
+        targetScrollMultiplier = jetsLevel >= 2
+            ? jetsLv2ScrollMultiplier
+            : (jetsLevel == 1 ? jetsLv1ScrollMultiplier : 1f);
     }
 
     /// <summary>Moves active tiles downward, removes off-screen tiles, and spawns upcoming tiles.</summary>
@@ -107,7 +144,12 @@ public class LevelScroller : MonoBehaviour
             }
         }
 
-        float move = scrollSpeed * Time.deltaTime;
+        currentScrollMultiplier = Mathf.MoveTowards(
+            currentScrollMultiplier,
+            targetScrollMultiplier,
+            scrollSpeedLerpRate * Time.deltaTime);
+
+        float move = ScrollSpeed * Time.deltaTime;
 
         // Stop cleanly once the top of the final tile reaches the top of the screen
         if (!loopMode && !HasNextTile())
@@ -116,6 +158,11 @@ public class LevelScroller : MonoBehaviour
             if (remaining <= 0f)
             {
                 scrolling = false;
+                if (!HasReachedEnd)
+                {
+                    HasReachedEnd = true;
+                    OnLevelScrollComplete?.Invoke();
+                }
                 return;
             }
             move = Mathf.Min(move, remaining);

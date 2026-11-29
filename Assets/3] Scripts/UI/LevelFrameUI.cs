@@ -8,6 +8,7 @@ public class LevelFrameUI : MonoBehaviour
     [SerializeField] private RectTransform leftPanel;
     [SerializeField] private RectTransform rightPanel;
     [SerializeField] private RectTransform stripPanel;
+    [SerializeField] private RectTransform[] extraStripPanels;
 
     [Header("References")]
     [SerializeField] private Camera viewCamera;
@@ -51,6 +52,14 @@ public class LevelFrameUI : MonoBehaviour
         Pin(leftPanel, 0f, left);
         Pin(rightPanel, right, 1f);
         Pin(stripPanel, left, right);
+
+        if (extraStripPanels != null)
+        {
+            for (int i = 0; i < extraStripPanels.Length; i++)
+            {
+                Pin(extraStripPanels[i], left, right);
+            }
+        }
     }
 
     /// <summary>Sets a RectTransform's horizontal anchors and clears horizontal offsets.</summary>

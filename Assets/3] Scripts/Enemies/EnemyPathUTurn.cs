@@ -3,7 +3,9 @@ using UnityEngine;
 // Flies an enemy down the screen, does a smooth 180-degree U-turn at a set height, then flies back up
 public class EnemyPathUTurn : MonoBehaviour, ISpeedModifiable
 {
+    /// <summary>Turn direction taken when executing the 180-degree U-turn arc.</summary>
     public enum TurnDirection { AutoInward, Left, Right }
+    /// <summary>Current flight phase of the U-turn path.</summary>
     private enum Phase { Descending, Turning, Ascending }
 
     [SerializeField] private float speed = 0f;

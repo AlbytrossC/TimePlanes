@@ -201,19 +201,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 35998146}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 611816735}
-        m_TargetAssemblyTypeName: PanelSwitcher, Assembly-CSharp
-        m_MethodName: OnPageCycle
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: -1
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &35998146
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -631,8 +619,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: <
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -768,8 +756,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: <
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1127,19 +1115,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 436984121}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 809494102}
-        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
-        m_MethodName: GoToScene
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: -1
-          m_FloatArgument: 0
-          m_StringArgument: Stage_One_Level_A
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &436984121
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1260,19 +1236,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 507327741}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 809494102}
-        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
-        m_MethodName: GoToScene
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: -1
-          m_FloatArgument: 0
-          m_StringArgument: Stage_One_Level_C
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &507327741
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1414,10 +1378,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Level C
+  m_text: Stage C
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1551,10 +1515,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Stage 1
+  m_text: Level 1
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1724,8 +1688,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: <
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1861,8 +1825,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: <
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2065,19 +2029,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 817212832}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 611816735}
-        m_TargetAssemblyTypeName: PanelSwitcher, Assembly-CSharp
-        m_MethodName: OnPageCycle
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: -1
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &817212832
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2173,10 +2125,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Stage 3
+  m_text: Level 3
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2265,6 +2217,7 @@ GameObject:
   - component: {fileID: 978559386}
   - component: {fileID: 978559385}
   - component: {fileID: 978559384}
+  - component: {fileID: 197000800}
   m_Layer: 5
   m_Name: Main Canvas
   m_TagString: Untagged
@@ -2438,19 +2391,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1003464251}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 611816735}
-        m_TargetAssemblyTypeName: PanelSwitcher, Assembly-CSharp
-        m_MethodName: OnPageCycle
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: -1
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1003464251
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2628,8 +2569,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: <
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -2765,8 +2706,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: <
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3135,19 +3076,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1539621201}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 809494102}
-        m_TargetAssemblyTypeName: GameManager, Assembly-CSharp
-        m_MethodName: GoToScene
-        m_Mode: 5
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: -1
-          m_FloatArgument: 0
-          m_StringArgument: Stage_One_Level_B
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &1539621201
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3243,10 +3172,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Stage 1
+  m_text: Level 1
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3382,8 +3311,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: <
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3785,10 +3714,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Level B
+  m_text: Stage B
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -3922,10 +3851,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Stage 2
+  m_text: Level 2
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4084,19 +4013,7 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2108263030}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 611816735}
-        m_TargetAssemblyTypeName: PanelSwitcher, Assembly-CSharp
-        m_MethodName: OnPageCycle
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: -1
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!114 &2108263030
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4192,10 +4109,10 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Level A
+  m_text: Stage A
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
+  m_sharedMaterial: {fileID: 2189691862176497862, guid: dcdb32e1ec8d579769137a5a0768bfdd, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4272,6 +4189,45 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2125257213}
   m_CullTransparentMesh: 1
+--- !u!114 &197000800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 978559383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8c9d0e1f2a3b4456789abcdef0123456, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StageSelectUI
+  playRightIcon: {fileID: 21300000, guid: 7b8c9d0e1f2a43456789abcdef234561, type: 3}
+  playLeftIcon: {fileID: 21300000, guid: 7b8c9d0e1f2a43456789abcdef234562, type: 3}
+  padlockIcon: {fileID: 21300000, guid: 7b8c9d0e1f2a43456789abcdef234563, type: 3}
+  levelCards:
+  - {fileID: 130987143}
+  - {fileID: 1816768357}
+  - {fileID: 1062519744}
+  stageBackHeaderCard: {fileID: 1330652943}
+  stageCards:
+  - {fileID: 1317271210}
+  - {fileID: 111593261}
+  - {fileID: 1789921192}
+  lockedBgColor: {r: 0.2, g: 0.04, b: 0.05, a: 0.88}
+  lockedAccentColor: {r: 0.937, g: 0.267, b: 0.267, a: 1}
+  unlockedBgColor: {r: 0.043, g: 0.086, b: 0.188, a: 0.9}
+  unlockedAccentColor: {r: 0.22, g: 0.741, b: 0.973, a: 1}
+  rankDBgColor: {r: 0.14, g: 0.06, b: 0.22, a: 0.9}
+  rankDAccentColor: {r: 0.659, g: 0.333, b: 0.969, a: 1}
+  rankCBgColor: {r: 0.18, g: 0.1, b: 0.04, a: 0.9}
+  rankCAccentColor: {r: 0.804, g: 0.498, b: 0.196, a: 1}
+  rankBBgColor: {r: 0.14, g: 0.16, b: 0.2, a: 0.9}
+  rankBAccentColor: {r: 0.796, g: 0.835, b: 0.882, a: 1}
+  rankABgColor: {r: 0.16, g: 0.14, b: 0.05, a: 0.9}
+  rankAAccentColor: {r: 0.961, g: 0.725, b: 0.259, a: 1}
+  rankSBgColor: {r: 0, g: 0, b: 0, a: 0.95}
+  rankSAccentColor: {r: 1, g: 1, b: 1, a: 1}
+  dotOverlayAlpha: 0.3
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -4287,14 +4243,14 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 51031666}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 19b903c7a81546dd824a7c9abd98f291, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimelineHUDPanel
   gridTexture: {fileID: 2800000, guid: 437d05bb047a4c5c9cf8b575991687cd, type: 3}
   borderSprite: {fileID: 21300000, guid: 28bd0d3781da4f23b5ed94f67966bc6e, type: 3}
-  showGrid: 1
+  showGrid: 0
   showBorder: 1
   pastFillColor: {r: 0.063, g: 0.141, b: 0.078, a: 0.94}
   pastGridColor: {r: 0.851, g: 0.627, b: 0.235, a: 0.24}
@@ -4356,14 +4312,14 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 278104199}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 19b903c7a81546dd824a7c9abd98f291, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimelineHUDPanel
   gridTexture: {fileID: 2800000, guid: 437d05bb047a4c5c9cf8b575991687cd, type: 3}
   borderSprite: {fileID: 21300000, guid: 28bd0d3781da4f23b5ed94f67966bc6e, type: 3}
-  showGrid: 1
+  showGrid: 0
   showBorder: 1
   pastFillColor: {r: 0.063, g: 0.141, b: 0.078, a: 0.94}
   pastGridColor: {r: 0.851, g: 0.627, b: 0.235, a: 0.24}
@@ -4471,14 +4427,14 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1816677518}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 19b903c7a81546dd824a7c9abd98f291, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimelineHUDPanel
   gridTexture: {fileID: 2800000, guid: 437d05bb047a4c5c9cf8b575991687cd, type: 3}
   borderSprite: {fileID: 21300000, guid: 28bd0d3781da4f23b5ed94f67966bc6e, type: 3}
-  showGrid: 1
+  showGrid: 0
   showBorder: 1
   pastFillColor: {r: 0.063, g: 0.141, b: 0.078, a: 0.94}
   pastGridColor: {r: 0.851, g: 0.627, b: 0.235, a: 0.24}
@@ -4525,7 +4481,7 @@ GameObject:
   m_Layer: 5
   m_Name: Grid
   m_TagString: Untagged
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &191000101
 RectTransform:
   m_ObjectHideFlags: 0
@@ -4615,7 +4571,7 @@ GameObject:
   m_Layer: 5
   m_Name: Border
   m_TagString: Untagged
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &191000111
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5074,7 +5030,7 @@ GameObject:
   m_Layer: 5
   m_Name: Grid
   m_TagString: Untagged
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &191000161
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5164,7 +5120,7 @@ GameObject:
   m_Layer: 5
   m_Name: Border
   m_TagString: Untagged
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &191000171
 RectTransform:
   m_ObjectHideFlags: 0
@@ -5989,7 +5945,7 @@ GameObject:
   m_Layer: 5
   m_Name: Grid
   m_TagString: Untagged
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &191000261
 RectTransform:
   m_ObjectHideFlags: 0
@@ -6079,7 +6035,7 @@ GameObject:
   m_Layer: 5
   m_Name: Border
   m_TagString: Untagged
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &191000271
 RectTransform:
   m_ObjectHideFlags: 0

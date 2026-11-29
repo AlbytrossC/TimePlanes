@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -17,14 +18,26 @@ public class KillsPanelUI : MonoBehaviour
     [SerializeField] private Color pastOutlineColor = new Color(0.961f, 0.725f, 0.259f, 1f);
     [SerializeField] private Color futureOutlineColor = new Color(0.220f, 0.741f, 0.973f, 1f);
 
+    [Header("Counter Layout & Feedback")]
+    [SerializeField] private Vector2 counterInsetOffset = new Vector2(-12f, 10f);
+    [SerializeField] private float counterBumpPixels = 7f;
+    [SerializeField] private float counterBumpUpDuration = 0.06f;
+    [SerializeField] private float counterBumpDownDuration = 0.10f;
+    [SerializeField] private float outlineFlashDuration = 0.18f;
+
     [Header("Grid Containers (Optional Auto-Find)")]
     [SerializeField] private Transform kiaGrid;
     [SerializeField] private Transform miaGrid;
 
     private readonly Dictionary<EnemyDefinition, TMP_Text> kiaLabels = new Dictionary<EnemyDefinition, TMP_Text>();
     private readonly Dictionary<EnemyDefinition, TMP_Text> miaLabels = new Dictionary<EnemyDefinition, TMP_Text>();
+    private readonly Dictionary<EnemyDefinition, RectTransform> kiaIcons = new Dictionary<EnemyDefinition, RectTransform>();
+    private readonly Dictionary<EnemyDefinition, RectTransform> miaIcons = new Dictionary<EnemyDefinition, RectTransform>();
+    private readonly Dictionary<EnemyDefinition, Image> kiaOutlines = new Dictionary<EnemyDefinition, Image>();
+    private readonly Dictionary<EnemyDefinition, Image> miaOutlines = new Dictionary<EnemyDefinition, Image>();
     private readonly Dictionary<EnemyDefinition, int> kiaCounts = new Dictionary<EnemyDefinition, int>();
     private readonly Dictionary<EnemyDefinition, int> miaCounts = new Dictionary<EnemyDefinition, int>();
+    private readonly Dictionary<RectTransform, Vector2> rectBasePositions = new Dictionary<RectTransform, Vector2>();
     private readonly List<Image> tileOutlines = new List<Image>();
     private bool subscribed;
 
@@ -145,8 +158,9 @@ public class KillsPanelUI : MonoBehaviour
         if (definition != null)
         {
             TotalScore += definition.scoreValue;
+            LevelProgressManager.RecordEnemyKill(definition);
         }
-        IncrementCounter(definition, kiaCounts, kiaLabels);
+        IncrementCounter(definition, kiaCounts, kiaLabels, kiaIcons, kiaOutlines);
         OnStatsChanged?.Invoke();
     }
 
@@ -154,7 +168,7 @@ public class KillsPanelUI : MonoBehaviour
     public void RecordMiss(EnemyDefinition definition)
     {
         TotalMissed++;
-        IncrementCounter(definition, miaCounts, miaLabels);
+        IncrementCounter(definition, miaCounts, miaLabels, miaIcons, miaOutlines);
         OnStatsChanged?.Invoke();
     }
 
@@ -260,12 +274,17 @@ public class KillsPanelUI : MonoBehaviour
     {
         kiaLabels.Clear();
         miaLabels.Clear();
+        kiaIcons.Clear();
+        miaIcons.Clear();
+        kiaOutlines.Clear();
+        miaOutlines.Clear();
         kiaCounts.Clear();
         miaCounts.Clear();
+        rectBasePositions.Clear();
         tileOutlines.Clear();
 
-        PopulateGrid(kiaGrid, definitions, kiaLabels, kiaCounts);
-        PopulateGrid(miaGrid, definitions, miaLabels, miaCounts);
+        PopulateGrid(kiaGrid, definitions, kiaLabels, kiaIcons, kiaOutlines, kiaCounts);
+        PopulateGrid(miaGrid, definitions, miaLabels, miaIcons, miaOutlines, miaCounts);
 
         Timeline active = (Application.isPlaying && LevelManager.Instance != null)
             ? LevelManager.Instance.CurrentTimeline
@@ -274,7 +293,13 @@ public class KillsPanelUI : MonoBehaviour
     }
 
     /// <summary>Reuses or clones grid tiles inside a grid container to match the target enemy definitions.</summary>
-    private void PopulateGrid(Transform grid, List<EnemyDefinition> definitions, Dictionary<EnemyDefinition, TMP_Text> labelMap, Dictionary<EnemyDefinition, int> countMap)
+    private void PopulateGrid(
+        Transform grid,
+        List<EnemyDefinition> definitions,
+        Dictionary<EnemyDefinition, TMP_Text> labelMap,
+        Dictionary<EnemyDefinition, RectTransform> iconMap,
+        Dictionary<EnemyDefinition, Image> outlineMap,
+        Dictionary<EnemyDefinition, int> countMap)
     {
         if (grid == null || grid.childCount == 0)
         {
@@ -317,37 +342,56 @@ public class KillsPanelUI : MonoBehaviour
             tile.name = "Tile_" + def.name;
             tile.SetActive(true);
 
-            ApplyTileOutline(tile);
+            Image outline = ApplyTileOutline(tile);
+            if (outline != null)
+            {
+                outlineMap[def] = outline;
+            }
             ApplyTileIcon(tile.transform, def);
+            RectTransform iconRt = tile.transform.Find("Icon") as RectTransform;
+            if (iconRt != null)
+            {
+                iconMap[def] = iconRt;
+                rectBasePositions[iconRt] = iconRt.anchoredPosition;
+            }
 
             TMP_Text label = tile.GetComponentInChildren<TMP_Text>(true);
             if (label != null)
             {
+                // Inset counter cleanly inside the bottom-right corner of the bracket
+                RectTransform lrt = label.rectTransform;
+                lrt.anchorMin = Vector2.zero;
+                lrt.anchorMax = Vector2.one;
+                lrt.offsetMin = new Vector2(0f, counterInsetOffset.y);
+                lrt.offsetMax = new Vector2(counterInsetOffset.x, 0f);
+                label.alignment = TextAlignmentOptions.BottomRight;
                 label.text = "0";
                 labelMap[def] = label;
+                rectBasePositions[lrt] = lrt.anchoredPosition;
             }
             countMap[def] = 0;
         }
     }
 
-    /// <summary>Applies the open round corner-bracket outline sprite to a tile's background Image.</summary>
-    private void ApplyTileOutline(GameObject tile)
+    /// <summary>Applies the open round corner-bracket outline sprite to a tile's background Image and returns it.</summary>
+    private Image ApplyTileOutline(GameObject tile)
     {
         if (tileOutlineSprite == null || tile == null)
         {
-            return;
+            return null;
         }
 
         Image bg = tile.GetComponent<Image>();
         if (bg == null)
         {
-            return;
+            return null;
         }
 
         bg.sprite = tileOutlineSprite;
         bg.type = Image.Type.Simple;
         bg.preserveAspect = true;
         tileOutlines.Add(bg);
+        return bg;
     }
 
     /// <summary>Displays a left-Past / right-Future split icon, or the full sprite for single-timeline enemies.</summary>
@@ -431,8 +475,13 @@ public class KillsPanelUI : MonoBehaviour
         img.fillAmount = 0.5f;
     }
 
-    /// <summary>Increments a count dictionary entry and updates its matching TMP label.</summary>
-    private static void IncrementCounter(EnemyDefinition def, Dictionary<EnemyDefinition, int> counts, Dictionary<EnemyDefinition, TMP_Text> labels)
+    /// <summary>Increments a count dictionary entry, updates its TMP label, and triggers the DOTween white outline flash + counter/icon bump.</summary>
+    private void IncrementCounter(
+        EnemyDefinition def,
+        Dictionary<EnemyDefinition, int> counts,
+        Dictionary<EnemyDefinition, TMP_Text> labels,
+        Dictionary<EnemyDefinition, RectTransform> icons,
+        Dictionary<EnemyDefinition, Image> outlines)
     {
         if (def == null || !counts.ContainsKey(def))
         {
@@ -443,6 +492,53 @@ public class KillsPanelUI : MonoBehaviour
         if (labels.TryGetValue(def, out TMP_Text label) && label != null)
         {
             label.text = counts[def].ToString();
+
+            if (Application.isPlaying && isActiveAndEnabled)
+            {
+                icons.TryGetValue(def, out RectTransform iconRt);
+                outlines.TryGetValue(def, out Image outline);
+                PlayCounterBumpTween(label, iconRt, outline);
+            }
         }
+    }
+
+    /// <summary>Uses DOTween to flash the tile's corner outline white and bump both the counter text and enemy icon upward then straight back down.</summary>
+    private void PlayCounterBumpTween(TMP_Text label, RectTransform iconRt, Image outline)
+    {
+        BumpRect(label.rectTransform);
+        if (iconRt != null)
+        {
+            BumpRect(iconRt);
+        }
+
+        if (outline != null)
+        {
+            Timeline current = LevelManager.Instance != null ? LevelManager.Instance.CurrentTimeline : Timeline.Future;
+            Color targetCol = current == Timeline.Past ? pastOutlineColor : futureOutlineColor;
+
+            outline.DOKill();
+            outline.color = Color.white;
+            outline.DOColor(targetCol, outlineFlashDuration)
+                .SetEase(Ease.OutQuad)
+                .SetUpdate(true)
+                .SetLink(outline.gameObject);
+        }
+    }
+
+    /// <summary>Bumps a UI RectTransform upward by counterBumpPixels then straight back to its resting position.</summary>
+    private void BumpRect(RectTransform rt)
+    {
+        if (rt == null)
+        {
+            return;
+        }
+
+        Vector2 basePos = rectBasePositions.TryGetValue(rt, out Vector2 stored) ? stored : rt.anchoredPosition;
+        rt.DOKill();
+        rt.anchoredPosition = basePos;
+
+        Sequence seq = DOTween.Sequence().SetUpdate(true).SetLink(rt.gameObject);
+        seq.Append(rt.DOAnchorPosY(basePos.y + counterBumpPixels, counterBumpUpDuration).SetEase(Ease.OutQuad));
+        seq.Append(rt.DOAnchorPosY(basePos.y, counterBumpDownDuration).SetEase(Ease.InQuad));
     }
 }

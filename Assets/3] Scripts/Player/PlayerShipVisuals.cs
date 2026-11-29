@@ -1,8 +1,10 @@
+using DG.Tweening;
 using UnityEngine;
 
 // Drives the player ship's hull, timeline-specific engine visuals, idle/boost/off thrust, and left/right banking roll
 public class PlayerShipVisuals : MonoBehaviour
 {
+    /// <summary>Current engine thrust animation state derived from vertical movement input.</summary>
     private enum ThrustState
     {
         Off,
@@ -29,6 +31,26 @@ public class PlayerShipVisuals : MonoBehaviour
     [Range(0f, 0.5f)] [SerializeField] private float rollSquash = 0.28f;
     [SerializeField] private float rollSpeed = 10f;
 
+    [Header("Jets Upgrade Flame Tints")]
+    [SerializeField] private Color jetsLv0FlameTint = new Color(1.0f, 0.28f, 0.12f, 1f);
+    [SerializeField] private Color jetsLv1FlameTint = new Color(0.18f, 0.72f, 1.0f, 1f);
+    [SerializeField] private Color jetsLv2FlameTint = new Color(0.20f, 1.0f, 0.35f, 1f);
+
+    [Header("In-Level Shield Visuals (Lv1..Lv4)")]
+    [SerializeField] private Sprite shieldLv1Sprite;
+    [SerializeField] private Sprite shieldLv2Sprite;
+    [SerializeField] private Sprite shieldLv3Sprite;
+    [SerializeField] private Sprite shieldLv4Sprite;
+    [SerializeField] private Vector2 frontShieldOffset = new Vector2(0f, 0.55f);
+    [SerializeField] private float frontShieldScale = 1.4f;
+    [SerializeField] private float roundShieldScale = 1.45f;
+    [SerializeField] private float maxShieldScale = 1.1f;
+    [SerializeField] private Color maxShieldGoldHullTint = new Color(1.0f, 0.88f, 0.42f, 1f);
+
+    [Header("Hit Flash (DOTween)")]
+    [SerializeField] private float hitFlashDuration = 0.16f;
+    [Range(0f, 1f)] [SerializeField] private float hitFlashPeakAlpha = 0.92f;
+
     [Header("Input Threshold")]
     [SerializeField] private float verticalThreshold = 0.1f;
 
@@ -37,6 +59,12 @@ public class PlayerShipVisuals : MonoBehaviour
     private SpriteRenderer hullRenderer;
     private SpriteRenderer engineRenderer;
     private SpriteRenderer engineFxRenderer;
+    private SpriteRenderer shieldRenderer;
+    private SpriteRenderer hullFlashRenderer;
+    private SpriteRenderer shieldFlashRenderer;
+    private Material whiteFlashMaterial;
+    private Sprite lastActiveShieldSprite;
+    private CircleCollider2D shieldCollider;
 
     private Vector3 baseVisualScale = Vector3.one;
     private float currentRoll;
@@ -73,11 +101,62 @@ public class PlayerShipVisuals : MonoBehaviour
 
         engineRenderer = GetOrCreateLayer("Engine", baseOrder - 1, sharedMat);
         engineFxRenderer = GetOrCreateLayer("EngineFX", baseOrder - 2, sharedMat);
+        shieldRenderer = GetOrCreateLayer("ShieldOverlay", baseOrder + 2, sharedMat);
+        if (shieldRenderer != null)
+        {
+            shieldRenderer.enabled = false;
+            shieldCollider = shieldRenderer.GetComponent<CircleCollider2D>();
+            if (shieldCollider == null)
+            {
+                shieldCollider = shieldRenderer.gameObject.AddComponent<CircleCollider2D>();
+            }
+            shieldCollider.isTrigger = true;
+            shieldCollider.enabled = false;
+
+            PlayerShieldHitbox shieldHitbox = shieldRenderer.GetComponent<PlayerShieldHitbox>();
+            if (shieldHitbox == null)
+            {
+                shieldHitbox = shieldRenderer.gameObject.AddComponent<PlayerShieldHitbox>();
+            }
+            shieldHitbox.Bind(playerScript);
+        }
+
+        Shader flashShader = Shader.Find("GUI/Text Shader");
+        if (flashShader != null)
+        {
+            whiteFlashMaterial = new Material(flashShader);
+        }
+
+        hullFlashRenderer = CreateFlashOverlay("HullFlashOverlay", visualRoot, hullRenderer, baseOrder + 1);
+        if (shieldRenderer != null)
+        {
+            shieldFlashRenderer = CreateFlashOverlay("ShieldFlashOverlay", shieldRenderer.transform, shieldRenderer, baseOrder + 3);
+        }
     }
 
-    /// <summary>Subscribes to timeline changes when enabled.</summary>
+    /// <summary>Cleans up the runtime white-flash material when destroyed.</summary>
+    private void OnDestroy()
+    {
+        if (whiteFlashMaterial != null)
+        {
+            Destroy(whiteFlashMaterial);
+        }
+    }
+
+    /// <summary>Subscribes to timeline, Jets, and Shield changes when enabled.</summary>
     private void OnEnable()
     {
+        if (playerScript != null)
+        {
+            playerScript.OnJetsLevelChanged += ApplyJetsFlameTint;
+            playerScript.OnGearChanged += RefreshShieldVisual;
+            playerScript.OnShieldChanged += HandleShieldChanged;
+            playerScript.OnShieldDamaged += FlashShieldWhite;
+            playerScript.OnPlayerDamaged += FlashHullWhite;
+            ApplyJetsFlameTint(playerScript.JetsLevel);
+            RefreshShieldVisual();
+        }
+
         if (LevelManager.Instance != null)
         {
             Subscribe();
@@ -95,16 +174,187 @@ public class PlayerShipVisuals : MonoBehaviour
         {
             Subscribe();
         }
+        RefreshShieldVisual();
     }
 
-    /// <summary>Unsubscribes from timeline changes when disabled.</summary>
+    /// <summary>Unsubscribes from timeline, Jets, and Shield changes when disabled.</summary>
     private void OnDisable()
     {
+        if (playerScript != null)
+        {
+            playerScript.OnJetsLevelChanged -= ApplyJetsFlameTint;
+            playerScript.OnGearChanged -= RefreshShieldVisual;
+            playerScript.OnShieldChanged -= HandleShieldChanged;
+            playerScript.OnShieldDamaged -= FlashShieldWhite;
+            playerScript.OnPlayerDamaged -= FlashHullWhite;
+        }
+
         if (subscribed && LevelManager.Instance != null)
         {
             LevelManager.Instance.OnTimelineChanged -= HandleTimelineChanged;
             subscribed = false;
         }
+    }
+
+    /// <summary>Refreshes the in-world shield overlay whenever shield HP changes.</summary>
+    private void HandleShieldChanged(int current, int max)
+    {
+        RefreshShieldVisual();
+    }
+
+    /// <summary>Renders the Lv1/Lv2 front shield, Lv3 centered round shield, or Lv4 gold outline + gold hull overlay.</summary>
+    private void RefreshShieldVisual()
+    {
+        int level = (playerScript != null && playerScript.CurrentShield > 0) ? playerScript.ShieldLevel : 0;
+
+        if (hullRenderer != null)
+        {
+            Color hullColor = level >= 4 ? maxShieldGoldHullTint : Color.white;
+            hullColor.a = hullRenderer.color.a;
+            hullRenderer.color = hullColor;
+        }
+
+        if (shieldRenderer == null)
+        {
+            return;
+        }
+
+        if (level <= 0)
+        {
+            shieldRenderer.enabled = false;
+            if (shieldCollider != null)
+            {
+                shieldCollider.enabled = false;
+            }
+            return;
+        }
+
+        Sprite targetSprite = level switch
+        {
+            1 => shieldLv1Sprite,
+            2 => shieldLv2Sprite,
+            3 => shieldLv3Sprite,
+            _ => shieldLv4Sprite
+        };
+
+        shieldRenderer.enabled = targetSprite != null;
+        if (shieldCollider != null)
+        {
+            shieldCollider.enabled = true;
+            shieldCollider.radius = level <= 2 ? 0.28f : 0.52f;
+        }
+
+        if (targetSprite == null)
+        {
+            return;
+        }
+
+        shieldRenderer.sprite = targetSprite;
+        lastActiveShieldSprite = targetSprite;
+        if (level <= 2)
+        {
+            // Lv1 (green) and Lv2 (blue) sit in front of the player's nose
+            shieldRenderer.transform.localPosition = new Vector3(frontShieldOffset.x, frontShieldOffset.y, 0f);
+            shieldRenderer.transform.localScale = Vector3.one * frontShieldScale;
+        }
+        else if (level == 3)
+        {
+            // Lv3 (round shield) centers over the whole player
+            shieldRenderer.transform.localPosition = Vector3.zero;
+            shieldRenderer.transform.localScale = Vector3.one * roundShieldScale;
+        }
+        else
+        {
+            // Lv4 (max gold shield) overlays the gold outline centered on the ship
+            shieldRenderer.transform.localPosition = Vector3.zero;
+            shieldRenderer.transform.localScale = Vector3.one * maxShieldScale;
+        }
+    }
+
+    /// <summary>Tints the engine flame renderer for Jets Lv0 (default), Lv1 (blue), or Lv2 (green).</summary>
+    private void ApplyJetsFlameTint(int jetsLevel)
+    {
+        if (engineFxRenderer == null)
+        {
+            return;
+        }
+
+        Color tint = jetsLevel == 2 ? jetsLv2FlameTint : (jetsLevel == 1 ? jetsLv1FlameTint : jetsLv0FlameTint);
+        tint.a = engineFxRenderer.color.a;
+        engineFxRenderer.color = tint;
+    }
+
+    /// <summary>Creates an initially hidden pure-white silhouette SpriteRenderer for hit-flash feedback.</summary>
+    private SpriteRenderer CreateFlashOverlay(string objName, Transform parent, SpriteRenderer referenceRenderer, int sortingOrder)
+    {
+        GameObject go = new GameObject(objName);
+        go.transform.SetParent(parent, false);
+        go.transform.localPosition = Vector3.zero;
+        go.transform.localRotation = Quaternion.identity;
+        go.transform.localScale = Vector3.one;
+
+        SpriteRenderer sr = go.AddComponent<SpriteRenderer>();
+        if (referenceRenderer != null)
+        {
+            sr.sortingLayerID = referenceRenderer.sortingLayerID;
+        }
+        sr.sortingOrder = sortingOrder;
+        if (whiteFlashMaterial != null)
+        {
+            sr.sharedMaterial = whiteFlashMaterial;
+        }
+        sr.color = new Color(1f, 1f, 1f, 0f);
+        sr.enabled = false;
+        return sr;
+    }
+
+    /// <summary>Flashes the player's hull sprite pure white on taking HP damage.</summary>
+    private void FlashHullWhite()
+    {
+        if (hullFlashRenderer == null || hullRenderer == null || hullRenderer.sprite == null)
+        {
+            return;
+        }
+
+        PlaySpriteWhiteFlash(hullFlashRenderer, hullRenderer.sprite);
+    }
+
+    /// <summary>Flashes the active in-world shield sprite pure white on taking shield damage.</summary>
+    private void FlashShieldWhite()
+    {
+        if (shieldFlashRenderer == null)
+        {
+            return;
+        }
+
+        Sprite target = (shieldRenderer != null && shieldRenderer.sprite != null)
+            ? shieldRenderer.sprite
+            : lastActiveShieldSprite;
+
+        if (target != null)
+        {
+            PlaySpriteWhiteFlash(shieldFlashRenderer, target);
+        }
+    }
+
+    /// <summary>Tweens a white silhouette overlay from peak alpha down to 0 via DOTween.</summary>
+    private void PlaySpriteWhiteFlash(SpriteRenderer flashSr, Sprite sprite)
+    {
+        flashSr.DOKill();
+        flashSr.sprite = sprite;
+        flashSr.color = new Color(1f, 1f, 1f, hitFlashPeakAlpha);
+        flashSr.enabled = true;
+
+        flashSr.DOFade(0f, hitFlashDuration)
+            .SetEase(Ease.OutQuad)
+            .SetLink(flashSr.gameObject)
+            .OnComplete(() =>
+            {
+                if (flashSr != null)
+                {
+                    flashSr.enabled = false;
+                }
+            });
     }
 
     /// <summary>Updates left/right banking roll and engine thrust animation from movement input.</summary>
@@ -142,6 +392,10 @@ public class PlayerShipVisuals : MonoBehaviour
             sr = layerObj.AddComponent<SpriteRenderer>();
         }
 
+        if (hullRenderer != null)
+        {
+            sr.sortingLayerID = hullRenderer.sortingLayerID;
+        }
         sr.sortingOrder = sortingOrder;
         if (material != null)
         {

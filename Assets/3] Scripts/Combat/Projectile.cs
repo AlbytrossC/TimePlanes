@@ -7,6 +7,8 @@ public class Projectile : MonoBehaviour
     [SerializeField] private int damage = 1;
     [SerializeField] private Vector2 direction = Vector2.up;
 
+    public int Damage => damage;
+
     private bool hasHit;
 
     /// <summary>Sets the bullet's direction, speed, and damage at spawn.</summary>
