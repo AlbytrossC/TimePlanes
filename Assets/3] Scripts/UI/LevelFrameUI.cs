@@ -1,7 +1,7 @@
 using UnityEngine;
 using UnityEngine.UI;
 
-// Pins the left/right HUD panels and pause strip to the level area edges and swaps their colour per timeline
+// Pins the solid-black left/right HUD backdrops and pause strip to the exact play area edges
 public class LevelFrameUI : MonoBehaviour
 {
     [Header("Panels")]
@@ -9,18 +9,10 @@ public class LevelFrameUI : MonoBehaviour
     [SerializeField] private RectTransform rightPanel;
     [SerializeField] private RectTransform stripPanel;
 
-    [Header("Side Panel Colours")]
-    [SerializeField] private Color pastColor = new Color(0.06f, 0.16f, 0.08f, 1f);
-    [SerializeField] private Color futureColor = new Color(0.05f, 0.09f, 0.20f, 1f);
-
     [Header("References")]
     [SerializeField] private Camera viewCamera;
 
-    private Image leftImage;
-    private Image rightImage;
-    private bool subscribed;
-
-    /// <summary>Finds the side panels if unassigned and caches their Image components.</summary>
+    /// <summary>Auto-wires the left and right panels if unassigned.</summary>
     private void Awake()
     {
         if (leftPanel == null)
@@ -31,74 +23,14 @@ public class LevelFrameUI : MonoBehaviour
         {
             rightPanel = transform.Find("Right Black Box") as RectTransform;
         }
-
-        if (leftPanel != null)
-        {
-            leftImage = leftPanel.GetComponent<Image>();
-        }
-        if (rightPanel != null)
-        {
-            rightImage = rightPanel.GetComponent<Image>();
-        }
     }
 
-    /// <summary>Subscribes to timeline changes when enabled.</summary>
-    private void OnEnable()
-    {
-        if (LevelManager.Instance != null)
-        {
-            Subscribe();
-        }
-    }
-
-    /// <summary>Finds the camera and ensures timeline subscription is hooked up.</summary>
+    /// <summary>Finds the camera if unassigned.</summary>
     private void Start()
     {
         if (viewCamera == null)
         {
             viewCamera = Camera.main;
-        }
-        if (!subscribed && LevelManager.Instance != null)
-        {
-            Subscribe();
-        }
-    }
-
-    /// <summary>Unsubscribes from timeline changes when disabled.</summary>
-    private void OnDisable()
-    {
-        if (subscribed && LevelManager.Instance != null)
-        {
-            LevelManager.Instance.OnTimelineChanged -= HandleTimelineChanged;
-            subscribed = false;
-        }
-    }
-
-    /// <summary>Hooks into LevelManager and applies the starting timeline colour.</summary>
-    private void Subscribe()
-    {
-        LevelManager.Instance.OnTimelineChanged += HandleTimelineChanged;
-        subscribed = true;
-        ApplyTimelineColor(LevelManager.Instance.CurrentTimeline);
-    }
-
-    /// <summary>Called when the active timeline swaps.</summary>
-    private void HandleTimelineChanged(Timeline newTimeline, Timeline previousTimeline)
-    {
-        ApplyTimelineColor(newTimeline);
-    }
-
-    /// <summary>Sets both side panels to the Past or Future background colour.</summary>
-    private void ApplyTimelineColor(Timeline timeline)
-    {
-        Color targetColor = timeline == Timeline.Past ? pastColor : futureColor;
-        if (leftImage != null)
-        {
-            leftImage.color = targetColor;
-        }
-        if (rightImage != null)
-        {
-            rightImage.color = targetColor;
         }
     }
 

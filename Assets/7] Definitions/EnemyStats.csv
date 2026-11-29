@@ -1,0 +1,9 @@
+EnemyId,DisplayName,ScoreValue,ExistsInPast,ExistsInFuture,AlternatePrefab,PastHP,PastShield,PastMoveSpeed,PastBulletPrefab,PastFireRate,PastBulletSpeed,PastBulletDamage,PastFirePattern,PastBurstCount,FutureHP,FutureShield,FutureMoveSpeed,FutureBulletPrefab,FutureFireRate,FutureBulletSpeed,FutureBulletDamage,FutureFirePattern,FutureBurstCount
+Enemy_WWII_Plane,WWII Plane,100,true,false,,1,0,2.3,Bullet_0,0.55,3.0,10,Aimed,1,0,0,0,,0,0,0,Aimed,1
+Enemy_Training_Drone,Training Drone,100,false,true,Bullet_2,0,0,0,,0,0,0,Aimed,1,1,0,2.4,Bullet_2,0.50,3.1,10,Aimed,1
+Enemy_APE_Drone,A.P.E. Drone,150,false,true,Bullet_2,0,0,0,,0,0,0,Aimed,1,1,0,2.6,Bullet_2,0.65,3.3,12,Aimed,1
+Enemy_APE_Pilot,A.P.E. Pilot,200,true,true,,2,0,2.2,Bullet_0,0.60,3.1,12,Aimed,1,2,1,2.4,Bullet_3,0.70,3.4,15,Aimed,2
+Enemy_APE_Enforcer,A.P.E. Enforcer,350,true,true,,4,0,1.9,Bullet_3,0.50,2.9,15,Spread3,1,4,2,2.1,Bullet_3,0.60,3.2,18,Spread3,1
+Enemy_APE_Bomber,A.P.E. Bomber,500,true,true,,6,0,1.6,Bullet_4,0.40,2.6,25,StraightDown,2,6,3,1.8,Bullet_3,0.45,2.9,25,Spread3,1
+Enemy_ACE_Pilot,A.C.E. Pilot,300,true,true,,3,0,2.5,Bullet_0,0.70,3.3,15,Aimed,2,3,2,2.7,Bullet_3,0.80,3.6,18,Aimed,2
+Enemy_ACE_Enforcer,A.C.E. Enforcer,600,true,true,,6,0,2.0,Bullet_3,0.55,3.0,20,Spread3,1,6,4,2.2,Bullet_3,0.65,3.4,22,Spread3,2

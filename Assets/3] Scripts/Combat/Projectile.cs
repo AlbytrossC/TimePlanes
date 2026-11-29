@@ -46,7 +46,7 @@ public class Projectile : MonoBehaviour
         }
 
         EnemyScript enemy = other.GetComponentInParent<EnemyScript>();
-        if (enemy != null)
+        if (enemy != null && !enemy.IsInAlternateForm)
         {
             hasHit = true;
             enemy.TakeDamage(damage);

@@ -12,12 +12,34 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 003ef9c5f876a3b7ea989bc8289fc9c1, type: 3}
   m_Name: Enemy_ACE_Enforcer
   m_EditorClassIdentifier: Assembly-CSharp::EnemyDefinition
-  maxHP: 4
-  moveSpeed: 1.2
-  scoreValue: 400
+  displayName: A.C.E. Enforcer
+  maxHP: 6
+  moveSpeed: 2.2
+  scoreValue: 600
   pastSprite: {fileID: 21300000, guid: 022ca327e8884b5c8cdb1c0155004e66, type: 3}
   futureSprite: {fileID: 21300000, guid: 8ef075c1c33741508275f7847c8cfc24, type: 3}
   leaderPastSprite: {fileID: 0}
   leaderFutureSprite: {fileID: 0}
   existsInPast: 1
   existsInFuture: 1
+  alternateTimelinePrefab: {fileID: 0}
+  pastStats:
+    maxHP: 6
+    maxShield: 0
+    moveSpeed: 2.0
+    bulletPrefab: {fileID: 1000000000000000001, guid: 3997b08aaf4e48269175da032239c8cf, type: 3}
+    fireRate: 0.55
+    bulletSpeed: 3.0
+    bulletDamage: 20
+    firePattern: 2
+    burstCount: 1
+  futureStats:
+    maxHP: 6
+    maxShield: 4
+    moveSpeed: 2.2
+    bulletPrefab: {fileID: 1000000000000000001, guid: 3997b08aaf4e48269175da032239c8cf, type: 3}
+    fireRate: 0.65
+    bulletSpeed: 3.4
+    bulletDamage: 22
+    firePattern: 2
+    burstCount: 2

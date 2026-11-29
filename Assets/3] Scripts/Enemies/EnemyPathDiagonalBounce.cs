@@ -38,7 +38,7 @@ public class EnemyPathDiagonalBounce : MonoBehaviour, ISpeedModifiable
         if (resolvedSpeed <= 0f)
         {
             EnemyScript enemy = GetComponent<EnemyScript>();
-            resolvedSpeed = (enemy != null && enemy.Definition != null) ? enemy.Definition.moveSpeed : 2f;
+            resolvedSpeed = enemy != null ? enemy.GetCurrentMoveSpeed() : 3.2f;
         }
         resolvedSpeed *= speedMultiplier;
 

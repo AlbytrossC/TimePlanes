@@ -5,8 +5,13 @@ using UnityEngine.InputSystem;
 public class PlayerScript : MonoBehaviour
 {
     #region Inspector Settings
-    [Header("Health")]
+    [Header("Health, Shield & Fuel")]
     [SerializeField] private int maxHP = 100;
+    [SerializeField] private int maxShield = 100;
+    [SerializeField] private int startingShield = 100;
+    [SerializeField] private int maxFuel = 100;
+    [SerializeField] private int startingFuel = 0;
+    [SerializeField] private int startingLives = 3;
     [SerializeField] private int collisionDamage = 25;
 
     [Header("Ghost Mode (Invulnerability)")]
@@ -47,8 +52,18 @@ public class PlayerScript : MonoBehaviour
     #region Runtime State
     public int MaxHP => maxHP;
     public int CurrentHP { get; private set; }
+    public int MaxShield => maxShield;
+    public int CurrentShield { get; private set; }
+    public int MaxFuel => maxFuel;
+    public int CurrentFuel { get; private set; }
+    public int CurrentLives { get; private set; }
     public Vector2 MoveInput { get; private set; }
+    public bool IsGhostMode => ghostTimer > 0f;
+
     public event System.Action<int, int> OnHealthChanged;
+    public event System.Action<int, int> OnShieldChanged;
+    public event System.Action<int, int> OnFuelChanged;
+    public event System.Action<int> OnLivesChanged;
 
     private InputAction moveAction;
     private InputAction primaryAction;
@@ -60,15 +75,16 @@ public class PlayerScript : MonoBehaviour
     private float flickerTimer;
     private bool flickerVisible;
     private float fireCooldown;
-
-    private bool IsGhostMode => ghostTimer > 0f;
     #endregion
 
     #region Lifecycle & Input Setup
-    /// <summary>Initialises health, caches references, and binds keyboard/gamepad inputs.</summary>
+    /// <summary>Initialises health, shield, fuel, lives, caches references, and binds keyboard/gamepad inputs.</summary>
     private void Awake()
     {
         CurrentHP = maxHP;
+        CurrentShield = Mathf.Clamp(startingShield, 0, maxShield);
+        CurrentFuel = Mathf.Clamp(startingFuel, 0, maxFuel);
+        CurrentLives = Mathf.Max(0, startingLives);
 
         if (sprite == null)
         {
@@ -292,8 +308,8 @@ public class PlayerScript : MonoBehaviour
     }
     #endregion
 
-    #region Health & Ghost Mode
-    /// <summary>Applies damage to the player and triggers ghost mode or death.</summary>
+    #region Health, Shield, Fuel & Ghost Mode
+    /// <summary>Applies damage (shield absorbs first, remainder hits HP) and triggers ghost mode or death.</summary>
     public void TakeDamage(int damage)
     {
         if (IsGhostMode || damage <= 0 || CurrentHP <= 0)
@@ -301,9 +317,22 @@ public class PlayerScript : MonoBehaviour
             return;
         }
 
-        CurrentHP = Mathf.Max(0, CurrentHP - damage);
-        OnHealthChanged?.Invoke(CurrentHP, maxHP);
-        Debug.Log("Player took " + damage + " damage. HP: " + CurrentHP + "/" + maxHP);
+        int remaining = damage;
+        if (CurrentShield > 0)
+        {
+            int absorbed = Mathf.Min(CurrentShield, remaining);
+            CurrentShield -= absorbed;
+            remaining -= absorbed;
+            OnShieldChanged?.Invoke(CurrentShield, maxShield);
+        }
+
+        if (remaining > 0)
+        {
+            CurrentHP = Mathf.Max(0, CurrentHP - remaining);
+            OnHealthChanged?.Invoke(CurrentHP, maxHP);
+        }
+
+        Debug.Log($"Player took {damage} damage. SHLD: {CurrentShield}/{maxShield}, HP: {CurrentHP}/{maxHP}");
 
         if (CurrentHP <= 0)
         {
@@ -313,6 +342,39 @@ public class PlayerScript : MonoBehaviour
         {
             EnterGhostMode();
         }
+    }
+
+    /// <summary>Restores player HP by any integer amount (clamped to maxHP).</summary>
+    public void Heal(int amount)
+    {
+        if (amount == 0) return;
+        CurrentHP = Mathf.Clamp(CurrentHP + amount, 0, maxHP);
+        OnHealthChanged?.Invoke(CurrentHP, maxHP);
+    }
+
+    /// <summary>Adjusts player Shield by any integer amount (clamped to 0..maxShield).</summary>
+    public void AddShield(int amount)
+    {
+        if (amount == 0) return;
+        CurrentShield = Mathf.Clamp(CurrentShield + amount, 0, maxShield);
+        OnShieldChanged?.Invoke(CurrentShield, maxShield);
+    }
+
+    /// <summary>Adjusts player Fuel by any integer amount (clamped to 0..maxFuel).</summary>
+    public void AddFuel(int amount)
+    {
+        if (amount == 0) return;
+        CurrentFuel = Mathf.Clamp(CurrentFuel + amount, 0, maxFuel);
+        OnFuelChanged?.Invoke(CurrentFuel, maxFuel);
+    }
+
+    /// <summary>Consumes fuel by the given amount if available, returning true on success.</summary>
+    public bool ConsumeFuel(int amount)
+    {
+        if (amount <= 0 || CurrentFuel < amount) return false;
+        CurrentFuel -= amount;
+        OnFuelChanged?.Invoke(CurrentFuel, maxFuel);
+        return true;
     }
 
     /// <summary>Starts the post-hit invulnerability timer and sprite flicker.</summary>
@@ -391,7 +453,21 @@ public class PlayerScript : MonoBehaviour
         if (enemy != null)
         {
             TakeDamage(collisionDamage);
-            enemy.TakeDamage(collisionDamage);
+            if (!enemy.IsInAlternateForm)
+            {
+                enemy.TakeDamage(collisionDamage);
+            }
+            return;
+        }
+
+        if (other.GetComponentInParent<EnemyProjectile>() != null)
+        {
+            return;
+        }
+
+        if (other.GetComponentInParent<TimelineAnimatedSprite>() != null)
+        {
+            TakeDamage(collisionDamage);
         }
     }
     #endregion

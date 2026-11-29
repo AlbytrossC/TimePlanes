@@ -12,6 +12,11 @@ public class KillsPanelUI : MonoBehaviour
     [Header("All Enemy Types (Editor Preview Order)")]
     [SerializeField] private EnemyDefinition[] enemyTypes;
 
+    [Header("Tile Outline (MegaMan Style)")]
+    [SerializeField] private Sprite tileOutlineSprite;
+    [SerializeField] private Color pastOutlineColor = new Color(0.961f, 0.725f, 0.259f, 1f);
+    [SerializeField] private Color futureOutlineColor = new Color(0.220f, 0.741f, 0.973f, 1f);
+
     [Header("Grid Containers (Optional Auto-Find)")]
     [SerializeField] private Transform kiaGrid;
     [SerializeField] private Transform miaGrid;
@@ -20,6 +25,8 @@ public class KillsPanelUI : MonoBehaviour
     private readonly Dictionary<EnemyDefinition, TMP_Text> miaLabels = new Dictionary<EnemyDefinition, TMP_Text>();
     private readonly Dictionary<EnemyDefinition, int> kiaCounts = new Dictionary<EnemyDefinition, int>();
     private readonly Dictionary<EnemyDefinition, int> miaCounts = new Dictionary<EnemyDefinition, int>();
+    private readonly List<Image> tileOutlines = new List<Image>();
+    private bool subscribed;
 
 #if UNITY_EDITOR
     private bool editorRebuildQueued;
@@ -42,6 +49,10 @@ public class KillsPanelUI : MonoBehaviour
         if (Application.isPlaying)
         {
             RebuildGrids(GetStageEnemyTypes());
+            if (!subscribed && LevelManager.Instance != null)
+            {
+                Subscribe();
+            }
         }
         else
         {
@@ -49,13 +60,57 @@ public class KillsPanelUI : MonoBehaviour
         }
     }
 
-    /// <summary>Refreshes the Edit Mode preview whenever enabled in the Editor.</summary>
+    /// <summary>Refreshes the Edit Mode preview or subscribes to timeline swaps in Play Mode.</summary>
     private void OnEnable()
     {
         FindGrids();
-        if (!Application.isPlaying)
+        if (Application.isPlaying)
+        {
+            if (LevelManager.Instance != null)
+            {
+                Subscribe();
+            }
+        }
+        else
         {
             QueueEditorRebuild();
+        }
+    }
+
+    /// <summary>Unsubscribes from timeline swaps when disabled.</summary>
+    private void OnDisable()
+    {
+        if (subscribed && LevelManager.Instance != null)
+        {
+            LevelManager.Instance.OnTimelineChanged -= HandleTimelineChanged;
+            subscribed = false;
+        }
+    }
+
+    /// <summary>Hooks into LevelManager and tints all tile outlines for the active timeline.</summary>
+    private void Subscribe()
+    {
+        LevelManager.Instance.OnTimelineChanged += HandleTimelineChanged;
+        subscribed = true;
+        ApplyOutlineColor(LevelManager.Instance.CurrentTimeline);
+    }
+
+    /// <summary>Called when the level swaps between Past and Future.</summary>
+    private void HandleTimelineChanged(Timeline newTimeline, Timeline previousTimeline)
+    {
+        ApplyOutlineColor(newTimeline);
+    }
+
+    /// <summary>Updates the colour of every tile's round outline for the given timeline.</summary>
+    private void ApplyOutlineColor(Timeline timeline)
+    {
+        Color target = timeline == Timeline.Past ? pastOutlineColor : futureOutlineColor;
+        for (int i = 0; i < tileOutlines.Count; i++)
+        {
+            if (tileOutlines[i] != null)
+            {
+                tileOutlines[i].color = target;
+            }
         }
     }
 
@@ -78,16 +133,29 @@ public class KillsPanelUI : MonoBehaviour
         RebuildGrids(GetAllConfiguredEnemyTypes());
     }
 
+    public int TotalKills { get; private set; }
+    public int TotalMissed { get; private set; }
+    public int TotalScore { get; private set; }
+    public event System.Action OnStatsChanged;
+
     /// <summary>Increments the K.I.A. counter when an enemy is killed on-screen.</summary>
     public void RecordKill(EnemyDefinition definition)
     {
+        TotalKills++;
+        if (definition != null)
+        {
+            TotalScore += definition.scoreValue;
+        }
         IncrementCounter(definition, kiaCounts, kiaLabels);
+        OnStatsChanged?.Invoke();
     }
 
     /// <summary>Increments the M.I.A. counter when an enemy escapes off-screen.</summary>
     public void RecordMiss(EnemyDefinition definition)
     {
+        TotalMissed++;
         IncrementCounter(definition, miaCounts, miaLabels);
+        OnStatsChanged?.Invoke();
     }
 
     /// <summary>Auto-finds the K.I.A. and M.I.A. grid containers if not assigned.</summary>
@@ -194,9 +262,15 @@ public class KillsPanelUI : MonoBehaviour
         miaLabels.Clear();
         kiaCounts.Clear();
         miaCounts.Clear();
+        tileOutlines.Clear();
 
         PopulateGrid(kiaGrid, definitions, kiaLabels, kiaCounts);
         PopulateGrid(miaGrid, definitions, miaLabels, miaCounts);
+
+        Timeline active = (Application.isPlaying && LevelManager.Instance != null)
+            ? LevelManager.Instance.CurrentTimeline
+            : Timeline.Future;
+        ApplyOutlineColor(active);
     }
 
     /// <summary>Reuses or clones grid tiles inside a grid container to match the target enemy definitions.</summary>
@@ -243,6 +317,7 @@ public class KillsPanelUI : MonoBehaviour
             tile.name = "Tile_" + def.name;
             tile.SetActive(true);
 
+            ApplyTileOutline(tile);
             ApplyTileIcon(tile.transform, def);
 
             TMP_Text label = tile.GetComponentInChildren<TMP_Text>(true);
@@ -255,6 +330,26 @@ public class KillsPanelUI : MonoBehaviour
         }
     }
 
+    /// <summary>Applies the open round corner-bracket outline sprite to a tile's background Image.</summary>
+    private void ApplyTileOutline(GameObject tile)
+    {
+        if (tileOutlineSprite == null || tile == null)
+        {
+            return;
+        }
+
+        Image bg = tile.GetComponent<Image>();
+        if (bg == null)
+        {
+            return;
+        }
+
+        bg.sprite = tileOutlineSprite;
+        bg.type = Image.Type.Simple;
+        bg.preserveAspect = true;
+        tileOutlines.Add(bg);
+    }
+
     /// <summary>Displays a left-Past / right-Future split icon, or the full sprite for single-timeline enemies.</summary>
     private static void ApplyTileIcon(Transform tileRoot, EnemyDefinition def)
     {
@@ -262,6 +357,17 @@ public class KillsPanelUI : MonoBehaviour
         if (iconTransform == null)
         {
             return;
+        }
+
+        // Keep icon upright and inset neatly inside the open corner brackets
+        iconTransform.localRotation = Quaternion.identity;
+        RectTransform iconRect = iconTransform as RectTransform;
+        if (iconRect != null)
+        {
+            iconRect.anchorMin = new Vector2(0.16f, 0.16f);
+            iconRect.anchorMax = new Vector2(0.84f, 0.84f);
+            iconRect.offsetMin = Vector2.zero;
+            iconRect.offsetMax = Vector2.zero;
         }
 
         // Clean any previously generated half-icon children before re-applying

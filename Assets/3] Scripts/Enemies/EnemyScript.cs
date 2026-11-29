@@ -5,21 +5,33 @@ public class EnemyScript : MonoBehaviour
 {
     [SerializeField] private EnemyDefinition definition;
     [SerializeField] private GameObject explosionPrefab;
+    [SerializeField] private GameObject alternateTimelinePrefab;
 
     private int currentHP;
     private GameObject spriteObj;
     private GameObject hitboxObj;
+    private GameObject alternateInstance;
     private bool subscribed;
     private bool isDead;
 
     public EnemyDefinition Definition => definition;
     public int CurrentHP => currentHP;
     public bool IsDead => isDead;
+    public bool IsInAlternateForm { get; private set; }
 
-    /// <summary>Sets starting HP and finds the Sprite and Hitbox child objects.</summary>
+    /// <summary>Sets starting HP, finds Sprite/Hitbox children, and ensures an EnemyShooter is attached.</summary>
     private void Awake()
     {
-        currentHP = definition != null ? definition.maxHP : 1;
+        if (definition != null)
+        {
+            Timeline startTimeline = LevelManager.Instance != null ? LevelManager.Instance.CurrentTimeline : Timeline.Future;
+            EnemyTimelineStats stats = definition.GetStats(startTimeline);
+            currentHP = stats.maxHP > 0 ? stats.maxHP : Mathf.Max(1, definition.maxHP);
+        }
+        else
+        {
+            currentHP = 1;
+        }
 
         Transform spriteTransform = transform.Find("Sprite");
         Transform hitboxTransform = transform.Find("Hitbox");
@@ -31,6 +43,24 @@ public class EnemyScript : MonoBehaviour
         {
             hitboxObj = hitboxTransform.gameObject;
         }
+
+        if (GetComponent<EnemyShooter>() == null)
+        {
+            gameObject.AddComponent<EnemyShooter>();
+        }
+    }
+
+    /// <summary>Returns the enemy's move speed for the current timeline (falling back to Definition.moveSpeed).</summary>
+    public float GetCurrentMoveSpeed()
+    {
+        if (definition == null)
+        {
+            return 3.2f;
+        }
+
+        Timeline timeline = LevelManager.Instance != null ? LevelManager.Instance.CurrentTimeline : Timeline.Future;
+        EnemyTimelineStats stats = definition.GetStats(timeline);
+        return stats.moveSpeed > 0f ? stats.moveSpeed : definition.moveSpeed;
     }
 
     /// <summary>Subscribes to timeline swaps when enabled.</summary>
@@ -75,7 +105,7 @@ public class EnemyScript : MonoBehaviour
         ApplyTimeline(newTimeline);
     }
 
-    /// <summary>Toggles the enemy's sprite and hitbox based on whether it exists in this timeline.</summary>
+    /// <summary>Toggles the enemy's sprite/hitbox or swaps to its alternate-timeline prefab (e.g. Bullet_2) per timeline.</summary>
     private void ApplyTimeline(Timeline timeline)
     {
         if (definition == null)
@@ -91,6 +121,38 @@ public class EnemyScript : MonoBehaviour
         if (hitboxObj != null)
         {
             hitboxObj.SetActive(exists);
+        }
+
+        GameObject altPrefab = alternateTimelinePrefab != null ? alternateTimelinePrefab : definition.alternateTimelinePrefab;
+        bool useAlternate = !exists && altPrefab != null;
+        IsInAlternateForm = useAlternate;
+
+        if (useAlternate)
+        {
+            if (alternateInstance == null)
+            {
+                alternateInstance = Instantiate(altPrefab, transform);
+                alternateInstance.transform.localPosition = Vector3.zero;
+                alternateInstance.transform.localRotation = Quaternion.identity;
+
+                // Parent enemy already handles off-screen cleanup
+                DestroyWhenOffscreen offscreen = alternateInstance.GetComponent<DestroyWhenOffscreen>();
+                if (offscreen != null)
+                {
+                    offscreen.enabled = false;
+                }
+
+                TimelineAnimatedSprite anim = alternateInstance.GetComponentInChildren<TimelineAnimatedSprite>();
+                if (anim != null)
+                {
+                    anim.SetAlwaysVisible(true);
+                }
+            }
+            alternateInstance.SetActive(true);
+        }
+        else if (alternateInstance != null)
+        {
+            alternateInstance.SetActive(false);
         }
     }
 

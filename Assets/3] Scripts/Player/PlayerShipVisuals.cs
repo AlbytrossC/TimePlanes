@@ -26,8 +26,7 @@ public class PlayerShipVisuals : MonoBehaviour
     [SerializeField] private float futureFramesPerSecond = 12f;
 
     [Header("Banking / Roll")]
-    [Range(0f, 0.5f)] [SerializeField] private float rollSquash = 0.24f;
-    [Range(0f, 30f)] [SerializeField] private float maxRollAngle = 8f;
+    [Range(0f, 0.5f)] [SerializeField] private float rollSquash = 0.28f;
     [SerializeField] private float rollSpeed = 10f;
 
     [Header("Input Threshold")]
@@ -193,7 +192,7 @@ public class PlayerShipVisuals : MonoBehaviour
 
         float squash = 1f - Mathf.Abs(currentRoll) * rollSquash;
         visualRoot.localScale = new Vector3(baseVisualScale.x * squash, baseVisualScale.y, baseVisualScale.z);
-        visualRoot.localRotation = Quaternion.Euler(0f, 0f, -currentRoll * maxRollAngle);
+        visualRoot.localRotation = Quaternion.identity;
     }
 
     /// <summary>Selects Boost (moving up), Off (moving down), or Idle (neutral vertical) thrust state.</summary>

@@ -20,7 +20,16 @@ public class TimelineAnimatedSprite : MonoBehaviour
     private int currentFrame;
     private float timer;
     private bool isVisibleInTimeline = true;
+    private bool alwaysVisible;
     private bool subscribed;
+
+    /// <summary>Forces this animated sprite to stay visible and animate in all timelines (e.g. when used as a substitute).</summary>
+    public void SetAlwaysVisible(bool value)
+    {
+        alwaysVisible = value;
+        Timeline current = LevelManager.Instance != null ? LevelManager.Instance.CurrentTimeline : Timeline.Future;
+        ApplyTimeline(current);
+    }
 
     /// <summary>Caches the SpriteRenderer and Collider2D on this object or its children.</summary>
     private void Awake()
@@ -97,9 +106,15 @@ public class TimelineAnimatedSprite : MonoBehaviour
     private void ApplyTimeline(Timeline timeline)
     {
         bool isPast = timeline == Timeline.Past;
-        isVisibleInTimeline = isPast ? existsInPast : existsInFuture;
+        isVisibleInTimeline = alwaysVisible || (isPast ? existsInPast : existsInFuture);
         activeFrames = isPast ? pastFrames : futureFrames;
         activeFramesPerSecond = isPast ? pastFramesPerSecond : futureFramesPerSecond;
+
+        if (alwaysVisible && (activeFrames == null || activeFrames.Length == 0))
+        {
+            activeFrames = (futureFrames != null && futureFrames.Length > 0) ? futureFrames : pastFrames;
+            activeFramesPerSecond = (futureFrames != null && futureFrames.Length > 0) ? futureFramesPerSecond : pastFramesPerSecond;
+        }
 
         if (spriteRenderer != null)
         {
