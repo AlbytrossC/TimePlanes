@@ -10,9 +10,11 @@ public class EnemyScript : MonoBehaviour
     private GameObject spriteObj;
     private GameObject hitboxObj;
     private bool subscribed;
+    private bool isDead;
 
     public EnemyDefinition Definition => definition;
     public int CurrentHP => currentHP;
+    public bool IsDead => isDead;
 
     /// <summary>Sets starting HP and finds the Sprite and Hitbox child objects.</summary>
     private void Awake()
@@ -95,6 +97,11 @@ public class EnemyScript : MonoBehaviour
     /// <summary>Reduces the enemy's HP and triggers death if it hits zero.</summary>
     public void TakeDamage(int damage)
     {
+        if (isDead)
+        {
+            return;
+        }
+
         currentHP -= damage;
         if (currentHP <= 0)
         {
@@ -102,9 +109,20 @@ public class EnemyScript : MonoBehaviour
         }
     }
 
-    /// <summary>Spawns the explosion effect (if assigned) and destroys the enemy.</summary>
+    /// <summary>Spawns the explosion effect (if assigned), records a K.I.A., and destroys the enemy.</summary>
     private void Die()
     {
+        if (isDead)
+        {
+            return;
+        }
+        isDead = true;
+
+        if (KillsPanelUI.Instance != null)
+        {
+            KillsPanelUI.Instance.RecordKill(definition);
+        }
+
         if (explosionPrefab != null)
         {
             Instantiate(explosionPrefab, transform.position, Quaternion.identity);

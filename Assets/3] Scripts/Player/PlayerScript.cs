@@ -47,6 +47,7 @@ public class PlayerScript : MonoBehaviour
     #region Runtime State
     public int MaxHP => maxHP;
     public int CurrentHP { get; private set; }
+    public Vector2 MoveInput { get; private set; }
     public event System.Action<int, int> OnHealthChanged;
 
     private InputAction moveAction;
@@ -149,8 +150,8 @@ public class PlayerScript : MonoBehaviour
     /// <summary>Moves the player based on the current movement input.</summary>
     private void MovePlayer()
     {
-        Vector2 move = moveAction.ReadValue<Vector2>();
-        transform.position += (Vector3)(move * moveSpeed * Time.deltaTime);
+        MoveInput = moveAction.ReadValue<Vector2>();
+        transform.position += (Vector3)(MoveInput * moveSpeed * Time.deltaTime);
     }
 
     /// <summary>Keeps the player sprite inside the visible level strip plus padding.</summary>
@@ -352,16 +353,16 @@ public class PlayerScript : MonoBehaviour
         }
     }
 
-    /// <summary>Sets the alpha transparency of the player's sprite.</summary>
+    /// <summary>Sets the alpha transparency of all player ship sprite layers.</summary>
     private void SetSpriteAlpha(float alpha)
     {
-        if (playerRenderer == null)
+        SpriteRenderer[] renderers = GetComponentsInChildren<SpriteRenderer>(true);
+        for (int i = 0; i < renderers.Length; i++)
         {
-            return;
+            Color c = renderers[i].color;
+            c.a = alpha;
+            renderers[i].color = c;
         }
-        Color c = playerRenderer.color;
-        c.a = alpha;
-        playerRenderer.color = c;
     }
 
     /// <summary>Handles player death by resetting visuals and pausing the level for now.</summary>

@@ -74,7 +74,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2674234552566036152, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter
+      value: Enemy_Training_Drone
       objectReference: {fileID: 0}
     - target: {fileID: 5695506406939286877, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -136,7 +136,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2674234552566036152, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter
+      value: Enemy_Training_Drone
       objectReference: {fileID: 0}
     - target: {fileID: 5695506406939286877, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -198,7 +198,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2674234552566036152, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter
+      value: Enemy_Training_Drone
       objectReference: {fileID: 0}
     - target: {fileID: 5695506406939286877, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -272,7 +272,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2674234552566036152, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter
+      value: Enemy_Training_Drone
       objectReference: {fileID: 0}
     - target: {fileID: 5695506406939286877, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -334,7 +334,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2674234552566036152, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter
+      value: Enemy_Training_Drone
       objectReference: {fileID: 0}
     - target: {fileID: 5695506406939286877, guid: da97f071603187070a5a9fd8d463871d, type: 3}
       propertyPath: m_LocalPosition.x

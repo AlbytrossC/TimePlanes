@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 9002438501189324810}
   - component: {fileID: 3344386522517398629}
   m_Layer: 0
-  m_Name: Enemy_Fighter
+  m_Name: Enemy_APE_Bomber
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -50,7 +50,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 86de681ea5a416ce2986a067d184bcc8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyScript
-  definition: {fileID: 11400000, guid: 14a9fc7721520d01c83f20b60f68c342, type: 2}
+  definition: {fileID: 11400000, guid: 6e6752b6b1b242b8ba932469e7a8f275, type: 2}
   explosionPrefab: {fileID: 7229062567347953345, guid: a4ebdd8f65bc3c63d8c8bbfc079ff409, type: 3}
 --- !u!114 &7488981615354340748
 MonoBehaviour:
@@ -66,7 +66,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TimelineSprite
   pastSprite: {fileID: 0}
   futureSprite: {fileID: 0}
-  definition: {fileID: 11400000, guid: 14a9fc7721520d01c83f20b60f68c342, type: 2}
+  definition: {fileID: 11400000, guid: 6e6752b6b1b242b8ba932469e7a8f275, type: 2}
   useLeaderSprites: 0
 --- !u!114 &5927294780693262525
 MonoBehaviour:
@@ -291,7 +291,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 2001003200581676076, guid: 0051d41d3a862cffbae63b5b5bcba6c7, type: 3}
+  m_Sprite: {fileID: 21300000, guid: c430ec240e0e4bf89b274377112e3fc7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0

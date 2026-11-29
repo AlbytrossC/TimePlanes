@@ -9,6 +9,7 @@ public class DestroyWhenOffscreen : MonoBehaviour
 
     private Camera mainCamera;
     private bool hasBeenOnScreen;
+    private bool hasTriggered;
 
     /// <summary>Caches the main camera reference.</summary>
     private void Start()
@@ -44,9 +45,18 @@ public class DestroyWhenOffscreen : MonoBehaviour
             return;
         }
 
-        if (outsideX || outsideY)
+        if (!hasTriggered && (outsideX || outsideY))
         {
-            Destroy(target != null ? target : gameObject);
+            hasTriggered = true;
+            GameObject toDestroy = target != null ? target : gameObject;
+
+            EnemyScript enemy = toDestroy.GetComponent<EnemyScript>();
+            if (enemy != null && !enemy.IsDead && KillsPanelUI.Instance != null)
+            {
+                KillsPanelUI.Instance.RecordMiss(enemy.Definition);
+            }
+
+            Destroy(toDestroy);
         }
     }
 }

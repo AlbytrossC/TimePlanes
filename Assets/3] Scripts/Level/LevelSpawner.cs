@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 // Spawns enemy waves and formations once the level reaches each entry's scroll distance
@@ -14,6 +15,32 @@ public class LevelSpawner : MonoBehaviour
     [SerializeField] private SpawnEntry[] spawns = new SpawnEntry[0];
 
     private int nextIndex;
+
+    /// <summary>Adds every unique EnemyDefinition referenced by this spawner's prefabs into results.</summary>
+    public void CollectEnemyDefinitions(HashSet<EnemyDefinition> results)
+    {
+        if (results == null || spawns == null)
+        {
+            return;
+        }
+
+        for (int i = 0; i < spawns.Length; i++)
+        {
+            if (spawns[i] == null || spawns[i].prefab == null)
+            {
+                continue;
+            }
+
+            EnemyScript[] enemies = spawns[i].prefab.GetComponentsInChildren<EnemyScript>(true);
+            for (int j = 0; j < enemies.Length; j++)
+            {
+                if (enemies[j] != null && enemies[j].Definition != null)
+                {
+                    results.Add(enemies[j].Definition);
+                }
+            }
+        }
+    }
 
     /// <summary>Checks scroll distance each frame and spawns any due encounters.</summary>
     private void Update()

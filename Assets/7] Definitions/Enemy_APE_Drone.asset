@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 003ef9c5f876a3b7ea989bc8289fc9c1, type: 3}
+  m_Name: Enemy_APE_Drone
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyDefinition
+  maxHP: 1
+  moveSpeed: 1.4
+  scoreValue: 150
+  pastSprite: {fileID: 0}
+  futureSprite: {fileID: 21300000, guid: ddbcc6f031454ecb840fbac746a07ce4, type: 3}
+  leaderPastSprite: {fileID: 0}
+  leaderFutureSprite: {fileID: 0}
+  existsInPast: 0
+  existsInFuture: 1

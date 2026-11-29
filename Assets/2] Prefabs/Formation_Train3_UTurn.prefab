@@ -72,7 +72,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2898050286392711976, guid: 92a52ab5e260c3a3fa34aaa114f18f9c, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter_UTurn
+      value: Enemy_Training_Drone_UTurn
       objectReference: {fileID: 0}
     - target: {fileID: 4765296241229557965, guid: 92a52ab5e260c3a3fa34aaa114f18f9c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -134,7 +134,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2898050286392711976, guid: 92a52ab5e260c3a3fa34aaa114f18f9c, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter_UTurn
+      value: Enemy_Training_Drone_UTurn
       objectReference: {fileID: 0}
     - target: {fileID: 4765296241229557965, guid: 92a52ab5e260c3a3fa34aaa114f18f9c, type: 3}
       propertyPath: m_LocalPosition.x
@@ -196,7 +196,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2898050286392711976, guid: 92a52ab5e260c3a3fa34aaa114f18f9c, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter_UTurn
+      value: Enemy_Training_Drone_UTurn
       objectReference: {fileID: 0}
     - target: {fileID: 4765296241229557965, guid: 92a52ab5e260c3a3fa34aaa114f18f9c, type: 3}
       propertyPath: m_LocalPosition.x

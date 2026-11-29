@@ -125,7 +125,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8749391161070460239, guid: 2e77432b8a59994ec925cb308a16e325, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter_DiagRL
+      value: Enemy_Training_Drone_DiagRL
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -187,7 +187,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8749391161070460239, guid: 2e77432b8a59994ec925cb308a16e325, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter_DiagRL
+      value: Enemy_Training_Drone_DiagRL
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -249,7 +249,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8749391161070460239, guid: 2e77432b8a59994ec925cb308a16e325, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter_DiagRL
+      value: Enemy_Training_Drone_DiagRL
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -311,7 +311,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8749391161070460239, guid: 2e77432b8a59994ec925cb308a16e325, type: 3}
       propertyPath: m_Name
-      value: Enemy_Fighter_DiagRL
+      value: Enemy_Training_Drone_DiagRL
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
