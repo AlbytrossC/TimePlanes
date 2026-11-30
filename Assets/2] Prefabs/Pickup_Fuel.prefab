@@ -132,7 +132,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a9b8c7d6e5f441239876543210fedcba, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FuelPickup
-  fuelAmount: 10
+  fuelAmount: 20
 --- !u!114 &1000000000000000007
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -3,7 +3,7 @@ using UnityEngine;
 // Collectible Fuel pickup (standalone or alternate-timeline enemy form) that adds fuel to the player on contact
 public class FuelPickup : MonoBehaviour
 {
-    [SerializeField] private int fuelAmount = 10;
+    [SerializeField] private int fuelAmount = 20;
 
     private bool collected;
 

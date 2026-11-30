@@ -9,6 +9,7 @@ public class PlayerScript : MonoBehaviour
     [SerializeField] private int maxHP = 100;
     [SerializeField] private int maxFuel = 100;
     [SerializeField] private int startingFuel = 0;
+    [SerializeField] private float pastFuelDrainPerSecond = 5f;
     [SerializeField] private int startingLives = 3;
     [SerializeField] private int collisionDamage = 15;
     [SerializeField] private float collisionTickCooldown = 0.5f;
@@ -68,6 +69,8 @@ public class PlayerScript : MonoBehaviour
     #endregion
 
     #region Runtime State
+    public static PlayerScript Instance { get; private set; }
+
     public int MaxHP => maxHP;
     public int CurrentHP { get; private set; }
     public int ShieldLevel { get; private set; }
@@ -75,6 +78,7 @@ public class PlayerScript : MonoBehaviour
     public int CurrentShield { get; private set; }
     public int MaxFuel => maxFuel;
     public int CurrentFuel { get; private set; }
+    public int LastFuelDelta { get; private set; }
     public int CurrentWarpCharges { get; private set; }
     public int CurrentLives { get; private set; }
     public int GunLevel { get; private set; }
@@ -107,6 +111,7 @@ public class PlayerScript : MonoBehaviour
     private float flickerTimer;
     private bool flickerVisible;
     private float collisionCooldownTimer;
+    private float pastFuelDrainTimer;
     private float fireCooldown;
     private float tempGunTimer;
     private float lazerTickTimer;
@@ -127,6 +132,7 @@ public class PlayerScript : MonoBehaviour
     /// <summary>Initialises stats (all gear levels start at Lv0), caches references, and binds inputs.</summary>
     private void Awake()
     {
+        Instance = this;
         CurrentHP = maxHP;
         ShieldLevel = 0;
         CurrentShield = 0;
@@ -211,6 +217,11 @@ public class PlayerScript : MonoBehaviour
     /// <summary>Disposes input actions, unsubscribes from level events, flushes playtime, and cleans up laser visuals when destroyed.</summary>
     private void OnDestroy()
     {
+        if (Instance == this)
+        {
+            Instance = null;
+        }
+
         LevelProgressManager.FlushPlaytimeIfDirty();
 
         if (subscribedScroller != null)
@@ -256,6 +267,7 @@ public class PlayerScript : MonoBehaviour
         MovePlayer();
         ClampToPlayArea();
         HandleButtons();
+        UpdatePastFuelDrain();
         UpdateGhostMode();
     }
     #endregion
@@ -393,14 +405,41 @@ public class PlayerScript : MonoBehaviour
 
         if (timeSwapAction.WasPressedThisFrame())
         {
-            if (LevelManager.Instance != null)
+            TrySwapTimeline();
+        }
+    }
+
+    /// <summary>Swaps timelines: Future -> Past requires and spends 1 Warp Charge and fills fuel to 100; Past -> Future is free and keeps remaining fuel.</summary>
+    private void TrySwapTimeline()
+    {
+        if (LevelManager.Instance == null)
+        {
+            Debug.LogWarning("No LevelManager in the scene to swap timelines.");
+            return;
+        }
+
+        if (LevelManager.Instance.CurrentTimeline == Timeline.Future)
+        {
+            if (CurrentWarpCharges <= 0)
             {
-                LevelManager.Instance.SwapTimeline();
+                return;
             }
-            else
-            {
-                Debug.LogWarning("No LevelManager in the scene to swap timelines.");
-            }
+
+            CurrentWarpCharges--;
+            OnWarpChargesChanged?.Invoke(CurrentWarpCharges);
+
+            int previousFuel = CurrentFuel;
+            CurrentFuel = maxFuel;
+            LastFuelDelta = CurrentFuel - previousFuel;
+            OnFuelChanged?.Invoke(CurrentFuel, maxFuel);
+
+            pastFuelDrainTimer = 0f;
+            LevelManager.Instance.SwapTimeline();
+        }
+        else
+        {
+            pastFuelDrainTimer = 0f;
+            LevelManager.Instance.SwapTimeline();
         }
     }
 
@@ -797,7 +836,39 @@ public class PlayerScript : MonoBehaviour
         }
     }
 
-    /// <summary>Adjusts player Fuel; reaching or exceeding maxFuel (100) grants +1 Warp/Fuel charge and carries over the remainder.</summary>
+    /// <summary>Drains fuel by 1 at pastFuelDrainPerSecond (5/sec) while the Past timeline is active, swapping back to Future if fuel hits 0.</summary>
+    private void UpdatePastFuelDrain()
+    {
+        bool inPast = LevelManager.Instance != null && LevelManager.Instance.CurrentTimeline == Timeline.Past;
+        if (!inPast || CurrentHP <= 0 || pastFuelDrainPerSecond <= 0f)
+        {
+            pastFuelDrainTimer = 0f;
+            return;
+        }
+
+        if (CurrentFuel <= 0)
+        {
+            pastFuelDrainTimer = 0f;
+            LevelManager.Instance.SwapTimeline();
+            return;
+        }
+
+        pastFuelDrainTimer += Time.deltaTime;
+        float tickInterval = 1f / pastFuelDrainPerSecond;
+        while (pastFuelDrainTimer >= tickInterval && CurrentFuel > 0)
+        {
+            pastFuelDrainTimer -= tickInterval;
+            AddFuel(-1);
+        }
+
+        if (CurrentFuel <= 0)
+        {
+            pastFuelDrainTimer = 0f;
+            LevelManager.Instance.SwapTimeline();
+        }
+    }
+
+    /// <summary>Adjusts player Fuel; in Future, reaching maxFuel (100) grants +1 Warp/Fuel charge and carries over the remainder; in Past, clamps to 0..maxFuel.</summary>
     public void AddFuel(int amount)
     {
         if (amount == 0)
@@ -805,7 +876,18 @@ public class PlayerScript : MonoBehaviour
             return;
         }
 
-        if (amount > 0 && maxFuel > 0)
+        if (amount < 0 && CurrentFuel <= 0)
+        {
+            return;
+        }
+
+        bool inPast = LevelManager.Instance != null && LevelManager.Instance.CurrentTimeline == Timeline.Past;
+        if (inPast && amount > 0 && CurrentFuel >= maxFuel)
+        {
+            return;
+        }
+
+        if (amount > 0 && maxFuel > 0 && !inPast)
         {
             int total = CurrentFuel + amount;
             int gainedCharges = 0;
@@ -827,6 +909,7 @@ public class PlayerScript : MonoBehaviour
             CurrentFuel = Mathf.Clamp(CurrentFuel + amount, 0, maxFuel);
         }
 
+        LastFuelDelta = amount;
         OnFuelChanged?.Invoke(CurrentFuel, maxFuel);
     }
 
@@ -838,6 +921,7 @@ public class PlayerScript : MonoBehaviour
             return false;
         }
         CurrentFuel -= amount;
+        LastFuelDelta = -amount;
         OnFuelChanged?.Invoke(CurrentFuel, maxFuel);
         return true;
     }

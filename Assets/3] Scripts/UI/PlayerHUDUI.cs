@@ -121,6 +121,8 @@ public class PlayerHUDUI : MonoBehaviour
     private int lastBombs;
     private bool fuelChargesInitialized;
     private int lastFuelCharges;
+    private bool fuelInitialized;
+    private int lastFuel;
     private readonly Dictionary<RectTransform, Vector2> rectBasePositions = new Dictionary<RectTransform, Vector2>();
     private readonly Dictionary<TMP_Text, Color> scoreBaseColors = new Dictionary<TMP_Text, Color>();
     #endregion
@@ -234,7 +236,23 @@ public class PlayerHUDUI : MonoBehaviour
         if (fuelValueText != null)
         {
             fuelValueText.text = current.ToString();
+
+            if (fuelInitialized)
+            {
+                int delta = player != null ? player.LastFuelDelta : (current - lastFuel);
+                if (delta < 0)
+                {
+                    PlayScoreBumpTween(fuelValueText, missedFlashColor);
+                }
+                else if (delta > 0)
+                {
+                    PlayRectBumpTween(fuelValueText.rectTransform);
+                }
+            }
         }
+
+        lastFuel = current;
+        fuelInitialized = true;
     }
 
     /// <summary>Builds/updates a bar divided into even sections of sectionSize (25) spanning the slider's exact width.</summary>

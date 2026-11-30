@@ -7,9 +7,11 @@ public class EnemyScript : MonoBehaviour
     [SerializeField] private GameObject explosionPrefab;
     [SerializeField] private GameObject alternateTimelinePrefab;
 
-    [Header("Pickup Drops")]
+    [Header("Pickup Drops & Rewards")]
     [SerializeField] private GameObject pickupPrefab;
     [Range(0f, 1f)] [SerializeField] private float pickupDropChance = 0.15f;
+    [Range(0f, 1f)] [SerializeField] private float pastPickupDropChance = 0.25f;
+    [SerializeField] private int fuelOnKill = 5;
 
     private int currentHP;
     private GameObject spriteObj;
@@ -200,12 +202,23 @@ public class EnemyScript : MonoBehaviour
             KillsPanelUI.Instance.RecordKill(definition);
         }
 
+        if (fuelOnKill > 0)
+        {
+            PlayerScript player = PlayerScript.Instance != null ? PlayerScript.Instance : FindFirstObjectByType<PlayerScript>();
+            if (player != null)
+            {
+                player.AddFuel(fuelOnKill);
+            }
+        }
+
         if (explosionPrefab != null)
         {
             Instantiate(explosionPrefab, transform.position, Quaternion.identity);
         }
 
-        if (pickupPrefab != null && Random.value <= pickupDropChance)
+        bool inPast = LevelManager.Instance != null && LevelManager.Instance.CurrentTimeline == Timeline.Past;
+        float dropChance = inPast ? pastPickupDropChance : pickupDropChance;
+        if (pickupPrefab != null && Random.value <= dropChance)
         {
             GameObject drop = Instantiate(pickupPrefab, transform.position, Quaternion.identity);
             PickupItem pickup = drop.GetComponent<PickupItem>();

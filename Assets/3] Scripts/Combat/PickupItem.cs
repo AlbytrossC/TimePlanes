@@ -22,6 +22,7 @@ public class PickupItem : MonoBehaviour
     [Header("Pickup Selection")]
     [SerializeField] private PickupType pickupType = PickupType.Health;
     [SerializeField] private int refillAmount = 10;
+    [SerializeField] private int fuelRefillAmount = 20;
     [SerializeField] private bool scrollWithLevel = true;
 
     [Header("Backdrop Glow (Texture #27)")]
@@ -130,6 +131,10 @@ public class PickupItem : MonoBehaviour
     {
         pickupType = type;
         refillAmount = amount;
+        if (type == PickupType.Fuel)
+        {
+            fuelRefillAmount = amount;
+        }
         animFrame = 0;
         animTimer = 0f;
         RefreshVisuals();
@@ -140,7 +145,8 @@ public class PickupItem : MonoBehaviour
     {
         int count = System.Enum.GetValues(typeof(PickupType)).Length;
         PickupType chosen = (PickupType)Random.Range(0, count);
-        Configure(chosen, 10);
+        int amount = chosen == PickupType.Fuel ? (fuelRefillAmount > 0 ? fuelRefillAmount : 20) : 10;
+        Configure(chosen, amount);
     }
 
     /// <summary>Syncs the icon sprite (including dynamic next-level + sprites) and per-type Texture #27 glow colour.</summary>
@@ -267,7 +273,7 @@ public class PickupItem : MonoBehaviour
                 player.AddShield(refillAmount > 0 ? refillAmount : 10);
                 break;
             case PickupType.Fuel:
-                player.AddFuel(refillAmount > 0 ? refillAmount : 10);
+                player.AddFuel(fuelRefillAmount > 0 ? fuelRefillAmount : 20);
                 break;
             case PickupType.Bomb:
                 player.AddBombs(1);
